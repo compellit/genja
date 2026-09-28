@@ -1,0 +1,6 @@
+split	train_rows	dev_rows	test_rows	test_accuracy	test_macro_f1	best_checkpoint	best_model_dir
+split_1	6432	403	505	0.801980198019802	0.7661371616344537	results/gl_es_de/gl_es_de-mmbert_jhu-clsp_mmBERT-base/run_split_1/checkpoints/checkpoint-1000	results/gl_es_de/gl_es_de-mmbert_jhu-clsp_mmBERT-base/run_split_1/best_model
+split_2	5997	474	533	0.7898686679174484	0.7632391168146824	results/gl_es_de/gl_es_de-mmbert_jhu-clsp_mmBERT-base/run_split_2/checkpoints/checkpoint-1500	results/gl_es_de/gl_es_de-mmbert_jhu-clsp_mmBERT-base/run_split_2/best_model
+split_3	6039	605	516	0.7790697674418605	0.7498619639961152	results/gl_es_de/gl_es_de-mmbert_jhu-clsp_mmBERT-base/run_split_3/checkpoints/checkpoint-1500	results/gl_es_de/gl_es_de-mmbert_jhu-clsp_mmBERT-base/run_split_3/best_model
+split_4	6201	461	493	0.7809330628803245	0.7766762079126568	results/gl_es_de/gl_es_de-mmbert_jhu-clsp_mmBERT-base/run_split_4/checkpoints/checkpoint-500	results/gl_es_de/gl_es_de-mmbert_jhu-clsp_mmBERT-base/run_split_4/best_model
+split_5	6075	520	584	0.8202054794520548	0.7986415081907386	results/gl_es_de/gl_es_de-mmbert_jhu-clsp_mmBERT-base/run_split_5/checkpoints/checkpoint-1250	results/gl_es_de/gl_es_de-mmbert_jhu-clsp_mmBERT-base/run_split_5/best_model

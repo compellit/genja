@@ -1,0 +1,81 @@
+# Generated model artifacts and training state
+results/**/best_model/
+results/**/checkpoints/
+**/checkpoint-*/
+*.safetensors
+*.bin
+optimizer.pt
+scheduler.pt
+trainer_state.json
+rng_state*.pth
+
+# Logs and generated reports outside the versioned results
+*.log
+rendered/
+logs/
+
+# Python caches, builds, and test artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+build/
+dist/
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.pyre/
+.pytype/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.hypothesis/
+.ipynb_checkpoints/
+
+# Virtual environments and local dependency state
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+env/
+ENV/
+.python-version
+__pypackages__/
+.pdm-python
+.pdm.toml
+
+# Credentials and private keys
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*.json
+service_account*.json
+secrets*.json
+.netrc
+
+# IDEs and editors
+.idea/
+.vscode/
+*.iml
+*.iws
+*.swp
+*.swo
+*~
+.DS_Store
+Session.vim
+Sessionx.vim
+
+# Local scratch and backups
+wk/
+.tmp/
+tmp/
+cache/
+.cache/
+*bkp*
+*([Cc]opy)*

@@ -1,0 +1,6 @@
+split	train_rows	dev_rows	test_rows	test_accuracy	test_macro_f1	best_checkpoint	best_model_dir
+split_1	3936	403	505	0.7168316831683168	0.6678848447967634	results/gl_es/gl_es-mrbert_nos-dev_nos-mrbert/run_split_1/checkpoints/checkpoint-750	results/gl_es/gl_es-mrbert_nos-dev_nos-mrbert/run_split_1/best_model
+split_2	3778	474	533	0.7879924953095685	0.7633751489630922	results/gl_es/gl_es-mrbert_nos-dev_nos-mrbert/run_split_2/checkpoints/checkpoint-1190	results/gl_es/gl_es-mrbert_nos-dev_nos-mrbert/run_split_2/best_model
+split_3	3658	605	516	0.7674418604651163	0.7390554162550972	results/gl_es/gl_es-mrbert_nos-dev_nos-mrbert/run_split_3/checkpoints/checkpoint-750	results/gl_es/gl_es-mrbert_nos-dev_nos-mrbert/run_split_3/best_model
+split_4	3920	461	493	0.7505070993914807	0.7257368192378544	results/gl_es/gl_es-mrbert_nos-dev_nos-mrbert/run_split_4/checkpoints/checkpoint-500	results/gl_es/gl_es-mrbert_nos-dev_nos-mrbert/run_split_4/best_model
+split_5	3784	520	584	0.75	0.708147155977818	results/gl_es/gl_es-mrbert_nos-dev_nos-mrbert/run_split_5/checkpoints/checkpoint-1000	results/gl_es/gl_es-mrbert_nos-dev_nos-mrbert/run_split_5/best_model

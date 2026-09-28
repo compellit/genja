@@ -1,0 +1,29 @@
+Test summary
+Accuracy: 0.765625
+Macro-F1: 0.718805
+
+Classification report (labels 2..5)
+
+              precision    recall  f1-score   support
+
+           2      0.750     0.405     0.526        37
+           3      0.617     0.725     0.667       102
+           4      0.779     0.731     0.754       130
+           5      0.902     0.957     0.928       115
+
+    accuracy                          0.766       384
+   macro avg      0.762     0.705     0.719       384
+weighted avg      0.770     0.766     0.761       384
+
+
+Confusion matrix (rows=true, cols=pred)
+[[ 15  20   2   0]
+ [  4  74  21   3]
+ [  1  25  95   9]
+ [  0   1   4 110]]
+
+Confusion matrix (row-normalized)
+[[0.4054 0.5405 0.0541 0.    ]
+ [0.0392 0.7255 0.2059 0.0294]
+ [0.0077 0.1923 0.7308 0.0692]
+ [0.     0.0087 0.0348 0.9565]]

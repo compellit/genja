@@ -1,0 +1,6 @@
+split	train_rows	dev_rows	test_rows	test_accuracy	test_macro_f1	best_checkpoint	best_model_dir
+split_1	1748	403	505	0.6831683168316832	0.6121707320140605	results/es_to_gl/es_to_gl-xlm-roberta_xlm-roberta-base/run_split_1/checkpoints/checkpoint-550	results/es_to_gl/es_to_gl-xlm-roberta_xlm-roberta-base/run_split_1/best_model
+split_2	1689	474	533	0.7429643527204502	0.700819385972266	results/es_to_gl/es_to_gl-xlm-roberta_xlm-roberta-base/run_split_2/checkpoints/checkpoint-530	results/es_to_gl/es_to_gl-xlm-roberta_xlm-roberta-base/run_split_2/best_model
+split_3	1683	605	516	0.7015503875968992	0.6081340237246934	results/es_to_gl/es_to_gl-xlm-roberta_xlm-roberta-base/run_split_3/checkpoints/checkpoint-530	results/es_to_gl/es_to_gl-xlm-roberta_xlm-roberta-base/run_split_3/best_model
+split_4	1778	461	493	0.7606490872210954	0.7171294459068107	results/es_to_gl/es_to_gl-xlm-roberta_xlm-roberta-base/run_split_4/checkpoints/checkpoint-560	results/es_to_gl/es_to_gl-xlm-roberta_xlm-roberta-base/run_split_4/best_model
+split_5	1792	520	584	0.773972602739726	0.734618964290018	results/es_to_gl/es_to_gl-xlm-roberta_xlm-roberta-base/run_split_5/checkpoints/checkpoint-500	results/es_to_gl/es_to_gl-xlm-roberta_xlm-roberta-base/run_split_5/best_model

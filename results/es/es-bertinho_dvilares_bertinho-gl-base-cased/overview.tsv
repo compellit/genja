@@ -1,0 +1,6 @@
+split	train_rows	dev_rows	test_rows	test_accuracy	test_macro_f1	best_checkpoint	best_model_dir
+split_1	1748	427	359	0.7715877437325905	0.7213120917542589	results/es/es-bertinho_dvilares_bertinho-gl-base-cased/run_split_1/checkpoints/checkpoint-500	results/es/es-bertinho_dvilares_bertinho-gl-base-cased/run_split_1/best_model
+split_2	1689	411	434	0.836405529953917	0.8073698759759506	results/es/es-bertinho_dvilares_bertinho-gl-base-cased/run_split_2/checkpoints/checkpoint-500	results/es/es-bertinho_dvilares_bertinho-gl-base-cased/run_split_2/best_model
+split_3	1683	467	384	0.765625	0.7188051880756744	results/es/es-bertinho_dvilares_bertinho-gl-base-cased/run_split_3/checkpoints/checkpoint-500	results/es/es-bertinho_dvilares_bertinho-gl-base-cased/run_split_3/best_model
+split_4	1778	372	384	0.7786458333333334	0.7204891479626978	results/es/es-bertinho_dvilares_bertinho-gl-base-cased/run_split_4/checkpoints/checkpoint-500	results/es/es-bertinho_dvilares_bertinho-gl-base-cased/run_split_4/best_model
+split_5	1792	339	403	0.7990074441687345	0.7203940556141283	results/es/es-bertinho_dvilares_bertinho-gl-base-cased/run_split_5/checkpoints/checkpoint-560	results/es/es-bertinho_dvilares_bertinho-gl-base-cased/run_split_5/best_model
