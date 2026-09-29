@@ -180,6 +180,45 @@ Excluding the intermediate `ES→ES` checkpoint-training runs, the highest indiv
 
 This result is from `results/gl_after_es/es_split_2/bert-gl/run_split_4`.
 
+### Inference with the best model
+
+`scripts/predict_enjambment.py` uses the best final checkpoint by default. The
+checkpoint is generated locally by `run_all_experiments.sh` and is excluded from
+Git, so use `--model PATH_OR_HUB_ID` when it is stored elsewhere.
+
+Predict one pair of consecutive verse lines:
+
+```bash
+python scripts/predict_enjambment.py \
+  --line1 "Existe a maxia e pode ser de todos." \
+  --line2 "¿A que tanto nobelo e tanta historia?"
+```
+
+The command prints JSON containing `predicted_label`, `confidence`, and the
+probabilities `prob_2` through `prob_5`.
+
+For complete poems, provide a UTF-8 TSV with this schema:
+
+```tsv
+source	line_id	text
+poem_1	1	Existe a maxia e pode ser de todos.
+poem_1	2	¿A que tanto nobelo e tanta historia?
+poem_1	3	Eu tamén navegar.
+```
+
+Run batch inference with:
+
+```bash
+python scripts/predict_enjambment.py \
+  --poem-tsv poems.tsv \
+  --output-tsv predictions.tsv
+```
+
+Lines are sorted within each `source`, paired with the following line, and the
+last line is paired with `EOT`, matching the training convention. The output TSV
+contains the source and line identifiers, both lines, the predicted label,
+confidence, and all four class probabilities.
+
 Each experiment retains:
 
 ```text
@@ -224,6 +263,7 @@ The script writes the matched local comparison to `logs/train_iaa_cf.tsv`.
 ## Repository utilities
 
 - `scripts/extract_linepairs_from_tsv.py`: build adjacent verse pairs.
+- `scripts/predict_enjambment.py`: run single-pair or whole-poem inference with the best model.
 - `scripts/build_gl_es_splits.py`: construct GL+ES training splits.
 - `scripts/build_gl_es_de_splits.py`: construct GL+ES+DE training splits.
 - `scripts/render_micro_confusion_matrix.py`: export aggregate confusion matrices.
