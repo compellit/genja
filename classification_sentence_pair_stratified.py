@@ -74,6 +74,7 @@ def portable_path(path: Path | str) -> str:
 
 
 def portable_value(value: str) -> str:
+    """Return an absolute path-like value in release-safe form; leave other values unchanged."""
     path = Path(value).expanduser()
     return portable_path(path) if path.is_absolute() else value
 
@@ -84,6 +85,7 @@ LABEL2ID = {v: k for k, v in ID2LABEL.items()}
 
 
 def parse_args() -> argparse.Namespace:
+    """Parse command-line options for multi-split training and evaluation."""
     parser = argparse.ArgumentParser(
         description=(
             "Train and evaluate a sentence-pair classifier over pre-made split folders.\n\n"
@@ -257,6 +259,7 @@ def parse_args() -> argparse.Namespace:
 
 
 def require_cuda(full_determinism: bool) -> None:
+    """Require an available CUDA device and configure cuDNN determinism."""
     if not torch.cuda.is_available():
         print("ERROR: CUDA GPU required but not available.", file=sys.stderr)
         sys.exit(1)
@@ -265,6 +268,7 @@ def require_cuda(full_determinism: bool) -> None:
 
 
 def package_versions() -> Dict[str, str]:
+    """Return installed versions of the packages needed to reproduce a run."""
     packages = [
         "accelerate", "datasets", "huggingface-hub", "matplotlib", "numpy",
         "pandas", "safetensors", "scikit-learn", "torch", "transformers",
@@ -279,6 +283,7 @@ def package_versions() -> Dict[str, str]:
 
 
 def sha256_file(path: Path) -> str:
+    """Compute the SHA-256 digest of a file without loading it entirely into memory."""
     digest = hashlib.sha256()
     with path.open("rb") as handle:
         for block in iter(lambda: handle.read(1024 * 1024), b""):
@@ -287,6 +292,7 @@ def sha256_file(path: Path) -> str:
 
 
 def save_run_provenance(out_root: Path, split_folders: List[Path], cfg: argparse.Namespace) -> None:
+    """Write the invocation, environment, model revision, and input hashes for a run."""
     input_files = {}
     for split_dir in split_folders:
         for filename in ("train.tsv", "dev.tsv", "test.tsv"):
@@ -313,6 +319,7 @@ def save_run_provenance(out_root: Path, split_folders: List[Path], cfg: argparse
 
 
 def resolve_torch_dtype(cfg: argparse.Namespace) -> torch.dtype:
+    """Select the model dtype requested by the mixed-precision CLI flags."""
     if cfg.fp16:
         return torch.float16
     if cfg.bf16:
@@ -321,6 +328,7 @@ def resolve_torch_dtype(cfg: argparse.Namespace) -> torch.dtype:
 
 
 def compute_metrics(eval_pred):
+    """Compute accuracy and macro-F1 from a Transformers evaluation prediction tuple."""
     logits, labels = eval_pred
     preds = np.argmax(logits, axis=-1)
     return {
@@ -330,6 +338,7 @@ def compute_metrics(eval_pred):
 
 
 def load_tsv_df(tsv_path: Path) -> pd.DataFrame:
+    """Load and validate a sentence-pair TSV, returning normalized labels and row identifiers."""
     df = pd.read_csv(
         tsv_path,
         sep="\t",
@@ -361,11 +370,13 @@ def load_tsv_df(tsv_path: Path) -> pd.DataFrame:
 
 
 def load_tsv_as_dataset(tsv_path: Path) -> Dataset:
+    """Load a validated TSV as a Hugging Face Dataset."""
     df = load_tsv_df(tsv_path)
     return Dataset.from_pandas(df[["line1", "line2", "label"]], preserve_index=False)
 
 
 def find_split_folders(root: Path) -> List[Path]:
+    """Find child directories containing complete train, development, and test TSVs."""
     folders: List[Path] = []
     for p in root.rglob("*"):
         if not p.is_dir():
@@ -381,25 +392,30 @@ def find_split_folders(root: Path) -> List[Path]:
 
 
 def save_text(path: Path, text: str) -> None:
+    """Create parent directories and write UTF-8 text."""
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(text, encoding="utf-8")
 
 
 def save_numpy(path: Path, arr: np.ndarray) -> None:
+    """Create parent directories and save a NumPy array."""
     path.parent.mkdir(parents=True, exist_ok=True)
     np.save(path, arr)
 
 
 def save_table(df: pd.DataFrame, path: Path) -> None:
+    """Create parent directories and save a DataFrame as a TSV file."""
     path.parent.mkdir(parents=True, exist_ok=True)
     df.to_csv(path, sep="\t", index=False)
 
 
 def read_table(path: Path) -> pd.DataFrame:
+    """Read a TSV file without interpreting empty strings as missing values."""
     return pd.read_csv(path, sep="\t")
 
 
 def sanitize_path_component(value: str) -> str:
+    """Convert an arbitrary identifier into a filesystem-safe path component."""
     cleaned = "".join(ch if ch.isalnum() or ch in "._-" else "_" for ch in value.strip())
     cleaned = cleaned.strip("._-")
     return cleaned or "run"
@@ -408,6 +424,7 @@ def sanitize_path_component(value: str) -> str:
 def build_output_run_dir(
     base_dir: Path, model_name: str, run_prefix: str, run_name: str | None = None
 ) -> Path:
+    """Build the deterministic experiment directory from the run name or model identifier."""
     if run_name:
         stem = sanitize_path_component(run_name)
     else:
@@ -423,6 +440,7 @@ def build_output_run_dir(
 
 
 def append_run_summary(summary_path: Path, row: Dict) -> None:
+    """Upsert one experiment row in the family and global summary TSV files."""
     df_new = pd.DataFrame([row])
     if summary_path.exists():
         df_old = read_table(summary_path)
@@ -435,6 +453,7 @@ def append_run_summary(summary_path: Path, row: Dict) -> None:
 
 
 def per_label_df_from_report(report_dict: Dict, split_name: str) -> pd.DataFrame:
+    """Convert a scikit-learn classification report into one row per label."""
     rows = []
     for lab in map(str, LABEL_VALUES):
         d = report_dict.get(lab, {"precision": 0.0, "recall": 0.0, "f1-score": 0.0, "support": 0})
@@ -452,6 +471,7 @@ def per_label_df_from_report(report_dict: Dict, split_name: str) -> pd.DataFrame
 
 
 def per_label_from_confusion(cm: np.ndarray, labels: List[int]) -> pd.DataFrame:
+    """Derive per-label precision, recall, F1, support, and predictions from a confusion matrix."""
     rows = []
     for i, lab in enumerate(labels):
         tp = float(cm[i, i])
@@ -468,6 +488,7 @@ def per_label_from_confusion(cm: np.ndarray, labels: List[int]) -> pd.DataFrame:
 
 
 def create_tokenizer(model_name: str, tokenizer_mode: str, model_revision: str = DEFAULT_MODEL_REVISION):
+    """Load the requested tokenizer implementation at an immutable model revision."""
     if tokenizer_mode == "mrbert_fast":
         return PreTrainedTokenizerFast.from_pretrained(model_name, revision=model_revision)
     if tokenizer_mode == "auto_fast":
@@ -486,6 +507,7 @@ def predict_from_saved_model(
     eval_batch_size: int,
     test_rows_df: pd.DataFrame,
 ) -> np.ndarray:
+    """Reload the selected model and return predictions for the supplied test dataset."""
     tokenizer = create_tokenizer(str(model_dir), tokenizer_mode)
     model = AutoModelForSequenceClassification.from_pretrained(
         str(model_dir),
@@ -524,6 +546,7 @@ def predict_from_saved_model(
 
 @dataclass
 class RunResult:
+    """Metrics and artifacts produced by training and evaluating one split."""
     split_name: str
     train_rows: int
     dev_rows: int
@@ -537,6 +560,7 @@ class RunResult:
 
 
 def run_one_split(split_dir: Path, out_root: Path, seed: int, cfg: argparse.Namespace) -> RunResult:
+    """Train, select by development macro-F1, and evaluate one dataset split."""
     split_name = split_dir.name
     run_dir = out_root / f"run_{split_name}"
     run_dir.mkdir(parents=True, exist_ok=True)
@@ -566,6 +590,7 @@ def run_one_split(split_dir: Path, out_root: Path, seed: int, cfg: argparse.Name
     tokenizer = create_tokenizer(cfg.model_name, cfg.tokenizer_mode, cfg.model_revision)
 
     def tok(batch):
+        """Tokenize a batch of paired verse lines with truncation."""
         return tokenizer(batch["line1"], batch["line2"], truncation=True, max_length=cfg.max_length)
 
     remove_cols = ["line1", "line2"]
@@ -786,6 +811,7 @@ def run_one_split(split_dir: Path, out_root: Path, seed: int, cfg: argparse.Name
 
 
 def main() -> None:
+    """Run every discovered split and write aggregate metrics and provenance."""
     cli_args = parse_args()
     if cli_args.full_determinism:
         os.environ.setdefault("CUBLAS_WORKSPACE_CONFIG", ":4096:8")

@@ -1,3 +1,5 @@
+"""Build multilingual splits with GL+ES training data and Galician evaluation data."""
+
 from __future__ import annotations
 
 import argparse
@@ -16,6 +18,7 @@ REQUIRED_COLUMNS = ["source", "line1", "line2", "value"]
 
 
 def parse_args() -> argparse.Namespace:
+    """Parse input split roots, output directory, and overwrite behavior."""
     parser = argparse.ArgumentParser(
         description="Create GL+ES split folders by copying GL splits and appending ES train rows to each train.tsv."
     )
@@ -31,6 +34,7 @@ def parse_args() -> argparse.Namespace:
 
 
 def find_split_dirs(root: Path) -> list[Path]:
+    """Return sorted directories containing complete train/dev/test splits."""
     split_dirs = []
     for path in sorted(root.iterdir()):
         if not path.is_dir():
@@ -43,6 +47,7 @@ def find_split_dirs(root: Path) -> list[Path]:
 
 
 def read_tsv(path: Path) -> pd.DataFrame:
+    """Read a TSV while preserving literal text and empty strings."""
     return pd.read_csv(
         path,
         sep="\t",
@@ -54,6 +59,7 @@ def read_tsv(path: Path) -> pd.DataFrame:
 
 
 def validate_matching_splits(gl_split_dirs: list[Path], es_root: Path) -> list[tuple[Path, Path]]:
+    """Pair every Galician split with the corresponding Spanish split and validate its files."""
     pairs: list[tuple[Path, Path]] = []
     for gl_split_dir in gl_split_dirs:
         es_split_dir = es_root / gl_split_dir.name
@@ -67,6 +73,7 @@ def validate_matching_splits(gl_split_dirs: list[Path], es_root: Path) -> list[t
 
 
 def select_merge_columns(gl_train_df: pd.DataFrame, es_train_df: pd.DataFrame, split_name: str) -> list[str]:
+    """Validate required fields and return the shared training-table schema."""
     missing_required_in_gl = [col for col in REQUIRED_COLUMNS if col not in gl_train_df.columns]
     missing_required_in_es = [col for col in REQUIRED_COLUMNS if col not in es_train_df.columns]
     if missing_required_in_gl or missing_required_in_es:
@@ -82,6 +89,7 @@ def select_merge_columns(gl_train_df: pd.DataFrame, es_train_df: pd.DataFrame, s
 
 
 def main() -> None:
+    """Copy Galician splits and append the matching Spanish training rows."""
     args = parse_args()
     gl_splits_dir = args.gl_splits_dir.expanduser().resolve()
     es_splits_dir = args.es_splits_dir.expanduser().resolve()

@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+"""Convert line-level poem annotations into adjacent sentence-pair classification rows."""
+
 # -*- coding: utf-8 -*-
 
 import argparse
@@ -9,10 +11,12 @@ from typing import Dict, List
 
 
 def tsv_escape(value: str) -> str:
+    """Flatten tabs and line breaks so a value is safe in a TSV cell."""
     return (value or "").replace("\t", " ").replace("\r", " ").replace("\n", " ").strip()
 
 
 def sort_key(value: str) -> tuple[int, int | str]:
+    """Sort numeric line identifiers numerically and all other identifiers lexically."""
     text = (value or "").strip()
     if text.isdigit():
         return (0, int(text))
@@ -20,6 +24,7 @@ def sort_key(value: str) -> tuple[int, int | str]:
 
 
 def require_columns(fieldnames: List[str], required: List[str]) -> None:
+    """Raise ValueError when any required input column is absent."""
     missing = [column for column in required if column not in fieldnames]
     if missing:
         raise ValueError(f"Missing required columns: {missing}")
@@ -32,6 +37,7 @@ def read_input(
     text_col: str,
     value_col: str,
 ) -> Dict[str, List[dict[str, str]]]:
+    """Read line annotations and group normalized rows by poem or source identifier."""
     grouped: Dict[str, List[dict[str, str]]] = defaultdict(list)
 
     with open(input_path, "r", encoding="utf-8", newline="") as handle:
@@ -56,6 +62,7 @@ def read_input(
 
 
 def write_output(grouped: Dict[str, List[dict[str, str]]], output_path: str, eot_token: str) -> int:
+    """Write adjacent line pairs and return the number of emitted rows."""
     total_rows = 0
     header = ["source", "line1", "line2", "value"]
 
@@ -81,6 +88,7 @@ def write_output(grouped: Dict[str, List[dict[str, str]]], output_path: str, eot
 
 
 def main() -> None:
+    """Parse CLI options, extract adjacent pairs, and report the output size."""
     parser = argparse.ArgumentParser(
         description="Create adjacent line pairs from a train_gl-style TSV."
     )

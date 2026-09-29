@@ -1,3 +1,5 @@
+"""Compare the primary Galician enjambment annotations with the IAA annotations."""
+
 from __future__ import annotations
 
 import argparse
@@ -17,6 +19,7 @@ OUTPUT_PATH = LOGS_DIR / "train_iaa_cf.tsv"
 
 
 def parse_args() -> argparse.Namespace:
+    """Parse the required comparison run identifier."""
     parser = argparse.ArgumentParser()
     parser.add_argument(
         "--run-number",
@@ -27,17 +30,20 @@ def parse_args() -> argparse.Namespace:
 
 
 def normalize_run_number(run_number: str) -> str:
+    """Zero-pad numeric run identifiers to three characters."""
     run_number = str(run_number).strip()
     return run_number.zfill(3) if run_number.isdigit() else run_number
 
 
 def load_inputs() -> tuple[pd.DataFrame, pd.DataFrame]:
+    """Load the primary Galician and inter-annotator TSV files as strings."""
     train_gl = pd.read_csv(TRAIN_GL_PATH, sep="\t", dtype=str).fillna("")
     train_iaa = pd.read_csv(TRAIN_IAA_PATH, sep="\t", dtype=str).fillna("")
     return train_gl, train_iaa
 
 
 def normalize_text_columns(train_gl: pd.DataFrame, train_iaa: pd.DataFrame) -> tuple[pd.DataFrame, pd.DataFrame]:
+    """Strip whitespace from identifiers, text, and annotation columns."""
     for df in (train_gl, train_iaa):
         df["workId"] = df["workId"].astype(str).str.strip()
         df["lineId"] = df["lineId"].astype(str).str.strip()
@@ -52,6 +58,7 @@ def normalize_text_columns(train_gl: pd.DataFrame, train_iaa: pd.DataFrame) -> t
 
 
 def add_line_pair_context(train_gl: pd.DataFrame) -> pd.DataFrame:
+    """Add each line and its following line within the same work."""
     train_gl = train_gl.copy()
     train_gl["line1"] = train_gl["origText"]
 
@@ -64,6 +71,7 @@ def add_line_pair_context(train_gl: pd.DataFrame) -> pd.DataFrame:
 
 
 def compare_annotations(train_gl: pd.DataFrame, train_iaa: pd.DataFrame, run_number: str) -> pd.DataFrame:
+    """Match annotation rows, reject ambiguous/unmatched rows, and mark agreement."""
     train_iaa = train_iaa.reset_index(names="train_iaa_row_id")
     train_gl_subset = train_gl[["workId", "lineId", "origText", "line1", "line2", "EnjN", "source_sheet"]].rename(
         columns={
@@ -120,6 +128,7 @@ def compare_annotations(train_gl: pd.DataFrame, train_iaa: pd.DataFrame, run_num
 
 
 def main() -> None:
+    """Run the local annotation comparison and write its detailed TSV report."""
     args = parse_args()
     run_number = normalize_run_number(args.run_number)
     LOGS_DIR.mkdir(parents=True, exist_ok=True)

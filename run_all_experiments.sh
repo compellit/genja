@@ -1,4 +1,12 @@
 #!/usr/bin/env bash
+# Reproduce the complete experiment matrix in dependency order.
+#
+# Usage: PYTHON=python ./run_all_experiments.sh [RESULTS_ROOT]
+#   RESULTS_ROOT defaults to results. Existing experiments with summary.json are
+#   skipped, so an interrupted matrix can be resumed safely. Set DRY_RUN=1 to
+#   print the 60 planned experiments without training. The launcher validates the
+#   pinned Python environment, requires CUDA, fixes deterministic settings, and
+#   trains ES checkpoints before using them to initialize the ES -> GL runs.
 set -Eeuo pipefail
 
 cd "$(dirname "${BASH_SOURCE[0]}")"
@@ -46,6 +54,8 @@ common_args=(
   --full-determinism
 )
 
+# Run one five-split experiment unless its aggregate summary already exists.
+# Arguments: result family, run prefix, model/path, revision, tokenizer mode, split root.
 run_experiment() {
   local family="$1" prefix="$2" model="$3" revision="$4" tokenizer="$5" splits="$6"
   local output_dir="$RESULTS_ROOT/$family"
@@ -79,6 +89,8 @@ XLMR_REV=e73636d4f797dec63c3081bb6ed5c7b0bb3f2089
 MMBERT_REV=c5955035435e2bf121cde7f3c8863ef52ff35d82
 MRBERT_REV=65ec4870137010684b736a77cd94a3b62467e16b
 
+# Run all six model architectures for one data condition.
+# Arguments: result family, split root, prefix shared by the six run names.
 run_family() {
   local family="$1" splits="$2" prefix="$3"
   run_experiment "$family" "${prefix}mrbert" nos-dev/nos-mrbert "$MRBERT_REV" mrbert_fast "$splits"

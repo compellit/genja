@@ -26,6 +26,7 @@ def portable_path(path: Path) -> str:
 
 
 def parse_args() -> argparse.Namespace:
+    """Parse source directories, output directory, and overwrite behavior."""
     parser = argparse.ArgumentParser(
         description="Create matched splits using ES train.tsv and GL dev.tsv/test.tsv."
     )
@@ -37,6 +38,7 @@ def parse_args() -> argparse.Namespace:
 
 
 def split_names(root: Path) -> list[str]:
+    """Return sorted split names that contain train, development, and test TSVs."""
     return [
         path.name
         for path in sorted(root.iterdir())
@@ -45,6 +47,7 @@ def split_names(root: Path) -> list[str]:
 
 
 def describe_tsv(path: Path) -> dict:
+    """Summarize row, source, and label counts for a TSV file."""
     with path.open(encoding="utf-8", newline="") as handle:
         rows = list(csv.DictReader(handle, delimiter="\t", quoting=csv.QUOTE_NONE))
     return {
@@ -58,6 +61,7 @@ def describe_tsv(path: Path) -> dict:
 
 
 def main() -> None:
+    """Combine Spanish training files with matched Galician development and test files."""
     args = parse_args()
     es_root = args.es_splits_dir.expanduser().resolve()
     gl_root = args.gl_splits_dir.expanduser().resolve()

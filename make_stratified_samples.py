@@ -34,11 +34,13 @@ import pandas as pd
 
 @dataclass(frozen=True)
 class SplitRatios:
+    """Target fractions for the train, development, and test poem partitions."""
     train: float = 0.70
     dev: float = 0.15
     test: float = 0.15
 
     def validate(self) -> None:
+        """Raise ValueError unless the train, development, and test ratios sum to one."""
         s = self.train + self.dev + self.test
         if not np.isclose(s, 1.0):
             raise ValueError(f"Split ratios must sum to 1.0, got {s}")
@@ -119,6 +121,7 @@ def greedy_stratified_assign(
 
             def score(split_name: str) -> Tuple[int, int, float]:
                 # Higher is better: local remaining, then global remaining, then random
+                """Rank a candidate split by local capacity, global capacity, and a random tie-breaker."""
                 return (
                     local_remaining.get(split_name, 0),
                     global_targets[split_name] - global_counts[split_name],
@@ -134,6 +137,7 @@ def greedy_stratified_assign(
     # If global counts are off (can happen with tiny strata), fix by moving poems
     # from overfull splits to underfull splits while minimizing label disruption.
     def diff() -> Dict[str, int]:
+        """Return current poem-count deviations from the global split targets."""
         return {s: global_counts[s] - global_targets[s] for s in ("train", "dev", "test")}
 
     d = diff()
@@ -142,6 +146,7 @@ def greedy_stratified_assign(
         src2lab = dict(zip(poem_tbl["source"], poem_tbl["poem_label"]))
 
         def move_one(from_split: str, to_split: str) -> bool:
+            """Move one poem between splits while preserving label coverage when possible."""
             if not splits[from_split]:
                 return False
             # Prefer moving a poem whose label is already present in destination
@@ -185,6 +190,7 @@ def write_split(
     split_sources: Dict[str, List[str]],
     outdir: str,
 ) -> None:
+    """Write train, development, and test TSVs for one poem-level assignment."""
     os.makedirs(outdir, exist_ok=True)
 
     for split_name in ("train", "dev", "test"):
@@ -199,6 +205,7 @@ def write_split(
 
 
 def main() -> None:
+    """Create the requested number of deterministic poem-level stratified split sets."""
     ap = argparse.ArgumentParser()
     ap.add_argument("--input", required=True, help="Path to input TSV")
     ap.add_argument("--outdir", required=True, help="Output directory")
@@ -252,11 +259,13 @@ def main() -> None:
     if args.poem_label == "rounded_mean":
 
         def pl(values: pd.Series) -> int:
+            """Compute the stratification label for one poem using the selected strategy."""
             return int(np.rint(values.mean()))
 
     else:
 
         def pl(values: pd.Series) -> int:
+            """Compute the stratification label for one poem using the selected strategy."""
             vc = values.round().astype(int).value_counts()
             return int(vc.idxmax())
 

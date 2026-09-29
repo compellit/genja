@@ -1,3 +1,5 @@
+"""Build multilingual splits with GL+ES+DE training data and Galician evaluation data."""
+
 from __future__ import annotations
 
 import argparse
@@ -16,6 +18,7 @@ REQUIRED_COLUMNS = ["source", "line1", "line2", "value"]
 
 
 def parse_args() -> argparse.Namespace:
+    """Parse input split roots, output directory, and overwrite behavior."""
     parser = argparse.ArgumentParser(
         description="Create GL+ES+DE split folders by copying GL+ES splits and appending DE train rows to each train.tsv."
     )
@@ -31,6 +34,7 @@ def parse_args() -> argparse.Namespace:
 
 
 def find_split_dirs(root: Path) -> list[Path]:
+    """Return sorted directories containing complete train/dev/test splits."""
     split_dirs = []
     for path in sorted(root.iterdir()):
         if not path.is_dir():
@@ -43,6 +47,7 @@ def find_split_dirs(root: Path) -> list[Path]:
 
 
 def read_tsv(path: Path) -> pd.DataFrame:
+    """Read a TSV while preserving literal text and empty strings."""
     return pd.read_csv(
         path,
         sep="\t",
@@ -54,6 +59,7 @@ def read_tsv(path: Path) -> pd.DataFrame:
 
 
 def validate_matching_splits(base_split_dirs: list[Path], other_root: Path) -> list[tuple[Path, Path]]:
+    """Pair every GL+ES split with its German counterpart and validate its files."""
     pairs: list[tuple[Path, Path]] = []
     for base_split_dir in base_split_dirs:
         other_split_dir = other_root / base_split_dir.name
@@ -67,6 +73,7 @@ def validate_matching_splits(base_split_dirs: list[Path], other_root: Path) -> l
 
 
 def select_merge_columns(base_train_df: pd.DataFrame, other_train_df: pd.DataFrame, split_name: str) -> list[str]:
+    """Validate required fields and return the shared training-table schema."""
     missing_required_in_base = [col for col in REQUIRED_COLUMNS if col not in base_train_df.columns]
     missing_required_in_other = [col for col in REQUIRED_COLUMNS if col not in other_train_df.columns]
     if missing_required_in_base or missing_required_in_other:
@@ -82,6 +89,7 @@ def select_merge_columns(base_train_df: pd.DataFrame, other_train_df: pd.DataFra
 
 
 def main() -> None:
+    """Copy GL+ES splits and append the matching German training rows."""
     args = parse_args()
     gl_es_splits_dir = args.gl_es_splits_dir.expanduser().resolve()
     de_splits_dir = args.de_splits_dir.expanduser().resolve()

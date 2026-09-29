@@ -1,3 +1,5 @@
+"""Render tabular and graphical views of a micro-aggregated confusion matrix."""
+
 from __future__ import annotations
 
 import argparse
@@ -18,6 +20,7 @@ rcParams["font.family"] = ["TeX Gyre Heros", "Arial", "sans-serif"]
 
 
 def parse_args() -> argparse.Namespace:
+    """Parse the input matrix path and output naming options."""
     parser = argparse.ArgumentParser(
         description="Render the micro-aggregated confusion matrix and its row-normalized heatmap."
     )
@@ -28,16 +31,19 @@ def parse_args() -> argparse.Namespace:
 
 
 def normalize_rows(cm: np.ndarray) -> np.ndarray:
+    """Convert confusion counts to per-reference-label proportions."""
     row_sums = cm.sum(axis=1, keepdims=True)
     return np.divide(cm.astype(np.float64), row_sums, where=row_sums != 0)
 
 
 def save_dataframe(df: pd.DataFrame, path: Path) -> None:
+    """Write a labeled matrix DataFrame as a TSV file."""
     path.parent.mkdir(parents=True, exist_ok=True)
     df.to_csv(path, sep="\t", index=True)
 
 
 def save_text(cm: np.ndarray, cm_norm: np.ndarray, path: Path) -> None:
+    """Write raw and row-normalized matrices in a human-readable text format."""
     path.parent.mkdir(parents=True, exist_ok=True)
     with open(path, "w", encoding="utf-8") as handle:
         handle.write("Micro-aggregated confusion matrix (rows=true, cols=pred)\n")
@@ -47,6 +53,7 @@ def save_text(cm: np.ndarray, cm_norm: np.ndarray, path: Path) -> None:
 
 
 def save_heatmap(cm: np.ndarray, cm_norm: np.ndarray, path: Path) -> None:
+    """Render a row-normalized heatmap annotated with proportions and counts."""
     path.parent.mkdir(parents=True, exist_ok=True)
     fig, ax = plt.subplots(figsize=(6, 5))
     im = ax.imshow(cm_norm, cmap="Blues", vmin=0.0, vmax=1.0)
@@ -69,6 +76,7 @@ def save_heatmap(cm: np.ndarray, cm_norm: np.ndarray, path: Path) -> None:
 
 
 def main() -> None:
+    """Load a confusion matrix and export raw, normalized, text, and image views."""
     args = parse_args()
     cm_path = args.cm_path.expanduser().resolve()
     logs_dir = args.logs_dir.expanduser().resolve()
