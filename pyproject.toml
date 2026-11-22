@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "genja-verse"
+version = "0.1.0"
+description = "Enjambment classification for Galician poetry (Genja)"
+readme = "README.md"
+license = "GPL-3.0-only"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+dependencies = [
+    "torch",
+    "transformers",
+]
+authors = [
+    { name = "Anxo Alonso Pérez" },
+    { name = "Pablo Ruiz Fabo" },
+]
+keywords = ["Galician", "poetry", "enjambment"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Natural Language :: Galician",
+    "Topic :: Text Processing :: Linguistic",
+]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.scripts]
+genja-verse = "genja_verse.cli:main"

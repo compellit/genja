@@ -1,0 +1,59 @@
+cff-version: 1.2.0
+message: "The software can be cited as follows."
+type: software
+title: "Genja: Enjambment Classification for Galician Poetry"
+abstract: "Enjambment classification for Galician poetry: a fine-tuned transformer model assigns Wesling's grammatical-ranking labels to the break between consecutive verse lines. Includes the training and evaluation code and results of the experiments with Galician, Spanish and German data."
+authors:
+  - family-names: Alonso Pérez
+    given-names: Anxo
+    affiliation: "CiTIUS, Universidade de Santiago de Compostela"
+    orcid: "https://orcid.org/0009-0007-0143-2656"
+  - family-names: Ruiz Fabo
+    given-names: Pablo
+    affiliation: "CiTIUS, Universidade de Santiago de Compostela"
+    orcid: "https://orcid.org/0000-0002-4349-4835"
+repository-code: "https://github.com/compellit/genja"
+license: GPL-3.0-only
+keywords:
+  - Galician
+  - poetry
+  - enjambment
+references:
+  - type: generic
+    title: "O GalAPAgoS (Galician Automatic Poetry Analysis System) comeza a camiñar"
+    notes: "Poster"
+    authors:
+      - family-names: Alonso Pérez
+        given-names: Anxo
+      - family-names: Ruiz Fabo
+        given-names: Pablo
+      - family-names: Haider
+        given-names: Thomas
+      - family-names: Rodríguez Fernández
+        given-names: Pablo
+      - family-names: Gamallo
+        given-names: Pablo
+    year: 2026
+    conference:
+      name: "III Xeira CLARIAH-GAL"
+      city: "Santiago de Compostela"
+      date-start: 2026-05-29
+      date-end: 2026-05-29
+    doi: 10.5281/zenodo.20554753
+  - type: article
+    title: "Enjambement as syntactic disruption in historical and contemporary German and Spanish poetry"
+    authors:
+      - family-names: Haider
+        given-names: Thomas
+      - family-names: Ruiz Fabo
+        given-names: Pablo
+      - family-names: Baumann
+        given-names: Timo
+      - family-names: Martínez Cantón
+        given-names: Clara Isabel
+    year: 2026
+    journal: "Computational Humanities Research"
+    publisher:
+      name: Cambridge University Press
+    status: in-press
+    doi: 10.1017/chr.2026.10050
