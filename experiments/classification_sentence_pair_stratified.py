@@ -61,7 +61,7 @@ DEFAULT_FULL_DETERMINISM = True
 DEFAULT_MODEL_REVISION = "main"
 
 GLOBAL_RUNS_SUMMARY = "all_stratified_runs_summary.tsv"
-PROJECT_ROOT = Path(__file__).resolve().parent
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
 
 
 def portable_path(path: Path | str) -> str:

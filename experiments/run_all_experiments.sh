@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Reproduce the complete experiment matrix in dependency order.
 #
-# Usage: PYTHON=python ./run_all_experiments.sh [RESULTS_ROOT]
+# Usage: PYTHON=python experiments/run_all_experiments.sh [RESULTS_ROOT]
 #   RESULTS_ROOT defaults to results. Existing experiments with summary.json are
 #   skipped, so an interrupted matrix can be resumed safely. Set DRY_RUN=1 to
 #   print the 60 planned experiments without training. The launcher validates the
@@ -9,7 +9,7 @@
 #   trains ES checkpoints before using them to initialize the ES -> GL runs.
 set -Eeuo pipefail
 
-cd "$(dirname "${BASH_SOURCE[0]}")"
+cd "$(dirname "${BASH_SOURCE[0]}")/.."
 
 PYTHON="${PYTHON:-python}"
 RESULTS_ROOT="${1:-results}"
@@ -27,7 +27,7 @@ expected = {
 }
 wrong = {p: (m.version(p), v) for p, v in expected.items() if m.version(p).split("+")[0] != v}
 if sys.version_info[:2] != (3, 12) or wrong:
-    raise SystemExit(f"Expected Python 3.12 and requirements.txt exactly; mismatches: {wrong}")
+    raise SystemExit(f"Expected Python 3.12 and experiments/requirements.txt exactly; mismatches: {wrong}")
 import torch
 if not torch.cuda.is_available():
     raise SystemExit("CUDA GPU required")
@@ -72,7 +72,7 @@ run_experiment() {
   fi
 
   echo "[START] $family / $prefix / $model@$revision"
-  "$PYTHON" classification_sentence_pair_stratified.py \
+  "$PYTHON" experiments/classification_sentence_pair_stratified.py \
     --splits-dir "$splits" \
     --output-dir "$output_dir" \
     --run-prefix "$prefix" \
@@ -103,7 +103,7 @@ run_family() {
 
 ES_GL_SPLITS=data/es_train_gl_eval_splits
 if [[ ! -d "$ES_GL_SPLITS/split_5" ]]; then
-  "$PYTHON" scripts/build_es_train_gl_eval_splits.py
+  "$PYTHON" experiments/build_es_train_gl_eval_splits.py
 fi
 
 run_family gl data/gl_splits ""
@@ -157,7 +157,7 @@ for es_split in 1 2 3 4 5; do
     fi
 
     echo "[START] gl_after_es / ES split $es_split / $model_key"
-    "$PYTHON" classification_sentence_pair_stratified.py \
+    "$PYTHON" experiments/classification_sentence_pair_stratified.py \
       --splits-dir data/gl_splits \
       --output-dir "$output_dir" \
       --run-name "$model_key" \
