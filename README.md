@@ -113,6 +113,16 @@ classifier.predict_pairs([("É de xente de paz. Eu sonvos ave", "De pio morosiñ
 # [{'label': 2, 'prob_2': 0.9967, 'prob_3': 0.0013, 'prob_4': 0.0009, 'prob_5': 0.0012}]
 ```
 
+### Speed
+
+The model is downloaded once and kept in the Hugging Face cache
+(`~/.cache/huggingface/hub/`). It is loaded into memory once per run of
+`genja-verse`, or once per `EnjambmentClassifier`, which takes a few seconds.
+To process many documents, put them in one table, or loop over them in Python
+with a single classifier, rather than running the command once per file.
+Long-running applications, such as web services, should create the classifier
+once and reuse it.
+
 ## Model
 
 The model is BERT-GL ([`marcosgg/bert-base-gl-cased`](https://huggingface.co/marcosgg/bert-base-gl-cased))
