@@ -124,6 +124,14 @@ Galician test set is 0.810. The experiments and their results are described in
 
 The annotated corpora (training and test) are not included yet.
 
+## Citation
+
+Anxo Alonso Pérez and Pablo Ruiz Fabo (2026). Genja: Galician Enjambment
+Analyzer. CiTIUS, Universidade de Santiago de Compostela.
+https://github.com/compellit/genja
+
+The approach follows Haider et al. (2026), in the references below.
+
 ## References
 
 For the **tool**:
