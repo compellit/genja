@@ -116,12 +116,22 @@ classifier.predict_pairs([("É de xente de paz. Eu sonvos ave", "De pio morosiñ
 ### Speed
 
 The model is downloaded once and kept in the Hugging Face cache
-(`~/.cache/huggingface/hub/`). It is loaded into memory once per run of
-`genja-verse`, or once per `EnjambmentClassifier`, which takes a few seconds.
-To process many documents, put them in one table, or loop over them in Python
-with a single classifier, rather than running the command once per file.
-Long-running applications, such as web services, should create the classifier
-once and reuse it.
+(`~/.cache/huggingface/hub/`), but loading it into memory takes a few seconds
+each time. To process many poems:
+
+- **Command line:** the model is loaded once per run of `genja-verse`. Put all
+  the poems in one TSV file, with a different `poem_id` for each poem (see the
+  table format above), rather than running the command once per poem or file.
+- **Python:** the model is loaded when an `EnjambmentClassifier` is created.
+  Create it once and reuse it for all the poems:
+
+  ```python
+  classifier = EnjambmentClassifier()
+  results = [classifier.predict_poem(lines) for lines in poems]
+  ```
+
+  If you implement a long-running application, such as a web service, it
+  should also create the classifier once and keep it.
 
 ## Model
 
