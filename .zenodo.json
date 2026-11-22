@@ -21,14 +21,19 @@
   ],
   "related_identifiers": [
     {
+      "identifier": "10.5281/zenodo.20554753",
+      "relation": "references",
+      "resource_type": "poster"
+    },
+    {
       "identifier": "10.1017/chr.2026.10050",
       "relation": "references",
       "resource_type": "publication-article"
     },
     {
-      "identifier": "10.5281/zenodo.20554753",
+      "identifier": "10.18653/v1/2021.acl-long.281",
       "relation": "references",
-      "resource_type": "poster"
+      "resource_type": "publication-conferencepaper"
     }
   ],
   "license": "gpl-3.0-only",

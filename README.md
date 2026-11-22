@@ -130,8 +130,6 @@ Anxo Alonso Pérez and Pablo Ruiz Fabo (2026). Genja: Galician Enjambment
 Analyzer. CiTIUS, Universidade de Santiago de Compostela.
 https://github.com/compellit/genja
 
-The approach follows Haider et al. (2026), in the references below.
-
 ## References
 
 For the **tool**:
@@ -141,7 +139,6 @@ Pablo Gamallo (2026). O GalAPAgoS (Galician Automatic Poetry Analysis System)
 comeza a camiñar. Poster, III Xeira CLARIAH-GAL, Santiago de Compostela.
 https://doi.org/10.5281/zenodo.20554753
 
-
 For the **approach** to automatic enjambment analysis:
 
 Thomas Haider, Pablo Ruiz Fabo, Timo Baumann and Clara Isabel Martínez Cantón
@@ -149,12 +146,14 @@ Thomas Haider, Pablo Ruiz Fabo, Timo Baumann and Clara Isabel Martínez Cantón
 German and Spanish poetry. *Computational Humanities Research*, in press.
 https://doi.org/10.1017/chr.2026.10050 (DOI reserved, does not resolve yet)
 
-
 For the **base model**:
 
-Garcia, M. (2021). Exploring the Representation of Word Meanings in Context: A Case Study on Homonymy and Synonymy. In C. Zong, F. Xia, W. Li, & R. Navigli (Eds), Proceedings of the 59th Annual Meeting of the Association for Computational Linguistics and the 11th International Joint Conference on Natural Language Processing (Volume 1: Long Papers) (pp. 3625–3640). Association for Computational Linguistics. https://doi.org/10.18653/v1/2021.acl-long.281
-
-
+Marcos Garcia (2021). Exploring the Representation of Word Meanings in Context:
+A Case Study on Homonymy and Synonymy. In *Proceedings of the 59th Annual
+Meeting of the Association for Computational Linguistics and the 11th
+International Joint Conference on Natural Language Processing (Volume 1: Long
+Papers)*, pages 3625-3640. Association for Computational Linguistics.
+https://doi.org/10.18653/v1/2021.acl-long.281
 
 ## License
 
