@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "The software can be cited as follows."
 type: software
-title: "Genja: Enjambment Classification for Galician Poetry"
-abstract: "Enjambment classification for Galician poetry: a fine-tuned transformer model assigns Wesling's grammatical-ranking labels to the break between consecutive verse lines. Includes the training and evaluation code and results of the experiments with Galician, Spanish and German data."
+title: "Genja: Galician Enjambment Analyzer"
+abstract: "Enjambment classification for Galician poetry: a fine-tuned transformer model assigns a label from Wesling's hierarchy of grammatical boundaries to the break between consecutive verse lines, following Haider et al. Includes the training and evaluation code and results of the experiments with Galician, Spanish and German data."
 authors:
   - family-names: Alonso Pérez
     given-names: Anxo
@@ -19,6 +19,23 @@ keywords:
   - poetry
   - enjambment
 references:
+  - type: article
+    title: "Enjambement as syntactic disruption in historical and contemporary German and Spanish poetry"
+    authors:
+      - family-names: Haider
+        given-names: Thomas
+      - family-names: Ruiz Fabo
+        given-names: Pablo
+      - family-names: Baumann
+        given-names: Timo
+      - family-names: Martínez Cantón
+        given-names: Clara Isabel
+    year: 2026
+    journal: "Computational Humanities Research"
+    publisher:
+      name: Cambridge University Press
+    status: in-press
+    doi: 10.1017/chr.2026.10050
   - type: generic
     title: "O GalAPAgoS (Galician Automatic Poetry Analysis System) comeza a camiñar"
     notes: "Poster"
@@ -40,20 +57,3 @@ references:
       date-start: 2026-05-29
       date-end: 2026-05-29
     doi: 10.5281/zenodo.20554753
-  - type: article
-    title: "Enjambement as syntactic disruption in historical and contemporary German and Spanish poetry"
-    authors:
-      - family-names: Haider
-        given-names: Thomas
-      - family-names: Ruiz Fabo
-        given-names: Pablo
-      - family-names: Baumann
-        given-names: Timo
-      - family-names: Martínez Cantón
-        given-names: Clara Isabel
-    year: 2026
-    journal: "Computational Humanities Research"
-    publisher:
-      name: Cambridge University Press
-    status: in-press
-    doi: 10.1017/chr.2026.10050

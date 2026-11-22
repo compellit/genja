@@ -1,6 +1,6 @@
 {
-  "title": "Genja: Enjambment Classification for Galician Poetry",
-  "description": "<p>Genja classifies enjambment in Galician poetry: a fine-tuned transformer model assigns Wesling's grammatical-ranking labels (2-5) to the break between each verse line and the next. The repository also contains the training and evaluation code and the results of the experiments with Galician, Spanish and German data.</p>",
+  "title": "Genja: Galician Enjambment Analyzer",
+  "description": "<p>Genja classifies enjambment in Galician poetry: a fine-tuned transformer model assigns a label from Wesling's hierarchy of grammatical boundaries (2-5) to the break between each verse line and the next, following Haider et al. The repository also contains the training and evaluation code and the results of the experiments with Galician, Spanish and German data.</p>",
   "creators": [
     {
       "name": "Alonso Pérez, Anxo",
@@ -21,14 +21,14 @@
   ],
   "related_identifiers": [
     {
-      "identifier": "10.5281/zenodo.20554753",
-      "relation": "references",
-      "resource_type": "poster"
-    },
-    {
       "identifier": "10.1017/chr.2026.10050",
       "relation": "references",
       "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.5281/zenodo.20554753",
+      "relation": "references",
+      "resource_type": "poster"
     }
   ],
   "license": "gpl-3.0-only",

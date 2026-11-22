@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "genja-verse"
 version = "0.1.0"
-description = "Enjambment classification for Galician poetry (Genja)"
+description = "Enjambment classification for Galician poetry (Genja, Galician Enjambment Analyzer)"
 readme = "README.md"
 license = "GPL-3.0-only"
 license-files = ["LICENSE"]

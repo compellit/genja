@@ -1,9 +1,16 @@
 """Enjambment classification of consecutive verse lines.
 
 The model is a sequence-pair classifier: its input is a line and the line that
-follows it, and its output is one of Wesling's grammatical-ranking labels
-(2, 3, 4 or 5) for the break between the two. The last line of a poem is paired
-with ``EOT``, as in the training data.
+follows it, and its output is a label for the break between the two, from
+Wesling's hierarchy of grammatical boundaries:
+
+    2  the line break interrupts a phrase
+    3  it matches a phrase boundary (interrupts the clause)
+    4  it matches a clause boundary (interrupts a complex sentence)
+    5  it matches a sentence boundary (no enjambment)
+
+Label 1 of the hierarchy (the break interrupts a word) is not in the training
+data. The last line of a poem is paired with ``EOT``, as in the training data.
 """
 
 from __future__ import annotations

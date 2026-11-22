@@ -1,4 +1,4 @@
-"""Genja: enjambment classification for Galician poetry."""
+"""Genja (Galician Enjambment Analyzer): enjambment classification for Galician poetry."""
 
 from .classifier import DEFAULT_MODEL, EOT, LABELS, EnjambmentClassifier, poem_pairs
 

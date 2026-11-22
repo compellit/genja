@@ -56,7 +56,7 @@ def write_table(stream: TextIO, fieldnames: list[str], rows: list[dict]) -> None
 def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     parser = argparse.ArgumentParser(
         prog="genja-verse",
-        description="Classify enjambment in Galician poems (Wesling's grammatical ranking, labels 2-5).",
+        description="Classify enjambment in Galician poems: label 2-5 for the break after each verse (2 interrupts a phrase, 3 matches a phrase boundary, 4 a clause boundary, 5 a sentence boundary).",
     )
     parser.add_argument(
         "input",
