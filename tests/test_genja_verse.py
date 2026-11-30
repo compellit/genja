@@ -58,7 +58,7 @@ def test_model_prediction():
         classifier = EnjambmentClassifier(device="cpu")
     except Exception as error:  # no network, or no access to the model
         pytest.skip(f"model not available: {error}")
-    results = classifier.predict_poem(["É de xente de paz. Eu sonvos ave", "De pio morosiño y-áas de neve,"])
+    results = classifier.predict_poem(["A vos amiga q'hastra vós s'astreve", "É de xente de paz. Eu sonvos ave"])
     assert len(results) == 2
     for result in results:
         assert result["label"] in LABELS
