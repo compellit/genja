@@ -84,10 +84,10 @@ For example:
 
 ```text
 line_n	text	label	prob_2	prob_3	prob_4	prob_5
-1	A vos amiga q'hastra vós s'astreve	4	0.0006	0.0708	0.9258	0.0028
-2	É de xente de paz. Eu sonvos ave	2	0.9967	0.0013	0.0009	0.0012
-3	De pio morosiño y-áas de neve,	4	0.0008	0.0004	0.9983	0.0005
-4	Que só aniñar n'os campanarios sabe.	5	0.0005	0.0004	0.0010	0.9982
+1	A vos amiga q'hastra vós s'astreve	3	0.0003	0.9941	0.0034	0.0022
+2	É de xente de paz. Eu sonvos ave	2	0.9901	0.0082	0.0009	0.0008
+3	De pio morosiño y-áas de neve,	4	0.0005	0.0003	0.9989	0.0003
+4	Que só aniñar n'os campanarios sabe.	5	0.0005	0.0007	0.0007	0.9982
 ```
 
 `--model` selects another Hugging Face model or a local checkpoint directory,
@@ -106,11 +106,11 @@ classifier.predict_poem([
     "De pio morosiño y-áas de neve,",
     "Que só aniñar n'os campanarios sabe.",
 ])
-# [{'label': 4, 'prob_2': 0.0006, 'prob_3': 0.0708, 'prob_4': 0.9258, 'prob_5': 0.0028}, ...]
+# [{'label': 3, 'prob_2': 0.0003, 'prob_3': 0.9941, 'prob_4': 0.0034, 'prob_5': 0.0022}, ...]
 
 # Single line pairs, without pairing the last line with EOT:
 classifier.predict_pairs([("É de xente de paz. Eu sonvos ave", "De pio morosiño y-áas de neve,")])
-# [{'label': 2, 'prob_2': 0.9967, 'prob_3': 0.0013, 'prob_4': 0.0009, 'prob_5': 0.0012}]
+# [{'label': 2, 'prob_2': 0.9901, 'prob_3': 0.0082, 'prob_4': 0.0009, 'prob_5': 0.0008}]
 ```
 
 ### Speed
