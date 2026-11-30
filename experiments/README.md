@@ -240,7 +240,8 @@ Note that this is the single run with the highest test score, out of many, so
 configuration that is best on average is BERT-GL initialized from a
 Spanish-trained model: 0.796 ± 0.018 mean test macro-F1 over its 25 runs (five
 Spanish source splits × five Galician splits; range 0.762-0.833). The run above
-is the best run of that configuration.
+is the best run of that configuration, and is the model distributed with the
+package ([`compellit/genja-bert-gl`](https://huggingface.co/compellit/genja-bert-gl)).
 
 ## Inter-annotator agreement
 

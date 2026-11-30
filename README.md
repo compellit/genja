@@ -136,9 +136,13 @@ each time. To process many poems:
 ## Model
 
 The model is BERT-GL ([`marcosgg/bert-base-gl-cased`](https://huggingface.co/marcosgg/bert-base-gl-cased))
-fine-tuned on Galician, Spanish and German line pairs. Its test macro-F1 on a
-Galician test set is 0.810. The experiments and their results are described in
-[experiments/README.md](experiments/README.md).
+fine-tuned first on Spanish and then on Galician line pairs. This is the
+configuration that performs best on average in our experiments: mean test
+macro-F1 0.796 ± 0.018 over 25 runs (range 0.762-0.833). The distributed model
+is the best run of that configuration, with test macro-F1 0.833 on its Galician
+test set; as the highest of 25 runs, that score is optimistic, and performance
+on new poems is better estimated by the mean. The experiments and their results
+are described in [experiments/README.md](experiments/README.md).
 
 ## Data
 
@@ -164,7 +168,7 @@ For the **approach** to automatic enjambment analysis:
 Thomas Haider, Pablo Ruiz Fabo, Timo Baumann and Clara Isabel Martínez Cantón
 (2026). Enjambement as syntactic disruption in historical and contemporary
 German and Spanish poetry. *Computational Humanities Research*, in press.
-https://doi.org/10.1017/chr.2026.10050 (DOI reserved, does not resolve yet)
+https://doi.org/10.1017/chr.2026.10050
 
 For the **base model**:
 
