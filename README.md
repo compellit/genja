@@ -1,5 +1,7 @@
 # Genja
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24686437.svg)](https://doi.org/10.5281/zenodo.24686437)
+
 Galician Enjambment Analyzer · 🧞‍♀️
 
 Genja classifies the break between each verse line and the next in Galician
@@ -152,7 +154,7 @@ The annotated corpora (training and test) are not included yet.
 
 Anxo Alonso Pérez and Pablo Ruiz Fabo (2026). Genja: Galician Enjambment
 Analyzer. CiTIUS, Universidade de Santiago de Compostela.
-https://github.com/compellit/genja
+https://doi.org/10.5281/zenodo.24686437
 
 ## References
 
