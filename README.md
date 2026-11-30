@@ -170,6 +170,10 @@ Thomas Haider, Pablo Ruiz Fabo, Timo Baumann and Clara Isabel Martínez Cantón
 German and Spanish poetry. *Computational Humanities Research*, in press.
 https://doi.org/10.1017/chr.2026.10050
 
+Two of the experiment scripts are adapted from the code released with that
+paper (https://doi.org/10.5281/zenodo.21931031, CC BY 4.0); see
+[experiments/README.md](experiments/README.md#credits).
+
 For the **base model**:
 
 Marcos Garcia (2021). Exploring the Representation of Word Meanings in Context:

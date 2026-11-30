@@ -57,6 +57,23 @@ references:
       name: Cambridge University Press
     status: in-press
     doi: 10.1017/chr.2026.10050
+  - type: data
+    title: "Data and code for Enjambement as Syntactic Disruption in Historical and Contemporary German and Spanish Poetry"
+    notes: "Two experiment scripts are adapted from this record (CC BY 4.0)"
+    authors:
+      - family-names: Haider
+        given-names: Thomas
+      - family-names: Ruiz Fabo
+        given-names: Pablo
+      - family-names: Baumann
+        given-names: Timo
+      - family-names: Martínez Cantón
+        given-names: Clara Isabel
+    year: 2026
+    publisher:
+      name: Zenodo
+    license: CC-BY-4.0
+    doi: 10.5281/zenodo.21931031
   - type: conference-paper
     title: "Exploring the Representation of Word Meanings in Context: A Case Study on Homonymy and Synonymy"
     authors:

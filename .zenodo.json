@@ -31,6 +31,11 @@
       "resource_type": "publication-article"
     },
     {
+      "identifier": "10.5281/zenodo.21931031",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    },
+    {
       "identifier": "10.18653/v1/2021.acl-long.281",
       "relation": "references",
       "resource_type": "publication-conferencepaper"
