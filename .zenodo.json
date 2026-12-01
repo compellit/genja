@@ -1,6 +1,6 @@
 {
   "title": "Genja: Galician Enjambment Analyzer",
-  "description": "<p>Genja classifies enjambment in Galician poetry: a fine-tuned transformer model assigns a label from Wesling's hierarchy of grammatical boundaries (2-5) to the break between each verse line and the next, following Haider et al. The repository also contains the training and evaluation code and the results of the experiments with Galician, Spanish and German data.</p>",
+  "description": "<p>Genja classifies enjambment in Galician poetry: a fine-tuned transformer model assigns a label from Wesling's hierarchy of grammatical boundaries (2-5) to the break between each verse line and the next, following Haider et al. (2026). The repository also contains the training and evaluation code and the results of the experiments with Galician, Spanish and German data.</p>",
   "creators": [
     {
       "name": "Alonso Pérez, Anxo",
@@ -39,6 +39,11 @@
       "identifier": "10.18653/v1/2021.acl-long.281",
       "relation": "references",
       "resource_type": "publication-conferencepaper"
+    },
+    {
+      "identifier": "https://huggingface.co/compellit/genja-bert-gl",
+      "relation": "isSupplementedBy",
+      "resource_type": "model"
     }
   ],
   "license": "gpl-3.0-only",
