@@ -18,7 +18,8 @@ from __future__ import annotations
 import torch
 from transformers import AutoModelForSequenceClassification, AutoTokenizer
 
-DEFAULT_MODEL = "compellit/genja-bert-gl"
+# Anonymized for review: the fine-tuned model will be released on Hugging Face
+DEFAULT_MODEL = "anonymous/genja-bert-gl"
 LABELS = (2, 3, 4, 5)
 EOT = "EOT"
 MAX_LENGTH = 128  # maximum tokenized pair length, as in training

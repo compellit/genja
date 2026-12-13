@@ -13,8 +13,8 @@ metrics, classification reports, confusion matrices and per-item test
 predictions. The text of some Galician poems and of the German poems is
 withheld in the data and the predictions (see
 [data/README.md](../data/README.md#withheld-text)). Model weights are not
-included; the model used by the `genja-verse` package is on Hugging Face (see
-the main [README](../README.md)).
+included; the model used by the `genja-verse` package will be released on
+Hugging Face (see the main [README](../README.md)).
 
 Run all commands from the repository root.
 
@@ -266,7 +266,8 @@ configuration that is best on average is BERT-GL initialized from a
 Spanish-trained model: 0.796 ± 0.018 mean test macro-F1 over its 25 runs (five
 Spanish source splits × five Galician splits; range 0.762-0.833). The run above
 is the best run of that configuration, and is the model distributed with the
-package ([`compellit/genja-bert-gl`](https://huggingface.co/compellit/genja-bert-gl)).
+package (to be released on Hugging Face; not available during the anonymous
+review period).
 
 ## Inter-annotator agreement
 

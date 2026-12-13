@@ -1,7 +1,5 @@
 # Genja
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24686437.svg)](https://doi.org/10.5281/zenodo.24686437)
-
 Galician Enjambment Analyzer · 🧞‍♀️
 
 Genja classifies the break between each verse line and the next in Galician
@@ -30,15 +28,15 @@ German data (see [experiments/](experiments/)).
 
 ## Installation
 
+From the repository folder:
+
 ```bash
-git clone https://github.com/compellit/genja
-cd genja
 pip install .
 ```
 
-This installs PyTorch and Transformers if needed. The model,
-[`compellit/genja-bert-gl`](https://huggingface.co/compellit/genja-bert-gl), is
-downloaded from Hugging Face on first use (about 700 MB). A GPU is used if
+This installs PyTorch and Transformers if needed. The model (about 700 MB)
+will be released on Hugging Face, and downloaded from there on first use; it
+is not available during the anonymous review period. A GPU is used if
 available, but not needed.
 
 On Linux, the default PyTorch build includes the CUDA libraries (several GB).
@@ -154,20 +152,7 @@ German data of Haider et al. 2026), with their train/dev/test splits, are in
 the German poems is withheld; see [data/README.md](data/README.md) for
 provenance and licenses.
 
-## Citation
-
-Anxo Alonso Pérez and Pablo Ruiz Fabo (2026). Genja: Galician Enjambment
-Analyzer. CiTIUS, Universidade de Santiago de Compostela.
-https://doi.org/10.5281/zenodo.24686437
-
 ## References
-
-For the **tool**:
-
-Anxo Alonso Pérez, Pablo Ruiz Fabo, Thomas Haider, Pablo Rodríguez Fernández and
-Pablo Gamallo (2026). O GalAPAgoS (Galician Automatic Poetry Analysis System)
-comeza a camiñar. Poster, III Xeira CLARIAH-GAL, Santiago de Compostela.
-https://doi.org/10.5281/zenodo.20554753
 
 For the **approach** to automatic enjambment analysis:
 

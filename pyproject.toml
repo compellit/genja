@@ -14,10 +14,6 @@ dependencies = [
     "torch",
     "transformers",
 ]
-authors = [
-    { name = "Anxo Alonso Pérez" },
-    { name = "Pablo Ruiz Fabo" },
-]
 keywords = ["Galician", "poetry", "enjambment"]
 classifiers = [
     "Programming Language :: Python :: 3",
