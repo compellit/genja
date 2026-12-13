@@ -7,12 +7,14 @@ with labels from Wesling's hierarchy of grammatical boundaries (`2`-`5`, see the
 transformer models trained on Galician (GL), Spanish (ES) and German (DE) data,
 multilingual training, and transfer to Galician.
 
-The repository includes aggregate and per-split metrics, classification reports
-and confusion matrices. The annotated data, and the per-item test predictions
-(which contain the verse text), are not included yet: their provenance and
-licensing are being checked. Model weights are not included either; the model
-used by the `genja-verse` package is on Hugging Face (see the main
-[README](../README.md)).
+The repository includes the annotated data and splits (in
+[data/](../data/), see its [README](../data/README.md)), and, for each run,
+metrics, classification reports, confusion matrices and per-item test
+predictions. The text of some Galician poems and of the German poems is
+withheld in the data and the predictions (see
+[data/README.md](../data/README.md#withheld-text)). Model weights are not
+included; the model used by the `genja-verse` package is on Hugging Face (see
+the main [README](../README.md)).
 
 Run all commands from the repository root.
 
@@ -32,9 +34,9 @@ python -m pip check
 
 ## Data
 
-The annotated data are not published yet: their provenance and licensing are
-being checked. This section describes the format and folders the scripts
-expect.
+The data are in `data/`; see [data/README.md](../data/README.md) for their
+provenance, licenses and the withheld text. This section describes the
+format and folders the scripts expect.
 
 Models consume tab-separated files with these required columns:
 
@@ -167,7 +169,13 @@ run_split_*/
   confusion_matrix_row_normalized.npy
   metrics.json
   per_label.tsv
+  test_predictions.tsv
 ```
+
+`test_predictions.tsv` has one row per test line pair, in the order of the
+split's `test.tsv`: the two lines, the gold and predicted labels (as labels
+`2`-`5` and as classifier IDs `0`-`3`), and whether the prediction is
+correct.
 
 The `best_checkpoint` and `best_model_dir` fields record repository-relative
 training locations; the model files themselves are not included.
@@ -262,13 +270,16 @@ often 3 and 4 (phrase boundary versus clause boundary):
 | **4** | 2 | 18 | 115 | 7 |
 | **5** | 0 | 0 | 8 | 60 |
 
-The annotation tables are not published yet (see [Data](#data)). With
-`data/train_gl.tsv` and `data/train_iaa.tsv` in place, the line-by-line
-comparison is written to `logs/train_iaa_cf.tsv` by:
+`compare_enj_annots.py` writes a line-by-line comparison of the two annotations
+(`data/train_gl.tsv` and `data/train_iaa.tsv`) to `logs/train_iaa_cf.tsv`:
 
 ```bash
 python experiments/compare_enj_annots.py --run-number 1
 ```
+
+It matches the lines of the two files by their text, so it needs the text
+withheld in the published data (see
+[data/README.md](../data/README.md#withheld-text)).
 
 ## Credits
 

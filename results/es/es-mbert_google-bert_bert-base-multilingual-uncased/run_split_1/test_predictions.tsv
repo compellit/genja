@@ -1,0 +1,360 @@
+line1	line2	gold_encoded_label	gold_label	pred_encoded_label	predicted_label	correct
+Dime, ¿qué huerto quieres abonar con nuestra podredumbre?	¿Temes que se te sequen los grandes rosales del día, las tristes azucenas letales de tus noches?	3	5	3	5	True
+por qué mil millones de cadáveres se pudren lentamente en el mundo.	Dime, ¿qué huerto quieres abonar con nuestra podredumbre?	3	5	3	5	True
+por qué se pudren más de un millón de cadáveres en esta ciudad de Madrid,	por qué mil millones de cadáveres se pudren lentamente en el mundo.	2	4	2	4	True
+Y paso largas horas preguntándole a Dios, preguntándole por qué se pudre lentamente mi alma,	por qué se pudren más de un millón de cadáveres en esta ciudad de Madrid,	2	4	2	4	True
+Y paso largas horas gimiendo como el huracán, ladrando como un perro enfurecido, fluyendo como la leche de la ubre caliente de una gran vaca amarilla.	Y paso largas horas preguntándole a Dios, preguntándole por qué se pudre lentamente mi alma,	2	4	3	5	False
+y paso largas horas oyendo gemir al huracán, o ladrar los perros, o fluir blandamente la luz de la luna.	Y paso largas horas gimiendo como el huracán, ladrando como un perro enfurecido, fluyendo como la leche de la ubre caliente de una gran vaca amarilla.	3	5	3	5	True
+A veces en la noche yo me revuelvo y me incorporo en este nicho en el que hace 45 años que me pudro,	y paso largas horas oyendo gemir al huracán, o ladrar los perros, o fluir blandamente la luz de la luna.	2	4	2	4	True
+¿Temes que se te sequen los grandes rosales del día, las tristes azucenas letales de tus noches?	EOT	3	5	3	5	True
+Madrid es una ciudad de más de un millón de cadáveres (según las últimas estadísticas).	A veces en la noche yo me revuelvo y me incorporo en este nicho en el que hace 45 años que me pudro,	3	5	3	5	True
+¡que se me va!, ¡que se pierde	su reino entre mis caballos!	3	5	1	3	False
+Sujetadme el cuerpo, ¡pronto!	¡que se me va!, ¡que se pierde	3	5	3	5	True
+¡Qué primavera de nieve!	Sujetadme el cuerpo, ¡pronto!	3	5	3	5	True
+redondos, limpios, desnudos...	¡Qué primavera de nieve!	3	5	3	5	True
+Ya vuelven	redondos, limpios, desnudos...	1	3	1	3	True
+sobre las aguas...	Ya vuelven	3	5	2	4	False
+saltan por la luz, se pierden	sobre las aguas...	1	3	1	3	True
+¡Qué puertas cruza la Muerte!	¡Pronto, que el reino se escapa!	3	5	3	5	True
+¡Pronto, que el reino se escapa!	¡Que se derrumban mis sienes!	3	5	3	5	True
+¡Que se derrumban mis sienes!	¡Qué remolino en mis ojos!	3	5	3	5	True
+¡Qué remolino en mis ojos!	¡Qué galopar en mi frente!	3	5	3	5	True
+¡Qué galopar en mi frente!	¡Qué caballos de blancura	3	5	3	5	True
+¡Qué caballos de blancura	mi sangre en el cielo vierte!	1	3	1	3	True
+mi sangre en el cielo vierte!	Ya van por el viento, suben,	3	5	3	5	True
+Ligero, el mundo amanece...	EOT	3	5	3	5	True
+¡que lo hacen pedazos, vivo,	bajo sus cascos celestes!	1	3	1	3	True
+bajo sus cascos celestes!	¡Pronto, que el reino se acaba!	3	5	3	5	True
+¡Pronto, que el reino se acaba!	¡Ya se le tronchan las fuentes!	3	5	3	5	True
+¡Ya se le tronchan las fuentes!	¡Ay, limpias yeguas del aire!	3	5	3	5	True
+¡Ay, limpias yeguas del aire!	¡Ay, banderas de mi frente!	3	5	3	5	True
+¡Ay, banderas de mi frente!	¡Qué galopar en mis ojos!	3	5	3	5	True
+¡Qué galopar en mis ojos!	Ligero, el mundo amanece...	3	5	3	5	True
+¡Qué silencios tumba el alma!	¡Qué puertas cruza la Muerte!	3	5	3	5	True
+¡Pronto, de prisa, mi reino,	que se me escapa, que huye,	3	5	2	4	False
+que se me escapa, que huye,	que se me va por las fuentes!	2	4	2	4	True
+que se me va por las fuentes!	¡Qué luces, qué cuchilladas	3	5	3	5	True
+¡Qué luces, qué cuchilladas	sobre sus torres enciende!	1	3	1	3	True
+sobre sus torres enciende!	Los brazos de mi corona,	3	5	3	5	True
+Los brazos de mi corona,	¡qué ramas al cielo tienden!	1	3	2	4	False
+¡qué ramas al cielo tienden!	¡Qué silencios tumba el alma!	3	5	3	5	True
+su reino entre mis caballos!	¡que lo arrastran!, ¡que lo hieren!	3	5	3	5	True
+Ya van por el viento, suben,	saltan por la luz, se pierden	2	4	2	4	True
+¡que lo arrastran!, ¡que lo hieren!	¡que lo hacen pedazos, vivo,	3	5	3	5	True
+Solsticios y equinoccios alumbraron	con su cambiante luz, su vario cielo,	1	3	1	3	True
+y más cuerpos, fundiéndose incesantes	en otro cuerpo nuevo.	1	3	1	3	True
+el viaje milenario de mi carne	trepando por los siglos y los huesos.	1	3	1	3	True
+trepando por los siglos y los huesos.	De su pasaje lento y doloroso	3	5	3	5	True
+De su pasaje lento y doloroso	de su huida hasta el fin, sobreviviendo	1	3	0	2	False
+en otro cuerpo nuevo.	Solsticios y equinoccios alumbraron	3	5	3	5	True
+Para que yo me llame Ángel González,	para que mi ser pese sobre el suelo,	2	4	2	4	True
+para que mi ser pese sobre el suelo,	fue necesario un ancho espacio	2	4	1	3	False
+fue necesario un ancho espacio	y un largo tiempo:	1	3	1	3	True
+y un largo tiempo:	hombres de todo el mar y toda tierra,	2	4	2	4	True
+hombres de todo el mar y toda tierra,	fértiles vientres de mujer, y cuerpos	1	3	1	3	True
+fértiles vientres de mujer, y cuerpos	y más cuerpos, fundiéndose incesantes	0	2	1	3	False
+un escombro tenaz, que se resiste	a su ruina, que lucha contra el viento,	1	3	1	3	True
+de su huida hasta el fin, sobreviviendo	naufragios, aferrándose	1	3	1	3	True
+naufragios, aferrándose	al último suspiro de los muertos,	1	3	1	3	True
+al último suspiro de los muertos,	yo no soy más que el resultado, el fruto,	2	4	2	4	True
+yo no soy más que el resultado, el fruto,	lo que queda, podrido, entre los restos;	1	3	1	3	True
+lo que queda, podrido, entre los restos;	esto que veis aquí,	2	4	3	5	False
+esto que veis aquí,	tan sólo esto:	2	4	2	4	True
+tan sólo esto:	un escombro tenaz, que se resiste	2	4	1	3	False
+a su ruina, que lucha contra el viento,	que avanza por caminos que no llevan	2	4	2	4	True
+con su cambiante luz, su vario cielo,	el viaje milenario de mi carne	1	3	1	3	True
+fuerza del desaliento...	EOT	3	5	3	5	True
+que avanza por caminos que no llevan	a ningún sitio. El éxito	1	3	1	3	True
+de todos los fracasos. La enloquecida	fuerza del desaliento...	0	2	0	2	True
+a ningún sitio. El éxito	de todos los fracasos. La enloquecida	0	2	0	2	True
+De reclusión y de siesta.	En sí la luz se encarniza.	3	5	3	5	True
+Tercos, y en las sombras chispas	Estallan. Huele a un metal	1	3	1	3	True
+Ardor. Cornetines suenan	Tercos, y en las sombras chispas	1	3	1	3	True
+Calientes de ser! Se ahíncan,	Se obstinan profundamente	1	3	2	4	False
+¡Calientes minas del ser,	Calientes de ser! Se ahíncan,	1	3	1	3	True
+Profundizándose en minas.	¡Calientes minas del ser,	3	5	3	5	True
+Bajo agosto van los seres	Profundizándose en minas.	1	3	1	3	True
+De espíritus en sus dichas!	Bajo agosto van los seres	3	5	3	5	True
+¡Ardor: reconcentración	De espíritus en sus dichas!	0	2	0	2	True
+Se reconcentra amarilla.	¡Ardor: reconcentración	3	5	3	5	True
+Que ante el toro estupefacto	Se reconcentra amarilla.	1	3	1	3	True
+La unanimidad del día,	Que ante el toro estupefacto	2	4	2	4	True
+Y en el silencio se cierne	La unanimidad del día,	1	3	1	3	True
+Qué gravitación tranquila!	Y en el silencio se cierne	3	5	3	5	True
+¡Qué despejado lo azul,	Qué gravitación tranquila!	3	5	2	4	False
+La expectación. Ni respira.	¡Qué despejado lo azul,	3	5	3	5	True
+Redonda, compacta, muda,	La expectación. Ni respira.	1	3	1	3	True
+Cae de repente y se fija,	Redonda, compacta, muda,	1	3	1	3	True
+Pero sobre un redondel	Cae de repente y se fija,	1	3	1	3	True
+Masas en bloque. ¡Canícula	De bloques iluminados,	0	2	0	2	True
+De bloques iluminados,	Plenarios, para más vida!	0	2	0	2	True
+Plenarios, para más vida!	Todo en el ardor va a ser,	3	5	3	5	True
+Todo en el ardor va a ser,	Amor, lo que más sería.	1	3	1	3	True
+Amor, lo que más sería.	— ¡Ser más, ser lo más y ahora,	1	3	3	5	False
+— ¡Ser más, ser lo más y ahora,	Alzarme a la maravilla	1	3	1	3	True
+Alzarme a la maravilla	Tan mía, que está aquí ya,	0	2	1	3	False
+Tan mía, que está aquí ya,	Que me rige! La luz guía.	2	4	2	4	True
+Que me rige! La luz guía.	EOT	3	5	3	5	True
+Se obstinan profundamente	Masas en bloque. ¡Canícula	1	3	1	3	True
+En torno a casas henchidas	De reclusión y de siesta.	0	2	0	2	True
+Extramuros despoblados	En torno a casas henchidas	1	3	1	3	True
+Envolvente. Moles. Vibran	Extramuros despoblados	1	3	0	2	False
+Estallan. Huele a un metal	Envolvente. Moles. Vibran	0	2	0	2	True
+En sí la luz se encarniza.	¿Para quién el sol? Se juntan	3	5	3	5	True
+¿Quedará el ardor a solas	Con la tarde? Paz vacía:	1	3	1	3	True
+Los sueños de las avispas.	¿Quedará el ardor a solas	3	5	3	5	True
+¿Para quién el sol? Se juntan	Los sueños de las avispas.	1	3	1	3	True
+Sin un testigo, sin línea.	Pero sobre un redondel	2	4	3	5	False
+Con la tarde? Paz vacía:	Cielo abandonado al cielo,	2	4	2	4	True
+Cielo abandonado al cielo,	Sin un testigo, sin línea.	2	4	1	3	False
+Esto decía yo, cuando, riendo,	celestial ninfa apareció, y me dijo:	1	3	1	3	True
+del triunfo en el injusto regocijo».	Esto decía yo, cuando, riendo,	3	5	3	5	True
+manos inicuas, la virtud gimiendo	del triunfo en el injusto regocijo».	1	3	0	2	False
+» Vemos que vibran vitoriosas palmas	manos inicuas, la virtud gimiendo	1	3	1	3	True
+«¡Ciego!, ¿es la tierra el centro de las almas?»	EOT	3	5	3	5	True
+celestial ninfa apareció, y me dijo:	«¡Ciego!, ¿es la tierra el centro de las almas?»	2	4	2	4	True
+» ¿Quién da fuerzas al brazo, que robusto	hace a tus leyes firme resistencia,	1	3	1	3	True
+suba la fraude a tribunal augusto?	» ¿Quién da fuerzas al brazo, que robusto	3	5	3	5	True
+que, arrastrando prisiones la inocencia,	suba la fraude a tribunal augusto?	2	4	2	4	True
+¿por qué ha de permitir tu providencia,	que, arrastrando prisiones la inocencia,	1	3	2	4	False
+Dime, Padre común, pues eres justo,	¿por qué ha de permitir tu providencia,	2	4	2	4	True
+y que el celo, que más la reverencia,	gima a los pies del vencedor injusto?	2	4	1	3	False
+gima a los pies del vencedor injusto?	» Vemos que vibran vitoriosas palmas	3	5	3	5	True
+hace a tus leyes firme resistencia,	y que el celo, que más la reverencia,	2	4	2	4	True
+Como los pájaros, ellas,	tan pronto asoma en los cielos	1	3	1	3	True
+o el balido del cordero.	Como los pájaros, ellas,	3	5	3	5	True
+¡qué silencio en las iglesias!,	¡qué extrañeza entre los muertos!	3	5	3	5	True
+¡qué tristeza en aire y en cielo!,	¡qué silencio en las iglesias!,	3	5	3	5	True
+¡qué extrañeza entre los muertos!	EOT	3	5	3	5	True
+hay algo de candoroso,	de apacible y de halagüeño.	0	2	1	3	False
+Si por siempre enmudecieran,	¡qué tristeza en aire y en cielo!,	2	4	2	4	True
+por los llanos y los cerros,	hay algo de candoroso,	2	4	1	3	False
+le saludan con sus ecos.	Y en sus notas, que van prolongándose	3	5	3	5	True
+el primer rayo del alba,	le saludan con sus ecos.	2	4	2	4	True
+tan pronto asoma en los cielos	el primer rayo del alba,	1	3	1	3	True
+Yo las amo, yo las oigo	cual oigo el rumor del viento,	2	4	2	4	True
+el murmurar de la fuente	o el balido del cordero.	1	3	1	3	True
+cual oigo el rumor del viento,	el murmurar de la fuente	1	3	1	3	True
+de apacible y de halagüeño.	Si por siempre enmudecieran,	3	5	3	5	True
+Y en sus notas, que van prolongándose	por los llanos y los cerros,	1	3	1	3	True
+y que las dichas altas o menores	imitan en el suelo su corriente.	1	3	1	3	True
+debajo de los cielos superiores,	y que las dichas altas o menores	2	4	2	4	True
+¿quién puede amar seguro en su firmeza?	EOT	3	5	3	5	True
+imitan en el suelo su corriente.	Verá que, ni en amar, alguno alcanza	3	5	3	5	True
+firmeza (aunque la tenga en el tormento	de idolatrar un mármol con belleza).	1	3	0	2	False
+Verá que, ni en amar, alguno alcanza	firmeza (aunque la tenga en el tormento	1	3	1	3	True
+Porque, si todo amor es esperanza	y la esperanza es vínculo del viento,	2	4	2	4	True
+el rato que me hurtare a sus dolores	que el pecho que jamás sintió de amores	2	4	2	4	True
+que el pecho que jamás sintió de amores	empiece a confesar que amores siente.	1	3	1	3	True
+Yo cantaré de amor tan dulcemente	el rato que me hurtare a sus dolores	1	3	1	3	True
+y la esperanza es vínculo del viento,	¿quién puede amar seguro en su firmeza?	2	4	2	4	True
+de idolatrar un mármol con belleza).	Porque, si todo amor es esperanza	3	5	3	5	True
+Verá como no hay dicha permanente	debajo de los cielos superiores,	1	3	1	3	True
+empiece a confesar que amores siente.	Verá como no hay dicha permanente	3	5	3	5	True
+y pienso que me llaman, que me atraen	hacia sus salas húmedas.	1	3	1	3	True
+hacia sus salas húmedas.	Mas cuando ansiosa quiero	3	5	3	5	True
+y ellas de mí se burlan.	Y huyen abandonándome en la playa	3	5	3	5	True
+se hunde mi pie en la linfa transparente	y ellas de mí se burlan.	2	4	2	4	True
+sobre la arena, hasta mis pies rodando,	tentadoras me besan y me buscan.	2	4	2	4	True
+tentadoras me besan y me buscan.	Inquietas lamen de mi planta el borde,	3	5	3	5	True
+Inquietas lamen de mi planta el borde,	lánzanme airosas su nevada espuma,	2	4	2	4	True
+lánzanme airosas su nevada espuma,	y pienso que me llaman, que me atraen	2	4	2	4	True
+como en las tristes playas de la vida	me abandonó inconstante la fortuna.	1	3	1	3	True
+me abandonó inconstante la fortuna.	EOT	3	5	3	5	True
+Del mar azul las transparentes olas	mientras blandas murmuran	1	3	1	3	True
+mientras blandas murmuran	sobre la arena, hasta mis pies rodando,	1	3	1	3	True
+a la terrena, inacabable lucha,	como en las tristes playas de la vida	3	5	1	3	False
+Y huyen abandonándome en la playa	a la terrena, inacabable lucha,	1	3	1	3	True
+Mas cuando ansiosa quiero	seguirlas por la líquida llanura,	2	4	1	3	False
+seguirlas por la líquida llanura,	se hunde mi pie en la linfa transparente	2	4	2	4	True
+«¡Oh sagrado mar de España,	Famosa playa serena,	1	3	1	3	True
+De una galera turquesca,	Ambas manos en el remo	1	3	1	3	True
+Coronadas y soberbias,	» Tráeme nuevas de mi esposa,	2	4	2	4	True
+Las murallas de mi patria,	Coronadas y soberbias,	0	2	1	3	False
+Un forzado de Dragut	En la playa de Marbella	1	3	1	3	True
+En la playa de Marbella	Se quejaba al ronco son	1	3	1	3	True
+Se quejaba al ronco son	Del remo y de la cadena:	0	2	0	2	True
+Del remo y de la cadena:	«¡Oh sagrado mar de España,	3	5	2	4	False
+Teatro donde se han hecho	Cien mil navales tragedias!,	1	3	1	3	True
+Que me dice por sus letras;	» Porque si es verdad que llora	2	4	2	4	True
+Mi captiverio en tu arena,	Bien puedes al mar del Sur	2	4	2	4	True
+» Porque si es verdad que llora	Mi captiverio en tu arena,	1	3	1	3	True
+Vencer en lucientes perlas.	» Dame ya, sagrado mar,	3	5	3	5	True
+Las lágrimas y suspiros	Que me dice por sus letras;	2	4	2	4	True
+Y dime si han sido ciertas	Las lágrimas y suspiros	1	3	1	3	True
+» Tráeme nuevas de mi esposa,	Y dime si han sido ciertas	2	4	2	4	True
+Amarrado al duro banco	De una galera turquesca,	0	2	0	2	True
+Bien puedes al mar del Sur	Vencer en lucientes perlas.	1	3	1	3	True
+Siempre al remo condenado	A nadie matarán penas!»	2	4	1	3	False
+A nadie matarán penas!»	En esto se descubrieron	3	5	3	5	True
+Al forzado de su fuerza.	EOT	3	5	3	5	True
+Y el cómitre mandó usar	Al forzado de su fuerza.	2	4	1	3	False
+De la Religión seis velas,	Y el cómitre mandó usar	2	4	2	4	True
+En esto se descubrieron	De la Religión seis velas,	1	3	1	3	True
+» Dame ya, sagrado mar,	A mis demandas respuesta,	1	3	1	3	True
+A mis demandas respuesta,	Que bien puedes, si es verdad	2	4	2	4	True
+Que bien puedes, si es verdad	Que las aguas tienen lengua,	1	3	2	4	False
+Que las aguas tienen lengua,	» Pero, pues no me respondes,	3	5	2	4	False
+» Pero, pues no me respondes,	Sin duda alguna que es muerta,	2	4	2	4	True
+Sin duda alguna que es muerta,	Aunque no lo debe ser,	2	4	2	4	True
+Aunque no lo debe ser,	Pues que vivo yo en su ausencia.	2	4	2	4	True
+Pues que vivo yo en su ausencia.	» ¡Pues he vivido diez años	3	5	3	5	True
+» ¡Pues he vivido diez años	Sin libertad y sin ella,	1	3	1	3	True
+Sin libertad y sin ella,	Siempre al remo condenado	1	3	1	3	True
+Que con tus crecientes besas	Las murallas de mi patria,	1	3	1	3	True
+» Pues eres tú el mismo mar	Que con tus crecientes besas	2	4	2	4	True
+Cien mil navales tragedias!,	» Pues eres tú el mismo mar	2	4	3	5	False
+Famosa playa serena,	Teatro donde se han hecho	1	3	1	3	True
+Ambas manos en el remo	Y ambos ojos en la tierra,	1	3	1	3	True
+Y ambos ojos en la tierra,	Un forzado de Dragut	1	3	1	3	True
+de un día anticipadamente inútil,	estoy aquí,	2	4	2	4	True
+y canto	todo lo que perdí: por lo que muero.	1	3	1	3	True
+todo lo que perdí: por lo que muero.	EOT	3	5	3	5	True
+estoy aquí,	insomne, fatigado, velando	1	3	1	3	True
+mis armas derrotadas,	y canto	2	4	2	4	True
+«Hablaste mal. Debiste haber contado	otras historias:	1	3	1	3	True
+otras historias:	violines estirándose indolentes	2	4	2	4	True
+Otro tiempo vendrá distinto a éste.	Y alguien dirá:	3	5	3	5	True
+para expresar amor ilimitado,	amor al fin sobre las cosas	2	4	1	3	False
+bellas palabras calificativas	para expresar amor ilimitado,	1	3	1	3	True
+Y alguien dirá:	«Hablaste mal. Debiste haber contado	2	4	2	4	True
+cuando es la luz del alba	como la espuma sucia	1	3	1	3	True
+amor al fin sobre las cosas	todas».	0	2	1	3	False
+todas».	Pero hoy,	3	5	3	5	True
+Pero hoy,	cuando es la luz del alba	1	3	2	4	False
+como la espuma sucia	de un día anticipadamente inútil,	0	2	0	2	True
+en una noche densa de perfumes,	bellas palabras calificativas	2	4	1	3	False
+violines estirándose indolentes	en una noche densa de perfumes,	1	3	1	3	True
+insomne, fatigado, velando	mis armas derrotadas,	1	3	1	3	True
+Nombras el cielo, niña.	Y la nubes pelean con el viento	3	5	3	5	True
+un transparente campo de batalla.	Nombras el agua, niña.	3	5	3	5	True
+y el espacio se vuelve	un transparente campo de batalla.	1	3	1	3	True
+Nombras el agua, niña.	Y el agua brota, no sé dónde,	3	5	3	5	True
+Y la nubes pelean con el viento	y el espacio se vuelve	2	4	2	4	True
+en los cuatro horizontes nos dispersa	y nos devuelve, intactos,	2	4	2	4	True
+y nos devuelve, intactos,	en el centro del día, a ser nosotros.	1	3	1	3	True
+en el centro del día, a ser nosotros.	EOT	3	5	3	5	True
+hasta volvernos verde la mirada.	Nombras el cielo, niña.	3	5	3	5	True
+Nombras el árbol, niña.	Y el árbol crece, lento,	3	5	3	5	True
+Y la ola amarilla;	la marea del sol,	0	2	1	3	False
+la marea del sol,	en su cresta nos alza,	1	3	1	3	True
+en su cresta nos alza,	en los cuatro horizontes nos dispersa	2	4	2	4	True
+alto deslumbramiento,	hasta volvernos verde la mirada.	2	4	2	4	True
+Y el agua brota, no sé dónde,	brilla en las hojas, habla entre las piedras	2	4	2	4	True
+brilla en las hojas, habla entre las piedras	y en húmedos vapores nos convierte.	2	4	2	4	True
+Y el árbol crece, lento,	alto deslumbramiento,	1	3	1	3	True
+No dices nada, niña.	Y la ola amarilla;	3	5	3	5	True
+y en húmedos vapores nos convierte.	No dices nada, niña.	3	5	3	5	True
+Cuando todos los siglos vuelven,	anocheciendo, a su belleza,	2	4	2	4	True
+respiramos su aire uno,	su fuego único nos incendia.	2	4	2	4	True
+Su mar total es nuestra sangre,	nuestra carne es toda su piedra,	2	4	2	4	True
+por sus dos manos verdaderas.	Su mar total es nuestra sangre,	3	5	3	5	True
+Ella está con nosotros todos,	y todos estamos con ella;	2	4	2	4	True
+nuestra carne es toda su piedra,	respiramos su aire uno,	2	4	2	4	True
+de estar en lo que no se deja.	EOT	3	5	3	5	True
+todos somos reyes iguales	en la tierra, reina completa.	1	3	1	3	True
+Le vemos la sien infinita,	le escuchamos la voz inmensa,	2	4	2	4	True
+y nos detenemos seguros	de estar en lo que no se deja.	0	2	0	2	True
+la alta razón de su existencia:	todos somos reyes iguales	2	4	2	4	True
+Entonces nuestra vida alcanza	la alta razón de su existencia:	1	3	1	3	True
+anocheciendo, a su belleza,	sube al ámbito universal	2	4	1	3	False
+le escuchamos la voz inmensa,	nos sentimos acumulados	2	4	2	4	True
+su fuego único nos incendia.	Ella está con nosotros todos,	3	5	3	5	True
+a todos la sustancia eterna.	Y tocamos el cenit último	3	5	3	5	True
+ella es bastante para darnos	a todos la sustancia eterna.	1	3	1	3	True
+con la luz de nuestras cabezas	y nos detenemos seguros	2	4	2	4	True
+Y tocamos el cenit último	con la luz de nuestras cabezas	1	3	1	3	True
+y todos estamos con ella;	ella es bastante para darnos	2	4	2	4	True
+nos sentimos acumulados	por sus dos manos verdaderas.	1	3	1	3	True
+en la tierra, reina completa.	Le vemos la sien infinita,	3	5	3	5	True
+la unidad honda de la tierra.	Entonces nuestra vida alcanza	2	4	3	5	False
+sube al ámbito universal	la unidad honda de la tierra.	1	3	1	3	True
+¡Durase en tu reposo,	sin ser restituido	2	4	1	3	False
+¡Oh, muerte que das vida! ¡Oh, dulce olvido!	¡Durase en tu reposo,	3	5	3	5	True
+que ningún accidente	estraño y peregrino oye o siente.	0	2	0	2	True
+en él ansí se anega	que ningún accidente	2	4	2	4	True
+por un mar de dulzura, y finalmente	en él ansí se anega	1	3	1	3	True
+Aquí la alma navega	por un mar de dulzura, y finalmente	1	3	1	3	True
+se mezcla una dulcísima armonía.	Aquí la alma navega	3	5	3	5	True
+y entrambas a porfía	se mezcla una dulcísima armonía.	1	3	1	3	True
+consonante respuesta;	y entrambas a porfía	2	4	2	4	True
+de números concordes, luego envía	consonante respuesta;	1	3	1	3	True
+quedando a lo demás amortecidos!	EOT	3	5	3	5	True
+despiertan los sentidos	quedando a lo demás amortecidos!	2	4	2	4	True
+Traspasa el aire todo	hasta llegar a la más alta esfera,	2	4	1	3	False
+la belleza caduca, engañadora.	Traspasa el aire todo	3	5	3	5	True
+y oye allí otro modo	de no perecedera	0	2	1	3	False
+hasta llegar a la más alta esfera,	y oye allí otro modo	2	4	2	4	True
+¡Oh, desmayo dichoso!	¡Oh, muerte que das vida! ¡Oh, dulce olvido!	3	5	3	5	True
+estraño y peregrino oye o siente.	¡Oh, desmayo dichoso!	3	5	3	5	True
+Y como está compuesta	de números concordes, luego envía	0	2	0	2	True
+con que este eterno templo es sustentado.	Y como está compuesta	3	5	3	5	True
+produce el son sagrado,	con que este eterno templo es sustentado.	2	4	2	4	True
+con movimiento diestro	produce el son sagrado,	1	3	1	3	True
+aquesta inmensa cítara aplicado,	con movimiento diestro	2	4	1	3	False
+Ve cómo el gran maestro,	aquesta inmensa cítara aplicado,	2	4	1	3	False
+música, que es la fuente y la primera.	Ve cómo el gran maestro,	3	5	3	5	True
+de no perecedera	música, que es la fuente y la primera.	0	2	0	2	True
+gloria del apolíneo sacro coro,	amigos a quien amo	1	3	1	3	True
+A este bien os llamo,	gloria del apolíneo sacro coro,	1	3	1	3	True
+jamás a aqueste bajo y vil sentido!	A este bien os llamo,	3	5	3	5	True
+sin ser restituido	jamás a aqueste bajo y vil sentido!	1	3	2	4	False
+Y como se conoce,	en suerte y pensamientos se mejora;	2	4	2	4	True
+en suerte y pensamientos se mejora;	el oro desconoce,	3	5	2	4	False
+y viste de hermosura y luz no usada,	Salinas, cuando suena	2	4	2	4	True
+El aire se serena	y viste de hermosura y luz no usada,	2	4	2	4	True
+por vuestra sabia mano gobernada.	A cuyo son divino	3	5	3	5	True
+A cuyo son divino	el alma, que en olvido está sumida,	1	3	1	3	True
+la música estremada,	por vuestra sabia mano gobernada.	1	3	1	3	True
+Salinas, cuando suena	la música estremada,	1	3	1	3	True
+el oro desconoce,	que el vulgo vil adora,	2	4	2	4	True
+que el vulgo vil adora,	la belleza caduca, engañadora.	2	4	1	3	False
+y memoria perdida	de su origen primera esclarecida.	0	2	0	2	True
+de su origen primera esclarecida.	Y como se conoce,	3	5	3	5	True
+torna a cobrar el tino	y memoria perdida	0	2	0	2	True
+el alma, que en olvido está sumida,	torna a cobrar el tino	2	4	1	3	False
+por quien al bien divino	despiertan los sentidos	1	3	1	3	True
+Salinas, vuestro son en mis oídos,	por quien al bien divino	2	4	2	4	True
+¡Oh, suene de contino,	Salinas, vuestro son en mis oídos,	1	3	2	4	False
+que todo lo visible es triste lloro.	¡Oh, suene de contino,	3	5	3	5	True
+sobre todo tesoro;	que todo lo visible es triste lloro.	2	4	2	4	True
+amigos a quien amo	sobre todo tesoro;	1	3	1	3	True
+se queda, mudo y sombrío,	meditando. Suena el viento	1	3	1	3	True
+meditando. Suena el viento	en los álamos del río.	1	3	1	3	True
+en los álamos del río.	La tarde más se oscurece;	3	5	3	5	True
+se enturbia y desaparece.	Mi cantar vuelve a plañir:	3	5	3	5	True
+en el corazón clavada.	EOT	3	5	3	5	True
+quién te volviera a sentir	en el corazón clavada.	1	3	1	3	True
+Aguda espina dorada,	quién te volviera a sentir	3	5	2	4	False
+La tarde más se oscurece;	y el camino se serpea	2	4	2	4	True
+y débilmente blanquea,	se enturbia y desaparece.	2	4	1	3	False
+y el camino se serpea	y débilmente blanquea,	2	4	1	3	False
+Mi cantar vuelve a plañir:	Aguda espina dorada,	2	4	2	4	True
+Y todo el campo un momento	se queda, mudo y sombrío,	1	3	1	3	True
+Yo voy cantando, viajero,	a lo largo del sendero...	1	3	1	3	True
+a lo largo del sendero...	— La tarde cayendo está —.	2	4	2	4	True
+— La tarde cayendo está —.	En el corazón tenía	3	5	3	5	True
+Yo voy soñando caminos	de la tarde. ¡Las colinas	0	2	0	2	True
+de la tarde. ¡Las colinas	doradas, los verdes pinos,	0	2	0	2	True
+doradas, los verdes pinos,	las polvorientas encinas!...	1	3	1	3	True
+las polvorientas encinas!...	¿Adónde el camino irá?	3	5	3	5	True
+¿Adónde el camino irá?	Yo voy cantando, viajero,	3	5	3	5	True
+la espina de una pasión;	logré arrancármela un día;	2	4	2	4	True
+logré arrancármela un día;	ya no siento el corazón.	2	4	2	4	True
+ya no siento el corazón.	Y todo el campo un momento	3	5	3	5	True
+En el corazón tenía	la espina de una pasión;	1	3	1	3	True
+Era mi dolor tan alto,	que miraba al otro mundo	2	4	2	4	True
+que miraba al otro mundo	por encima del ocaso.	1	3	1	3	True
+por encima del ocaso.	EOT	3	5	3	5	True
+Si derribaran mi frente	los toros bravos saldrían,	2	4	2	4	True
+me llegaba a la cintura.	¡Qué pequeños resultaban	3	5	3	5	True
+de donde salí llorando	me llegaba a la cintura.	2	4	2	4	True
+que la puerta de la casa	de donde salí llorando	2	4	2	4	True
+Era mi dolor tan alto,	que la puerta de la casa	2	4	2	4	True
+de tela blanca y cabellos.	Si derribaran mi frente	3	5	3	5	True
+Crecí como una alta llama	de tela blanca y cabellos.	0	2	0	2	True
+los hombres que iban conmigo!	Crecí como una alta llama	3	5	3	5	True
+¡Qué pequeños resultaban	los hombres que iban conmigo!	1	3	1	3	True
+contra los cuerpos humanos.	Era mi dolor tan alto,	3	5	3	5	True
+luto en desorden, dementes,	contra los cuerpos humanos.	1	3	1	3	True
+los toros bravos saldrían,	luto en desorden, dementes,	1	3	1	3	True

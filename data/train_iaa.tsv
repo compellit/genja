@@ -1,0 +1,343 @@
+workId	lineId	iaa_text	origText	EnjN_train	EnjN_iaa	source_sheet	text_match
+1	1	Muitos qu'ás tuas ordes pelearon,	Muitos qu'ás tuas ordes pelearon,	4	4	train_meta	True
+1	2	E as suas roxas faixas che deberon,	E as suas roxas faixas che deberon,	4	4	train_meta	True
+1	3	En cuanto os sumos grados atingueron,	En cuanto os sumos grados atingueron,	4	4	train_meta	True
+1	4	Po-los pátridos eidos suspiraron.	Po-los pátridos eidos suspiraron.	5	5	train_meta	True
+1	5	Alguns, brandos afectos acucíaron	Alguns, brandos afectos acucíaron	2	3	train_meta	True
+1	6	Do seu deixado lar, e esmoreceron;	Do seu deixado lar, e esmoreceron;	4	4	train_meta	True
+1	7	Outros á uns lindos ollos se renderon;	Outros á uns lindos ollos se renderon;	4	4	train_meta	True
+1	8	Todos â doce patria retornaron.	Todos â doce patria retornaron.	5	5	train_meta	True
+1	9	Tan sô tí, Weyler forte, non tornastes	Tan sô tí, Weyler forte, non tornastes	3	3	train_meta	True
+1	10	Da dura luita e militar desterro,	Da dura luita e militar desterro,	4	4	train_meta	True
+1	11	E o vasto incendio intrépido afrontastes.	E o vasto incendio intrépido afrontastes.	5	5	train_meta	True
+1	12	E contra a tua obra alta e sin erro,	E contra a tua obra alta e sin erro,	3	3	train_meta	True
+1	13	E contra a nobre gloria que alcanzastes	E contra a nobre gloria que alcanzastes	3	3	train_meta	True
+1	14	¡Nada podrán envidia, e fogo e ferro!	¡Nada podrán envidia, e fogo e ferro!	5	5	train_meta	True
+2	1	Sinto n’o peito us afogos	Sinto n’o peito us afogos	4	4	train_meta	True
+2	2	Que parece que m’o morden	Que parece que m’o morden	3	3	train_meta	True
+2	3	Sete ducias de cans dogos.	Sete ducias de cans dogos.	5	5	train_meta	True
+2	4	Dis que son remordementos	Dis que son remordementos	2	2	train_meta	True
+2	5	D’os meus pecados á miles,	D’os meus pecados á miles,	2	2	train_meta	True
+2	6	D’as miñas culpas á centos.	D’as miñas culpas á centos.	5	5	train_meta	True
+2	7	Culpas d’home mal cristiano	Culpas d’home mal cristiano	4	3	train_meta	True
+2	8	Pecados d’herexe, tales	Pecados d’herexe, tales	4	4	train_meta	True
+2	9	Que non lles val zuruxano.	Que non lles val zuruxano.	5	5	train_meta	True
+2	10	Pra me curar bebin agoas,	Pra me curar bebin agoas,	4	4	train_meta	True
+2	11	Pisei herbas, recei tríos,	Pisei herbas, recei tríos,	4	4	train_meta	True
+2	12	Biquei Santos, vertin bágoas.	Biquei Santos, vertin bágoas.	5	5	train_meta	True
+2	13	Non hai festa ou romaría	Non hai festa ou romaría	4	4	train_meta	True
+2	14	Onde empanado non fose.	Onde empanado non fose.	5	5	train_meta	True
+2	15	¡Nunca topei milloría!	¡Nunca topei milloría!	5	5	train_meta	True
+2	16	Pra me librar d’este estrago	Pra me librar d’este estrago	4	4	train_meta	True
+2	17	Fun ver o Cristo d’Ourense,	Fun ver o Cristo d’Ourense,	4	4	train_meta	True
+2	18	Tomei a manta en Santiago.	Tomei a manta en Santiago.	5	4	train_meta	True
+2	19	Quedei de noite ó recío,	Quedei de noite ó recío,	4	4	train_meta	True
+2	20	Coséronme os Evanxelios,	Coséronme os Evanxelios,	4	4	train_meta	True
+2	21	Solagáronme n’o río...	Solagáronme n’o río...	5	4	train_meta	True
+2	22	¡Pr’os males de qu’eu me doyo,	¡Pr’os males de qu’eu me doyo,	4	3	train_meta	True
+2	23	Dicen os que ben o saben	Dicen os que ben o saben	4	4	train_meta	True
+2	24	Que hai un curandeiro soyo!	Que hai un curandeiro soyo!	5	5	train_meta	True
+21	1	¡Adios! montes e prados, igrexas e campanas,	¡Adios! montes e prados, igrexas e campanas,	5	4	train_meta	True
+21	14	Cando volver, se volvo, tod’estará ond’estaba,	Cando volver, se volvo, tod’estará ond’estaba,	4	4	train_meta	True
+21	15	Os mesmos montes negros y as mesmas alboradas	Os mesmos montes negros y as mesmas alboradas	2	2	train_meta	True
+21	16	D’o Sar e d’o Sarela, mirandose n’as auguas.	D’o Sar e d’o Sarela, mirandose n’as auguas.	5	5	train_meta	True
+21	17	Os mesmos verdes campos, as mesmas torres pardas,	Os mesmos verdes campos, as mesmas torres pardas,	2	2	train_meta	True
+21	18	D’a catredal severa, olland’as lontananzas:	D’a catredal severa, olland’as lontananzas:	4	4	train_meta	True
+21	19	Mais os qu’agora deixo, tal com’a fonte mansa	Mais os qu’agora deixo, tal com’a fonte mansa	3	3	train_meta	True
+21	20	Ou n’o verdor d‘a vida, sin tempestás nin vagoas,	Ou n’o verdor d‘a vida, sin tempestás nin vagoas,	4	3	train_meta	True
+21	21	Canto, cand’eu tornare vitimas d’a mudanza	Canto, cand’eu tornare vitimas d’a mudanza	4	3	train_meta	True
+21	22	Terán de presa andado, n’a senda d’a desgracia!	Terán de presa andado, n’a senda d’a desgracia!	5	5	train_meta	True
+24	1	Dourado pintor de natura no Ceo	Dourado pintor de natura no Ceo	3	5	train_meta	True
+24	2	Cos ollos cravados en tí maginando	Cos ollos cravados en tí maginando	4	4	train_meta	True
+24	3	Nin sei si te escribo, nin sei si te leo,	Nin sei si te escribo, nin sei si te leo,	4	4	train_meta	True
+24	4	Nin si estou desperto nin sí estou soñando.	Nin si estou desperto nin sí estou soñando.	4	5	train_meta	True
+24	5	Farasme ò favor de un cachiño de lume	Farasme ò favor de un cachiño de lume	2	2	train_meta	True
+24	6	De aquel mais febeo das doce do dia,	De aquel mais febeo das doce do dia,	4	3	train_meta	True
+24	7	Frangulla noviña do délfico nume	Frangulla noviña do délfico nume	3	3	train_meta	True
+24	8	Con celme que sale miña poesía?	Con celme que sale miña poesía?	5	5	train_meta	True
+24	9	Os versos secainos sin esa lentura	Os versos secainos sin esa lentura	4	3	train_meta	True
+24	10	Son aguas mui chirlas que causan arroyos	Son aguas mui chirlas que causan arroyos	4	4	train_meta	True
+24	11	E son carantoñas da literatura	E son carantoñas da literatura	3	3	train_meta	True
+24	12	Paxaros sin pruma con duros cañotos.	Paxaros sin pruma con duros cañotos.	5	5	train_meta	True
+so26	1	Unha tarde de vran moi calorosa	Unha tarde de vran moi calorosa	4	3	train_meta	True
+so26	2	Desexando en sitio fresco repousar,	Desexando en sitio fresco repousar,	4	4	train_meta	True
+so26	3	Dirixíame á robreda máis frondosa	Dirixíame á robreda máis frondosa	4	4	train_meta	True
+so26	4	Qu’inda eisiste na parroquia de Baltar .	Qu’inda eisiste na parroquia de Baltar .	5	5	train_meta	True
+so26	5	Ó pasar pola beira dun cruceiro	Ó pasar pola beira dun cruceiro	4	4	train_meta	True
+so26	6	Qu’un Cristo, moi mal feito, representa,	Qu’un Cristo, moi mal feito, representa,	4	4	train_meta	True
+so26	7	Sin dúbida por ser un mal canteiro	Sin dúbida por ser un mal canteiro	4	4	train_meta	True
+so26	8	Quen o fixo, cicais pra máis afrenta,	Quen o fixo, cicais pra máis afrenta,	4	4	train_meta	True
+so26	9	Vin sentado nun paso da escaleira	Vin sentado nun paso da escaleira	2	2	train_meta	True
+so26	10	Do cruceiro mentado a Bras da Vila ,	Do cruceiro mentado a Bras da Vila ,	4	4	train_meta	True
+so26	11	Qu’encrenque na somana derradeira	Qu’encrenque na somana derradeira	3	3	train_meta	True
+so26	12	Viñera, me paresce, de Manila ;	Viñera, me paresce, de Manila ;	4	4	train_meta	True
+so26	13	Pareim’e saudeino moi atento;	Pareim’e saudeino moi atento;	4	4	train_meta	True
+so26	14	I el tamén, contestando pracenteiro,	I el tamén, contestando pracenteiro,	4	4	train_meta	True
+so26	15	Deixou seguidamente seu asento	Deixou seguidamente seu asento	4	4	train_meta	True
+so26	16	Poñendo enriba diste seu sombreiro;	Poñendo enriba diste seu sombreiro;	4	4	train_meta	True
+so26	17	─Regocixome que veñas con saúde	─Regocixome que veñas con saúde	2	5	train_meta	True
+so26	18	E con prata ─lle dixen en seguida─	E con prata ─lle dixen en seguida─	4	5	train_meta	True
+so26	19	Pois con eso, sin mágoas e virtude,	Pois con eso, sin mágoas e virtude,	3	3	train_meta	True
+so26	20	Non hai naide que pase mal a vida;	Non hai naide que pase mal a vida;	4	4	train_meta	True
+so26	21	─Mil gracias, ─repricou─ Eu soilo quero	─Mil gracias, ─repricou─ Eu soilo quero	3	4	train_meta	True
+so26	22	Na compaña de meus pais eiquí vivir;	Na compaña de meus pais eiquí vivir;	4	4	train_meta	True
+so26	23	E si teño saúde, en Dios espero	E si teño saúde, en Dios espero	3	4	train_meta	True
+so26	24	Tal desexo, tal fertuna conseguir;	Tal desexo, tal fertuna conseguir;	4	4	train_meta	True
+so26	25	Porqu’ estar destes prados aleixado,	Porqu’ estar destes prados aleixado,	3	2	train_meta	True
+so26	26	Destes ríos, deste ceo e deste mar,	Destes ríos, deste ceo e deste mar,	4	3	train_meta	True
+so26	27	É vivir á tristura condenado...	É vivir á tristura condenado...	3	4	train_meta	True
+so26	28	Solasmentes é vivir para chorar;	Solasmentes é vivir para chorar;	4	4	train_meta	True
+so26	29	Si tivera ─por disgracia─ que volver	Si tivera ─por disgracia─ que volver	4	3	train_meta	True
+so26	30	A deixar o doce niño en que nascín,	A deixar o doce niño en que nascín,	4	4	train_meta	True
+so26	31	Esta vida despreceara, pois morrer	Esta vida despreceara, pois morrer	3	4	train_meta	True
+so26	32	É millor ¡ai! que sofrir o que sofrín;	É millor ¡ai! que sofrir o que sofrín;	4	4	train_meta	True
+so26	33	Despedínme de Bras , e meu camiño	Despedínme de Bras , e meu camiño	3	3	train_meta	True
+so26	34	Proseguín refreusionando sin cesar,	Proseguín refreusionando sin cesar,	3	3	train_meta	True
+so26	35	Sobr’a mágoa dun pai cando un filliño	Sobr’a mágoa dun pai cando un filliño	3	3	train_meta	True
+so26	36	De soldado se lle vai par’Ultramar.	De soldado se lle vai par’Ultramar.	5	5	train_meta	True
+Celso Emilio Ferreiro_Longa Noite de Pedra_Longa Noite de Pedra	1	[withheld]	[withheld]	5	5	annot_enj_train-XX_gumper	True
+Celso Emilio Ferreiro_Longa Noite de Pedra_Longa Noite de Pedra	2	[withheld]	[withheld]	2	2	annot_enj_train-XX_gumper	True
+Celso Emilio Ferreiro_Longa Noite de Pedra_Longa Noite de Pedra	3	[withheld]	[withheld]	5	4	annot_enj_train-XX_gumper	True
+Celso Emilio Ferreiro_Longa Noite de Pedra_Longa Noite de Pedra	4	[withheld]	[withheld]	2	2	annot_enj_train-XX_gumper	True
+Celso Emilio Ferreiro_Longa Noite de Pedra_Longa Noite de Pedra	5	[withheld]	[withheld]	5	5	annot_enj_train-XX_gumper	True
+Celso Emilio Ferreiro_Longa Noite de Pedra_Longa Noite de Pedra	6	[withheld]	[withheld]	2	3	annot_enj_train-XX_gumper	True
+Celso Emilio Ferreiro_Longa Noite de Pedra_Longa Noite de Pedra	7	[withheld]	[withheld]	2	3	annot_enj_train-XX_gumper	True
+Celso Emilio Ferreiro_Longa Noite de Pedra_Longa Noite de Pedra	8	[withheld]	[withheld]	2	3	annot_enj_train-XX_gumper	True
+Celso Emilio Ferreiro_Longa Noite de Pedra_Longa Noite de Pedra	9	[withheld]	[withheld]	2	3	annot_enj_train-XX_gumper	True
+Celso Emilio Ferreiro_Longa Noite de Pedra_Longa Noite de Pedra	10	[withheld]	[withheld]	3	3	annot_enj_train-XX_gumper	True
+Celso Emilio Ferreiro_Longa Noite de Pedra_Longa Noite de Pedra	11	[withheld]	[withheld]	5	5	annot_enj_train-XX_gumper	True
+Celso Emilio Ferreiro_Longa Noite de Pedra_Longa Noite de Pedra	12	[withheld]	[withheld]	4	4	annot_enj_train-XX_gumper	True
+Celso Emilio Ferreiro_Longa Noite de Pedra_Longa Noite de Pedra	13	[withheld]	[withheld]	4	4	annot_enj_train-XX_gumper	True
+Celso Emilio Ferreiro_Longa Noite de Pedra_Longa Noite de Pedra	14	[withheld]	[withheld]	3	3	annot_enj_train-XX_gumper	True
+Celso Emilio Ferreiro_Longa Noite de Pedra_Longa Noite de Pedra	15	[withheld]	[withheld]	3	3	annot_enj_train-XX_gumper	True
+Celso Emilio Ferreiro_Longa Noite de Pedra_Longa Noite de Pedra	16	[withheld]	[withheld]	5	5	annot_enj_train-XX_gumper	True
+Celso Emilio Ferreiro_Longa Noite de Pedra_Longa Noite de Pedra	17	[withheld]	[withheld]	3	3	annot_enj_train-XX_gumper	True
+Celso Emilio Ferreiro_Longa Noite de Pedra_Longa Noite de Pedra	18	[withheld]	[withheld]	2	2	annot_enj_train-XX_gumper	True
+Celso Emilio Ferreiro_Longa Noite de Pedra_Longa Noite de Pedra	19	[withheld]	[withheld]	5	5	annot_enj_train-XX_gumper	True
+Celso Emilio Ferreiro_Longa Noite de Pedra_DEITADO FRENTE AO MAR	1	[withheld]	[withheld]	3	3	annot_enj_train-XX_gumper	True
+Celso Emilio Ferreiro_Longa Noite de Pedra_DEITADO FRENTE AO MAR	2	[withheld]	[withheld]	4	4	annot_enj_train-XX_gumper	True
+Celso Emilio Ferreiro_Longa Noite de Pedra_DEITADO FRENTE AO MAR	3	[withheld]	[withheld]	4	4	annot_enj_train-XX_gumper	True
+Celso Emilio Ferreiro_Longa Noite de Pedra_DEITADO FRENTE AO MAR	4	[withheld]	[withheld]	3	2	annot_enj_train-XX_gumper	True
+Celso Emilio Ferreiro_Longa Noite de Pedra_DEITADO FRENTE AO MAR	5	[withheld]	[withheld]	4	4	annot_enj_train-XX_gumper	True
+Celso Emilio Ferreiro_Longa Noite de Pedra_DEITADO FRENTE AO MAR	6	[withheld]	[withheld]	2	3	annot_enj_train-XX_gumper	True
+Celso Emilio Ferreiro_Longa Noite de Pedra_DEITADO FRENTE AO MAR	7	[withheld]	[withheld]	4	4	annot_enj_train-XX_gumper	True
+Celso Emilio Ferreiro_Longa Noite de Pedra_DEITADO FRENTE AO MAR	8	[withheld]	[withheld]	3	4	annot_enj_train-XX_gumper	True
+Celso Emilio Ferreiro_Longa Noite de Pedra_DEITADO FRENTE AO MAR	9	[withheld]	[withheld]	4	4	annot_enj_train-XX_gumper	True
+Celso Emilio Ferreiro_Longa Noite de Pedra_DEITADO FRENTE AO MAR	10	[withheld]	[withheld]	2	4	annot_enj_train-XX_gumper	True
+Celso Emilio Ferreiro_Longa Noite de Pedra_DEITADO FRENTE AO MAR	11	[withheld]	[withheld]	4	4	annot_enj_train-XX_gumper	True
+Celso Emilio Ferreiro_Longa Noite de Pedra_DEITADO FRENTE AO MAR	12	[withheld]	[withheld]	3	3	annot_enj_train-XX_gumper	True
+Celso Emilio Ferreiro_Longa Noite de Pedra_DEITADO FRENTE AO MAR	13	[withheld]	[withheld]	2	2	annot_enj_train-XX_gumper	True
+Celso Emilio Ferreiro_Longa Noite de Pedra_DEITADO FRENTE AO MAR	14	[withheld]	[withheld]	5	5	annot_enj_train-XX_gumper	True
+Celso Emilio Ferreiro_Longa Noite de Pedra_DEITADO FRENTE AO MAR	15	[withheld]	[withheld]	4	4	annot_enj_train-XX_gumper	True
+Celso Emilio Ferreiro_Longa Noite de Pedra_DEITADO FRENTE AO MAR	16	[withheld]	[withheld]	3	3	annot_enj_train-XX_gumper	True
+Celso Emilio Ferreiro_Longa Noite de Pedra_DEITADO FRENTE AO MAR	17	[withheld]	[withheld]	3	3	annot_enj_train-XX_gumper	True
+Celso Emilio Ferreiro_Longa Noite de Pedra_DEITADO FRENTE AO MAR	18	[withheld]	[withheld]	5	5	annot_enj_train-XX_gumper	True
+Celso Emilio Ferreiro_Longa Noite de Pedra_DEITADO FRENTE AO MAR	19	[withheld]	[withheld]	4	4	annot_enj_train-XX_gumper	True
+Celso Emilio Ferreiro_Longa Noite de Pedra_DEITADO FRENTE AO MAR	20	[withheld]	[withheld]	4	4	annot_enj_train-XX_gumper	True
+Celso Emilio Ferreiro_Longa Noite de Pedra_DEITADO FRENTE AO MAR	21	[withheld]	[withheld]	4	4	annot_enj_train-XX_gumper	True
+Celso Emilio Ferreiro_Longa Noite de Pedra_DEITADO FRENTE AO MAR	22	[withheld]	[withheld]	4	4	annot_enj_train-XX_gumper	True
+Celso Emilio Ferreiro_Longa Noite de Pedra_DEITADO FRENTE AO MAR	23	[withheld]	[withheld]	4	4	annot_enj_train-XX_gumper	True
+Celso Emilio Ferreiro_Longa Noite de Pedra_DEITADO FRENTE AO MAR	24	[withheld]	[withheld]	3	3	annot_enj_train-XX_gumper	True
+Celso Emilio Ferreiro_Longa Noite de Pedra_DEITADO FRENTE AO MAR	25	[withheld]	[withheld]	4	4	annot_enj_train-XX_gumper	True
+Celso Emilio Ferreiro_Longa Noite de Pedra_DEITADO FRENTE AO MAR	26	[withheld]	[withheld]	3	3	annot_enj_train-XX_gumper	True
+Celso Emilio Ferreiro_Longa Noite de Pedra_DEITADO FRENTE AO MAR	27	[withheld]	[withheld]	2	2	annot_enj_train-XX_gumper	True
+Celso Emilio Ferreiro_Longa Noite de Pedra_DEITADO FRENTE AO MAR	28	[withheld]	[withheld]	5	5	annot_enj_train-XX_gumper	True
+Celso Emilio Ferreiro_Longa Noite de Pedra_DEITADO FRENTE AO MAR	29	[withheld]	[withheld]	3	2	annot_enj_train-XX_gumper	True
+Celso Emilio Ferreiro_Longa Noite de Pedra_DEITADO FRENTE AO MAR	30	[withheld]	[withheld]	5	5	annot_enj_train-XX_gumper	True
+Celso Emilio Ferreiro_Longa Noite de Pedra_DEITADO FRENTE AO MAR	31	[withheld]	[withheld]	5	5	annot_enj_train-XX_gumper	True
+Celso Emilio Ferreiro_Longa Noite de Pedra_DEITADO FRENTE AO MAR	32	[withheld]	[withheld]	5	5	annot_enj_train-XX_gumper	True
+Celso Emilio Ferreiro_Longa Noite de Pedra_DEITADO FRENTE AO MAR	33	[withheld]	[withheld]	5	5	annot_enj_train-XX_gumper	True
+Celso Emilio Ferreiro_Longa Noite de Pedra_DEITADO FRENTE AO MAR	34	[withheld]	[withheld]	5	5	annot_enj_train-XX_gumper	True
+Luísa Villalta_Espiral Maior_Ruído	1	[withheld]	[withheld]	4	5	annot_enj_train-XX_gumper	True
+Luísa Villalta_Espiral Maior_Ruído	2	[withheld]	[withheld]	2	2	annot_enj_train-XX_gumper	True
+Luísa Villalta_Espiral Maior_Ruído	3	[withheld]	[withheld]	5	5	annot_enj_train-XX_gumper	True
+Luísa Villalta_Espiral Maior_Ruído	4	[withheld]	[withheld]	3	3	annot_enj_train-XX_gumper	True
+Luísa Villalta_Espiral Maior_Ruído	5	[withheld]	[withheld]	5	5	annot_enj_train-XX_gumper	True
+Luísa Villalta_Espiral Maior_Ruído	6	[withheld]	[withheld]	3	3	annot_enj_train-XX_gumper	True
+Luísa Villalta_Espiral Maior_Ruído	7	[withheld]	[withheld]	5	5	annot_enj_train-XX_gumper	True
+Luísa Villalta_Espiral Maior_Ruído	8	[withheld]	[withheld]	2	2	annot_enj_train-XX_gumper	True
+Luísa Villalta_Espiral Maior_Ruído	9	[withheld]	[withheld]	5	5	annot_enj_train-XX_gumper	True
+Luísa Villalta_Espiral Maior_Ruído	10	[withheld]	[withheld]	5	5	annot_enj_train-XX_gumper	True
+Luísa Villalta_Espiral Maior_Ruído	11	[withheld]	[withheld]	3	3	annot_enj_train-XX_gumper	True
+Luísa Villalta_Espiral Maior_Ruído	12	[withheld]	[withheld]	5	5	annot_enj_train-XX_gumper	True
+so38	1	Os nobres capitás, en quen se venta	Os nobres capitás, en quen se venta	3	3	train_meta	True
+so38	2	O desexo da cántiga guerreira,	O desexo da cántiga guerreira,	4	4	train_meta	True
+so38	3	Pois se quedan suspensos e calados	Pois se quedan suspensos e calados	4	4	train_meta	True
+so38	4	Agardando os acentos acordados.	Agardando os acentos acordados.	5	5	train_meta	True
+so39	5	Do pobo nobre, ilustre e valeroso	Do pobo nobre, ilustre e valeroso	4	4	train_meta	True
+so39	6	Que soubo erguerse fero, armipotente	Que soubo erguerse fero, armipotente	3	3	train_meta	True
+so39	7	Contra o invasor audás e poderoso,	Contra o invasor audás e poderoso,	4	4	train_meta	True
+so39	8	Que nen allea usurpación consente	Que nen allea usurpación consente	4	3	train_meta	True
+so39	9	Nen aldraxe cruel e deshonroso,	Nen aldraxe cruel e deshonroso,	4	4	train_meta	True
+so39	10	E de gloria e virtú sempre é fervente;	E de gloria e virtú sempre é fervente;	5	4	train_meta	True
+so39	11	Os fillos que xerou asiñalados	Os fillos que xerou asiñalados	4	2	train_meta	True
+so39	12	E nas loitas famosos e esforzados;	E nas loitas famosos e esforzados;	4	4	train_meta	True
+so39	13	E tamén as fazañas prodixiosas	E tamén as fazañas prodixiosas	2	2	train_meta	True
+so39	14	De estes bravos varós esclarecidos,	De estes bravos varós esclarecidos,	4	5	train_meta	True
+so39	15	Que as galaicas enseñas gloriosas	Que as galaicas enseñas gloriosas	4	3	train_meta	True
+so39	16	Ostentaron entre hostes de vencidos	Ostentaron entre hostes de vencidos	2	2	train_meta	True
+so39	17	Das máis altas naciós e poderosas,	Das máis altas naciós e poderosas,	4	4	train_meta	True
+so39	18	Por quen foran con furia acometidos,	Por quen foran con furia acometidos,	4	4	train_meta	True
+so39	19	Eu quero celebrar con forte acento	Eu quero celebrar con forte acento	3	3	train_meta	True
+so39	20	Na trombeta da fama o dando ao vento.	Na trombeta da fama o dando ao vento.	5	5	train_meta	True
+so78	1	A noite de San Andrés	A noite de San Andrés	2	2	train_meta	True
+so78	2	Crara como unha de vran,	Crara como unha de vran,	3	3	train_meta	True
+so78	3	Cun bo rebolo na man	Cun bo rebolo na man	2	3	train_meta	True
+so78	4	E a chupa do rivés,	E a chupa do rivés,	3	3	train_meta	True
+so78	5	Eu iba a paso de can.	Eu iba a paso de can.	5	5	train_meta	True
+so78	6	Co meu pau á cangalleira,	Co meu pau á cangalleira,	3	3	train_meta	True
+so78	7	Caído á teima o chapeu,	Caído á teima o chapeu,	4	4	train_meta	True
+so78	8	Atruxei de tal maneira	Atruxei de tal maneira	4	4	train_meta	True
+so78	9	Que tembrou a carballeira	Que tembrou a carballeira	4	4	train_meta	True
+so78	10	Soando o atruxo meu.	Soando o atruxo meu.	5	5	train_meta	True
+so78	11	Aló na beira do río	Aló na beira do río	3	3	train_meta	True
+so78	12	Oieuse outro forte atruxo	Oieuse outro forte atruxo	4	4	train_meta	True
+so78	13	E dimpois un asubío:	E dimpois un asubío:	4	4	train_meta	True
+so78	14	Era Alberte do Carruxo	Era Alberte do Carruxo	4	4	train_meta	True
+so78	15	Que anda de noite ó recío.	Que anda de noite ó recío.	5	5	train_meta	True
+27	1	Xóven, c‘ un tesouro	Xóven, c‘ un tesouro	2	2	train_meta	True
+27	2	desperanzas ledas,	desperanzas ledas,	2	3	train_meta	True
+27	3	dono d‘os amores	dono d‘os amores	2	2	train_meta	True
+27	4	virxes d‘unha nena,	virxes d‘unha nena,	3	3	train_meta	True
+27	5	era ô tempo, cando	era ô tempo, cando	4	3	train_meta	True
+27	6	saindo d‘ aldea	saindo d‘ aldea	4	4	train_meta	True
+27	7	pra facer fortua	pra facer fortua	4	4	train_meta	True
+27	8	fun á estranas terras.	fun á estranas terras.	5	5	train_meta	True
+27	9	¡Nai que me criache,	¡Nai que me criache,	4	5	train_meta	True
+27	10	non me coneceras	non me coneceras	4	4	train_meta	True
+27	11	se me vises cando	se me vises cando	4	3	train_meta	True
+27	12	retornei pra ela...,	retornei pra ela...,	4	4	train_meta	True
+27	13	por que solo trouxen	por que solo trouxen	3	3	train_meta	True
+27	14	galayos e penas,	galayos e penas,	2	3	train_meta	True
+27	15	angurras n-a frente,	angurras n-a frente,	2	3	train_meta	True
+27	16	canas n-a cabeza!	canas n-a cabeza!	5	5	train_meta	True
+28	1	Os infortunios o ser lle deron,	Os infortunios o ser lle deron,	4	4	train_meta	True
+28	2	sen luz n-os ollos naceue probe,	sen luz n-os ollos naceue probe,	4	4	train_meta	True
+28	3	o de farrapos coberto sempre,	o de farrapos coberto sempre,	4	4	train_meta	True
+28	4	famento e falto d‘ amor crióuse.	famento e falto d‘ amor crióuse.	5	4	train_meta	True
+28	5	Namentres outros nenos d‘ aldea	Namentres outros nenos d‘ aldea	3	4	train_meta	True
+28	6	ledos xogaban n-os alredores,	ledos xogaban n-os alredores,	4	4	train_meta	True
+28	7	buscando grilos entr‘os centeos,	buscando grilos entr‘os centeos,	4	4	train_meta	True
+28	8	vend‘ os cabildos brincar n-o monte,	vend‘ os cabildos brincar n-o monte,	4	4	train_meta	True
+28	9	as volvoretas siguindo tolos,	as volvoretas siguindo tolos,	4	4	train_meta	True
+28	10	ou ben collendo niños e froles;	ou ben collendo niños e froles;	4	4	train_meta	True
+28	11	él, n-un curruncho d‘ a humilde chouza	él, n-un curruncho d‘ a humilde chouza	3	3	train_meta	True
+28	12	vivia a solas cos seus delores,	vivia a solas cos seus delores,	3	5	train_meta	True
+8	41	Pasiño á paso á traballada xente	Pasiño á paso á traballada xente	3	3	train_meta	True
+8	42	D' os campos ás chousiñas se volvia	D' os campos ás chousiñas se volvia	4	4	train_meta	True
+8	43	Mentras no lar o pote sarpullente	Mentras no lar o pote sarpullente	3	3	train_meta	True
+8	44	C' as ricas berzas á cachon fervia.	C' as ricas berzas á cachon fervia.	5	5	train_meta	True
+8	45	As fabas y as balocas xuntamente	As fabas y as balocas xuntamente	2	2	train_meta	True
+8	46	Có touciño sabroso nel se via	Có touciño sabroso nel se via	3	3	train_meta	True
+8	47	En compañ' amigabre e farturenta	En compañ' amigabre e farturenta	4	4	train_meta	True
+8	48	Qu' alegra, que convida e que sustenta.	Qu' alegra, que convida e que sustenta.	5	5	train_meta	True
+8	49	Dempois da frugal cea, ô cariñoso	Dempois da frugal cea, ô cariñoso	2	2	train_meta	True
+8	50	Resplandor do luar claro e soave	Resplandor do luar claro e soave	3	3	train_meta	True
+8	51	Iban gozar ô enxido de reposo	Iban gozar ô enxido de reposo	3	3	train_meta	True
+8	52	Có abó, qu' á longa historia contar sabe.	Có abó, qu' á longa historia contar sabe.	5	5	train_meta	True
+8	53	O rosario da Virxe proveitoso	O rosario da Virxe proveitoso	3	3	train_meta	True
+8	54	Logo rezaban con asento grave	Logo rezaban con asento grave	4	4	train_meta	True
+8	55	Y alma e corpo tranquilo se dormia	Y alma e corpo tranquilo se dormia	4	3	train_meta	True
+8	56	Esperando ó folgor do novo dia.	Esperando ó folgor do novo dia.	5	4	train_meta	True
+8	57	Tod' era paz e amor, y augua serena,	Tod' era paz e amor, y augua serena,	4	4	train_meta	True
+8	58	Tod' era craro azul no firmamento,	Tod' era craro azul no firmamento,	4	4	train_meta	True
+Luísa Villalta_Apresados sen presa_Escolma		[withheld]	[withheld]	3	3	annot_enj_train-XX_gumper	True
+Luísa Villalta_Apresados sen presa_Escolma		[withheld]	[withheld]	4	4	annot_enj_train-XX_gumper	True
+Luísa Villalta_Apresados sen presa_Escolma		[withheld]	[withheld]	3	3	annot_enj_train-XX_gumper	True
+Luísa Villalta_Apresados sen presa_Escolma		[withheld]	[withheld]	3	3	annot_enj_train-XX_gumper	True
+Luísa Villalta_Apresados sen presa_Escolma		[withheld]	[withheld]	4	3	annot_enj_train-XX_gumper	True
+Luísa Villalta_Apresados sen presa_Escolma		[withheld]	[withheld]	4	4	annot_enj_train-XX_gumper	True
+Luísa Villalta_Apresados sen presa_Escolma		[withheld]	[withheld]	3	3	annot_enj_train-XX_gumper	True
+Luísa Villalta_Apresados sen presa_Escolma		[withheld]	[withheld]	2	2	annot_enj_train-XX_gumper	True
+Luísa Villalta_Apresados sen presa_Escolma		[withheld]	[withheld]	4	2	annot_enj_train-XX_gumper	True
+Luísa Villalta_Apresados sen presa_Escolma		[withheld]	[withheld]	3	4	annot_enj_train-XX_gumper	True
+Luísa Villalta_Apresados sen presa_Escolma		[withheld]	[withheld]	3	3	annot_enj_train-XX_gumper	True
+Luísa Villalta_Apresados sen presa_Escolma		[withheld]	[withheld]	5	5	annot_enj_train-XX_gumper	True
+Luísa Villalta_Apresados sen presa_Escolma		[withheld]	[withheld]	5	5	annot_enj_train-XX_gumper	True
+Luísa Villalta_Apresados sen presa_Escolma		[withheld]	[withheld]	2	2	annot_enj_train-XX_gumper	True
+Luísa Villalta_Apresados sen presa_Escolma		[withheld]	[withheld]	3	3	annot_enj_train-XX_gumper	True
+Luísa Villalta_Apresados sen presa_Escolma		[withheld]	[withheld]	4	4	annot_enj_train-XX_gumper	True
+Luísa Villalta_Apresados sen presa_Escolma		[withheld]	[withheld]	4	4	annot_enj_train-XX_gumper	True
+Luísa Villalta_Apresados sen presa_Escolma		[withheld]	[withheld]	4	4	annot_enj_train-XX_gumper	True
+Luísa Villalta_Apresados sen presa_Escolma		[withheld]	[withheld]	3	3	annot_enj_train-XX_gumper	True
+Luísa Villalta_Apresados sen presa_Escolma		[withheld]	[withheld]	4	4	annot_enj_train-XX_gumper	True
+Luísa Villalta_Apresados sen presa_Escolma		[withheld]	[withheld]	5	5	annot_enj_train-XX_gumper	True
+Luísa Villalta_Apresados sen presa_Escolma		[withheld]	[withheld]	4	4	annot_enj_train-XX_gumper	True
+Luísa Villalta_Apresados sen presa_Escolma		[withheld]	[withheld]	5	5	annot_enj_train-XX_gumper	True
+12	61	Pasa, noite d'as fadas,	Pasa, noite d'as fadas,	5	4	train_meta	True
+12	62	En que Dios dorme e s'acobarda a xente;	En que Dios dorme e s'acobarda a xente;	4	4	train_meta	True
+12	63	Qu'as párpedas pechadas	Qu'as párpedas pechadas	2	2	train_meta	True
+12	64	D'o meu rolo inocente	D'o meu rolo inocente	3	3	train_meta	True
+12	65	Quérense ó rayo abrir d'o sol fulxente.	Quérense ó rayo abrir d'o sol fulxente.	5	5	train_meta	True
+12	66	¡Ouh, sol! Tí que atesouras	¡Ouh, sol! Tí que atesouras	3	4	train_meta	True
+12	67	A lus que esparxe a brétema sombría;	A lus que esparxe a brétema sombría;	4	5	train_meta	True
+12	68	Tí, qu' os outeiros douras	Tí, qu' os outeiros douras	4	4	train_meta	True
+12	69	E inundas d' armonía	E inundas d' armonía	3	3	train_meta	True
+12	70	O ceo, a terra, o mar, a tarde, o día;	O ceo, a terra, o mar, a tarde, o día;	4	5	train_meta	True
+12	71	Pol-a xigante lomba	Pol-a xigante lomba	3	3	train_meta	True
+12	72	Érguete á ver o meu miniño, quedo,	Érguete á ver o meu miniño, quedo,	4	3	train_meta	True
+12	73	Cal namorada pomba	Cal namorada pomba	4	4	train_meta	True
+12	74	Que pol-a mañá cedo	Que pol-a mañá cedo	3	3	train_meta	True
+12	75	Léva os fillos calor n'o pico ledo.	Léva os fillos calor n'o pico ledo.	5	5	train_meta	True
+so16		El vai cal vai nubrado vagabundo	El vai cal vai nubrado vagabundo	4	4	train_meta	True
+so16		qu’empuxa impetuoso cerzo helado,	qu’empuxa impetuoso cerzo helado,	4	4	train_meta	True
+so16		cal vai en busca de máis doce crima	cal vai en busca de máis doce crima	3	3	train_meta	True
+so16		fugaz ave de paso;	fugaz ave de paso;	4	4	train_meta	True
+so16		Fillo dun siglo rudo, que no tempo	Fillo dun siglo rudo, que no tempo	3	3	train_meta	True
+so16		cumpre tan soo dura epopeia, escura	cumpre tan soo dura epopeia, escura	2	2	train_meta	True
+so16		edá de ferro, el fuxe do seu siglo	edá de ferro, el fuxe do seu siglo	3	2	train_meta	True
+so16		as sanguinosas luitas.	as sanguinosas luitas.	5	5	train_meta	True
+so16		Parouse o vago; e palidez siniestra	Parouse o vago; e palidez siniestra	3	3	train_meta	True
+so16		d’improviso nubrou súa frente pura;	d’improviso nubrou súa frente pura;	4	4	train_meta	True
+so16		lóbrega tempestá, nube sombría,	lóbrega tempestá, nube sombría,	2	2	train_meta	True
+so16		de mortales angustias.	de mortales angustias.	5	5	train_meta	True
+so16		Non dun home sin fama o sello escuro,	Non dun home sin fama o sello escuro,	3	3	train_meta	True
+so16		na súa sublime faz, ostenta o vago;	na súa sublime faz, ostenta o vago;	4	4	train_meta	True
+so16		mais, na grande ruína, é somellante	mais, na grande ruína, é somellante	3	2	train_meta	True
+so16		a luceiro apagado;	a luceiro apagado;	4	4	train_meta	True
+so16		E cai no ermo; e a nobre, ardida frente	E cai no ermo; e a nobre, ardida frente	4	4	train_meta	True
+so16		qu’o vento do deserto requeimou,	qu’o vento do deserto requeimou,	4	3	train_meta	True
+so16		apoia o melancólico instrumento,	apoia o melancólico instrumento,	2	2	train_meta	True
+so16		amigo e soador.	amigo e soador.	5	5	train_meta	True
+19	1	-Costureiriña	-Costureiriña	2	2	train_meta	True
+19	2	comprimenteira,	comprimenteira,	3	3	train_meta	True
+19	3	sacha no campo,	sacha no campo,	4	4	train_meta	True
+19	4	malla na eira,	malla na eira,	4	4	train_meta	True
+19	5	lava no río,	lava no río,	4	4	train_meta	True
+19	6	vai apañar	vai apañar	3	3	train_meta	True
+19	7	toxinos secos	toxinos secos	3	3	train_meta	True
+19	8	antre o pinar.	antre o pinar.	5	5	train_meta	True
+19	9	Así a meniña	Así a meniña	2	2	train_meta	True
+19	10	traballadora	traballadora	3	3	train_meta	True
+19	11	os punteados	os punteados	3	3	train_meta	True
+19	12	deprende ora.	deprende ora.	3	5	train_meta	True
+19	13	-Miña Santiña,	-Miña Santiña,	5	5	train_meta	True
+19	14	mal me quixere	mal me quixere	4	4	train_meta	True
+19	15	quen me aconsella	quen me aconsella	4	3	train_meta	True
+19	16	que tal fixere.	que tal fixere.	5	5	train_meta	True
+19	17	Mans de señora,	Mans de señora,	3	2	train_meta	True
+19	18	mans fidalgueiras	mans fidalgueiras	3	3	train_meta	True
+19	19	teñen todiñas	teñen todiñas	3	2	train_meta	True
+19	20	as costureiras;	as costureiras;	4	4	train_meta	True
+19	21	boca de reina,	boca de reina,	3	3	train_meta	True
+19	22	corpo de dama,	corpo de dama,	3	3	train_meta	True
+19	23	cómprelle a seda,	cómprelle a seda,	4	4	train_meta	True
+19	24	foxen da lama.	foxen da lama.	5	5	train_meta	True
+so27		Unha devota, casada	Unha devota, casada	2	2	train_meta	True
+so27		con un fero melitar	con un fero melitar	4	4	train_meta	True
+so27		que por seu xenio rabiado	que por seu xenio rabiado	3	3	train_meta	True
+so27		era máis malo que un can,	era máis malo que un can,	4	4	train_meta	True
+so27		a San Inacio en novena	a San Inacio en novena	3	3	train_meta	True
+so27		puxo pra lle sopricar	puxo pra lle sopricar	4	4	train_meta	True
+so27		que reformás’en seguida	que reformás’en seguida	3	3	train_meta	True
+so27		do seu marid’o xenial;	do seu marid’o xenial;	4	4	train_meta	True
+so27		Ó cabo de tres somanas	Ó cabo de tres somanas	3	3	train_meta	True
+so27		─dun ataque pulmonar─	─dun ataque pulmonar─	3	4	train_meta	True
+so27		o marido da devota	o marido da devota	3	3	train_meta	True
+so27		enterrado estaba xa;	enterrado estaba xa;	4	4	train_meta	True
+so27		e cando amigos e amigas	e cando amigos e amigas	3	3	train_meta	True
+so27		o pésame ll’iban dar,	o pésame ll’iban dar,	4	4	train_meta	True
+so27		dicíalles: «Non hai santo	dicíalles: «Non hai santo	3	3	train_meta	True
+so27		como San Inacio ... Máis	como San Inacio ... Máis	3	2	train_meta	True
+so27		do que lle pidía... deume...	do que lle pidía... deume...	4	4	train_meta	True
+so27		i esto... só tal Santo fai».	i esto... só tal Santo fai».	5	5	train_meta	True

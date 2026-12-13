@@ -1,0 +1,404 @@
+source	line1	line2	value	realisiert	CrossClause	phrasebreak
+0027_AFelipeRuiz.txt	¿Cuándo será que pueda,	libre desta prisión volar al cielo,	4.0	false		
+0027_AFelipeRuiz.txt	veré distinto y junto	lo que es y lo que ha sido,	3.0	false		
+0027_AFelipeRuiz.txt	lo que es y lo que ha sido,	y su principio propio y ascondido.	4.0	false		
+0027_AFelipeRuiz.txt	dó estable y firme asiento	posee el pesadísimo elemento.	3.0	false		
+0027_AFelipeRuiz.txt	y su principio propio y ascondido.	Entonces veré cómo	5.0	false		
+0027_AFelipeRuiz.txt	tan a nivel y plomo,	dó estable y firme asiento	4.0	false		
+0027_AFelipeRuiz.txt	la soberana mano echó el cimiento	tan a nivel y plomo,	3.0	false		
+0027_AFelipeRuiz.txt	Entonces veré cómo	la soberana mano echó el cimiento	4.0	false		
+0027_AFelipeRuiz.txt	en luz resplandeciente convertido,	veré distinto y junto	4.0	false		
+0027_AFelipeRuiz.txt	que huye más del suelo,	contemplar la verdad pura sin duelo?	4.0	false		
+0027_AFelipeRuiz.txt	contemplar la verdad pura sin duelo?	Allí a mi vida junto,	5.0	false		
+0027_AFelipeRuiz.txt	Allí a mi vida junto,	en luz resplandeciente convertido,	3.0	false		
+0027_AFelipeRuiz.txt	Felipe, y en la rueda,	que huye más del suelo,	4.0	false	4_CC	
+0027_AFelipeRuiz.txt	libre desta prisión volar al cielo,	Felipe, y en la rueda,	4.0	false		
+0027_AFelipeRuiz.txt	del aire en la región quién las sostiene;	de los rayos las fraguas,	4.0	false		
+0027_AFelipeRuiz.txt	las soberanas aguas	del aire en la región quién las sostiene;	3.0	false		
+0027_AFelipeRuiz.txt	veré las causas, y de los estíos;	las soberanas aguas	5.0	false		
+0027_AFelipeRuiz.txt	de los helados fríos	veré las causas, y de los estíos;	2.0	false		2_NP
+0027_AFelipeRuiz.txt	las perpetuas corrientes;	de los helados fríos	4.0	false		
+0027_AFelipeRuiz.txt	quién ceba y quién bastece de los ríos	las perpetuas corrientes;	2.0	true		2_NP
+0027_AFelipeRuiz.txt	de dó manan las fuentes;	quién ceba y quién bastece de los ríos	5.0	false		
+0027_AFelipeRuiz.txt	las aguas del Océano y descrecen;	de dó manan las fuentes;	5.0	false		
+0027_AFelipeRuiz.txt	el cierzo, y por qué crecen	las aguas del Océano y descrecen;	3.0	false		
+0027_AFelipeRuiz.txt	dó sale a mover guerra	el cierzo, y por qué crecen	3.0	false		
+0027_AFelipeRuiz.txt	por qué las hondas mares se embravecen,	dó sale a mover guerra	3.0	false		
+0027_AFelipeRuiz.txt	por qué tiembla la tierra;	por qué las hondas mares se embravecen,	5.0	false		
+0027_AFelipeRuiz.txt	la Providencia tiene aprisionada;	por qué tiembla la tierra;	5.0	false		
+0027_AFelipeRuiz.txt	con que a la mar hinchada	la Providencia tiene aprisionada;	3.0	false		
+0027_AFelipeRuiz.txt	las lindes y señales	con que a la mar hinchada	4.0	false	5_CC	
+0027_AFelipeRuiz.txt	columnas do la tierra está fundada;	las lindes y señales	4.0	false		
+0027_AFelipeRuiz.txt	Veré las inmortales	columnas do la tierra está fundada;	2.0	true		2_NP
+0027_AFelipeRuiz.txt	posee el pesadísimo elemento.	Veré las inmortales	5.0	false		
+0027_AFelipeRuiz.txt	sopla el gallego insano,	y sube hasta el cielo el polvo vano;	4.0	false		
+0027_AFelipeRuiz.txt	y sube hasta el cielo el polvo vano;	y entre las nubes mueve	5.0	false		
+0027_AFelipeRuiz.txt	de los rayos las fraguas,	dó los tesoros tiene	4.0	false		
+0027_AFelipeRuiz.txt	dó los tesoros tiene	de nieve Dios, y el trueno dónde viene.	2.0	true		2_NP
+0027_AFelipeRuiz.txt	de nieve Dios, y el trueno dónde viene.	¿No ves cuando acontece	5.0	false		
+0027_AFelipeRuiz.txt	¿No ves cuando acontece	turbarse el aire todo en el verano?	4.0	false		
+0027_AFelipeRuiz.txt	turbarse el aire todo en el verano?	El día se ennegrece,	5.0	false		
+0027_AFelipeRuiz.txt	El día se ennegrece,	sopla el gallego insano,	4.0	false		
+0027_AFelipeRuiz.txt	horrible son conmueve,	relumbra fuego ardiente,	4.0	false		
+0027_AFelipeRuiz.txt	relumbra fuego ardiente,	treme la tierra, humíllase la gente;	4.0	false		
+0027_AFelipeRuiz.txt	y entre las nubes mueve	su carro Dios, ligero y reluciente;	3.0	false		
+0027_AFelipeRuiz.txt	su carro Dios, ligero y reluciente;	horrible son conmueve,	5.0	false		
+0027_AFelipeRuiz.txt	treme la tierra, humíllase la gente;	la lluvia baña el techo;	5.0	false		
+0027_AFelipeRuiz.txt	la lluvia baña el techo;	invían largos ríos los collados;	4.0	false		
+0027_AFelipeRuiz.txt	tan presuroso viene,	quien en las noches largas se detiene.	4.0	false		
+0027_AFelipeRuiz.txt	y por qué en el invierno	tan presuroso viene,	3.0	false		
+0027_AFelipeRuiz.txt	fuente de vida y luz, dó se mantiene;	y por qué en el invierno	4.0	false		
+0027_AFelipeRuiz.txt	Veré este fuego eterno,	fuente de vida y luz, dó se mantiene;	3.0	false		
+0027_AFelipeRuiz.txt	de bañarse en el mar siempre medrosas.	Veré este fuego eterno,	5.0	false		
+0027_AFelipeRuiz.txt	por qué están las dos Osas	de bañarse en el mar siempre medrosas.	3.0	false		
+0027_AFelipeRuiz.txt	y eficaces centellas;	por qué están las dos Osas	4.0	false		
+0027_AFelipeRuiz.txt	veré, y quién las enciende con hermosas	y eficaces centellas;	2.0	false		2_NP
+0027_AFelipeRuiz.txt	Quién rige las estrellas	veré, y quién las enciende con hermosas	3.0	true		
+0027_AFelipeRuiz.txt	las causas de los hados, las señales.	Quién rige las estrellas	5.0	false		
+0027_AFelipeRuiz.txt	como los naturales,	las causas de los hados, las señales.	3.0	false		
+0027_AFelipeRuiz.txt	ansí el arrebatado	como los naturales,	3.0	false		
+0027_AFelipeRuiz.txt	veré los movimientos celestiales,	ansí el arrebatado	4.0	false		
+0027_AFelipeRuiz.txt	Y de allí levantado,	veré los movimientos celestiales,	4.0	false		
+0027_AFelipeRuiz.txt	miran los labradores espantados.	Y de allí levantado,	5.0	false		
+0027_AFelipeRuiz.txt	los campos anegados,	miran los labradores espantados.	4.0	false		
+0027_AFelipeRuiz.txt	su trabajo deshecho,	los campos anegados,	4.0	false		
+0027_AFelipeRuiz.txt	invían largos ríos los collados;	su trabajo deshecho,	5.0	false		
+0027_AFelipeRuiz.txt	en la más alta esfera las moradas	del gozo y del contento,	2.0	false		2_NP
+0027_AFelipeRuiz.txt	del gozo y del contento,	de oro y luz labradas,	3.0	false		
+0027_AFelipeRuiz.txt	quien en las noches largas se detiene.	Veré sin movimiento	5.0	false		
+0027_AFelipeRuiz.txt	Veré sin movimiento	en la más alta esfera las moradas	3.0	false		
+0027_AFelipeRuiz.txt	de oro y luz labradas,	de espíritus dichosos habitadas.	3.0	false		
+0027_AFelipeRuiz.txt	de espíritus dichosos habitadas.	EOT	5.0	false		
+0092_SuCiegaYLocaFantasia.txt	Mas aun sin alas cree o sueña	que cruza el aire, los espacios,	4.0	false		
+0092_SuCiegaYLocaFantasia.txt	rotas las alas para siempre.	Mas aun sin alas cree o sueña	5.0	false		
+0092_SuCiegaYLocaFantasia.txt	que cruza el aire, los espacios,	y aun entre el lodo se ve limpio,	4.0	false		
+0092_SuCiegaYLocaFantasia.txt	cual de la nieve el copo blanco.	EOT	5.0	false		
+0092_SuCiegaYLocaFantasia.txt	y aun entre el lodo se ve limpio,	cual de la nieve el copo blanco.	3.0	false		
+0092_SuCiegaYLocaFantasia.txt	corrió arrastrada por el vértigo,	tal como arrastra las arenas	3.0	false		
+0092_SuCiegaYLocaFantasia.txt	en la laguna pestilente,	cayó en el cieno de la vida,	4.0	false		
+0092_SuCiegaYLocaFantasia.txt	Y cual halcón que cae herido,	en la laguna pestilente,	3.0	false		
+0092_SuCiegaYLocaFantasia.txt	tal como arrastra las arenas	el huracán en el desierto.	3.0	false		
+0092_SuCiegaYLocaFantasia.txt	cayó en el cieno de la vida,	rotas las alas para siempre.	4.0	false		
+0092_SuCiegaYLocaFantasia.txt	el huracán en el desierto.	Y cual halcón que cae herido,	5.0	false		
+0092_SuCiegaYLocaFantasia.txt	Su ciega y loca fantasía	corrió arrastrada por el vértigo,	3.0	false		
+0073_TardeTranquilaCasi.txt	Tarde tranquila, casi	con placidez del alma,	2.0	true		2_ADVP
+0073_TardeTranquilaCasi.txt	y poder dulcemente recordarlas.	EOT	5.0	false		
+0073_TardeTranquilaCasi.txt	cuando Dios quiso, para	tener algunas alegrías... lejos	3.0	false		
+0073_TardeTranquilaCasi.txt	tener algunas alegrías... lejos	y poder dulcemente recordarlas.	4.0	false		
+0073_TardeTranquilaCasi.txt	con placidez del alma,	para ser joven, para haberlo sido	3.0	false		
+0073_TardeTranquilaCasi.txt	para ser joven, para haberlo sido	cuando Dios quiso, para	4.0	false		
+0101_MuerteDeLaPetenera.txt	entre sus muslos de cobre.	Cien jacas caracolean.	5.0	false		
+0101_MuerteDeLaPetenera.txt	En la casa blanca, muere	la perdición de los hombres.	3.0	false		
+0101_MuerteDeLaPetenera.txt	Sus jinetes están muertos.	Bajo las estremecidas	5.0	false		
+0101_MuerteDeLaPetenera.txt	estrellas de los velones,	su falda de moaré tiembla	3.0	false		
+0101_MuerteDeLaPetenera.txt	vienen del turbio horizonte,	y el bordón de una guitarra	4.0	false		
+0101_MuerteDeLaPetenera.txt	su falda de moaré tiembla	entre sus muslos de cobre.	3.0	false		
+0101_MuerteDeLaPetenera.txt	Sus jinetes están muertos.	Largas sombras afiladas	5.0	false		
+0101_MuerteDeLaPetenera.txt	Bajo las estremecidas	estrellas de los velones,	2.0	true		2_NP
+0101_MuerteDeLaPetenera.txt	Cien jacas caracolean.	Sus jinetes están muertos.	5.0	false		
+0101_MuerteDeLaPetenera.txt	se rompe.	Cien jacas caracolean.	5.0	false		
+0101_MuerteDeLaPetenera.txt	y el bordón de una guitarra	se rompe.	3.0	false		
+0101_MuerteDeLaPetenera.txt	la perdición de los hombres.	Cien jacas caracolean.	5.0	false		
+0101_MuerteDeLaPetenera.txt	Cien jacas caracolean.	Sus jinetes están muertos.	5.0	false		
+0101_MuerteDeLaPetenera.txt	Largas sombras afiladas	vienen del turbio horizonte,	3.0	false		
+0101_MuerteDeLaPetenera.txt	Cien jacas caracolean.	Sus jinetes están muertos.	5.0	false		
+0101_MuerteDeLaPetenera.txt	Sus jinetes están muertos.	EOT	5.0	false		
+0109_MuyGraciosaEsLaDoncella.txt	Muy graciosa es la doncella,	¡cómo es bella y hermosa!	4.0	false		
+0109_MuyGraciosaEsLaDoncella.txt	¡cómo es bella y hermosa!	Digas tú, el marinero	5.0	false		
+0109_MuyGraciosaEsLaDoncella.txt	Digas tú, el marinero	que en las naves vivías,	4.0	false	4_CC	
+0109_MuyGraciosaEsLaDoncella.txt	que en las naves vivías,	si la nave o la vela o la estrella	4.0	false		
+0109_MuyGraciosaEsLaDoncella.txt	si la nave o la vela o la estrella	es tan bella.	3.0	false		
+0109_MuyGraciosaEsLaDoncella.txt	es tan bella.	Digas tú, el caballero	5.0	false		
+0109_MuyGraciosaEsLaDoncella.txt	que las armas vestías,	si el caballo o las armas o la guerra	4.0	false		
+0109_MuyGraciosaEsLaDoncella.txt	si el ganado o los valles o la sierra	es tan bella.	3.0	false		
+0109_MuyGraciosaEsLaDoncella.txt	si el caballo o las armas o la guerra	es tan bella.	3.0	false		
+0109_MuyGraciosaEsLaDoncella.txt	es tan bella.	Digas tú, el pastorcico	5.0	false		
+0109_MuyGraciosaEsLaDoncella.txt	Digas tú, el pastorcico	que el ganadico guardas,	4.0	false	4_CC	
+0109_MuyGraciosaEsLaDoncella.txt	que el ganadico guardas,	si el ganado o los valles o la sierra	4.0	false		
+0109_MuyGraciosaEsLaDoncella.txt	Digas tú, el caballero	que las armas vestías,	4.0	false	4_CC	
+0109_MuyGraciosaEsLaDoncella.txt	es tan bella.	EOT	5.0	false		
+0052_Canticoespiritual.txt	aquel que yo más quiero,	decidle que adolezco, peno y muero.	4.0	false		
+0052_Canticoespiritual.txt	decidle que adolezco, peno y muero.	Buscando mis amores,	5.0	false		
+0052_Canticoespiritual.txt	¿Adónde te escondiste,	Amado, y me dejaste con gemido?	4.0	false		
+0052_Canticoespiritual.txt	Amado, y me dejaste con gemido?	Como el ciervo huíste,	5.0	false		
+0052_Canticoespiritual.txt	Como el ciervo huíste,	habiéndome herido,	4.0	false		
+0052_Canticoespiritual.txt	habiéndome herido,	salí tras ti clamando, y ya eras ido.	4.0	false		
+0052_Canticoespiritual.txt	salí tras ti clamando, y ya eras ido.	Pastores los que fuerdes	5.0	false		
+0052_Canticoespiritual.txt	Pastores los que fuerdes	allá por las majadas al otero:	3.0	false		
+0052_Canticoespiritual.txt	allá por las majadas al otero:	si por ventura vierdes	4.0	false		
+0052_Canticoespiritual.txt	si por ventura vierdes	aquel que yo más quiero,	3.0	false		
+0052_Canticoespiritual.txt	de lo que del Amado en ti concibes?	¿Por qué, pues has llegado	5.0	false		
+0052_Canticoespiritual.txt	las flechas que recibes	de lo que del Amado en ti concibes?	3.0	false		
+0052_Canticoespiritual.txt	y haciendo por que mueras	las flechas que recibes	3.0	false		
+0052_Canticoespiritual.txt	¡oh vida!, no viviendo donde vives,	y haciendo por que mueras	4.0	false		
+0052_Canticoespiritual.txt	Mas ¿cómo perseveras,	¡oh vida!, no viviendo donde vives,	5.0	false		
+0052_Canticoespiritual.txt	un no sé qué que quedan balbuciendo.	Mas ¿cómo perseveras,	5.0	false		
+0052_Canticoespiritual.txt	y déjame muriendo	un no sé qué que quedan balbuciendo.	4.0	false		
+0052_Canticoespiritual.txt	y todos más me llagan,	y déjame muriendo	4.0	false		
+0052_Canticoespiritual.txt	de ti me van mil gracias refiriendo,	y todos más me llagan,	4.0	false		
+0052_Canticoespiritual.txt	Y todos cuantos vagan,	de ti me van mil gracias refiriendo,	4.0	false		
+0052_Canticoespiritual.txt	que no saben decirme lo que quiero.	Y todos cuantos vagan,	5.0	false		
+0052_Canticoespiritual.txt	de hoy más ya mensajero,	que no saben decirme lo que quiero.	4.0	false		
+0052_Canticoespiritual.txt	no quieras enviarme	de hoy más ya mensajero,	3.0	false		
+0052_Canticoespiritual.txt	Acaba de entregarte ya de vero,	no quieras enviarme	4.0	false		
+0052_Canticoespiritual.txt	¡Ay, quién podrá sanarme!	Acaba de entregarte ya de vero,	5.0	false		
+0052_Canticoespiritual.txt	vestidos los dejó de su hermosura.	¡Ay, quién podrá sanarme!	5.0	false		
+0052_Canticoespiritual.txt	con sola su figura,	vestidos los dejó de su hermosura.	3.0	false		
+0052_Canticoespiritual.txt	y, yéndolos mirando,	con sola su figura,	4.0	false		
+0052_Canticoespiritual.txt	pasó por estos sotos con presura,	y, yéndolos mirando,	4.0	false		
+0052_Canticoespiritual.txt	Mil gracias derramando,	pasó por estos sotos con presura,	4.0	false		
+0052_Canticoespiritual.txt	decid si por vosotros ha pasado!	Mil gracias derramando,	5.0	false		
+0052_Canticoespiritual.txt	de flores esmaltado,	decid si por vosotros ha pasado!	5.0	false		
+0052_Canticoespiritual.txt	oh prado de verduras,	de flores esmaltado,	2.0	false		
+0052_Canticoespiritual.txt	plantadas por la mano del Amado,	oh prado de verduras,	5.0	false		
+0052_Canticoespiritual.txt	¡Oh bosques y espesuras,	plantadas por la mano del Amado,	5.0	false		
+0052_Canticoespiritual.txt	y pasaré los fuertes y fronteras.	¡Oh bosques y espesuras,	5.0	false		
+0052_Canticoespiritual.txt	ni temeré las fieras	y pasaré los fuertes y fronteras.	4.0	false		
+0052_Canticoespiritual.txt	ni cogeré las flores,	ni temeré las fieras	4.0	false		
+0052_Canticoespiritual.txt	iré por esos montes y riberas;	ni cogeré las flores,	4.0	false		
+0052_Canticoespiritual.txt	Buscando mis amores,	iré por esos montes y riberas;	4.0	false		
+0052_Canticoespiritual.txt	¿Por qué, pues has llegado	a aqueste corazón, no le sanaste?	3.0	false		
+0052_Canticoespiritual.txt	a aqueste corazón, no le sanaste?	Y, pues me lo has robado,	5.0	false		
+0052_Canticoespiritual.txt	que tengo en mis entrañas dibujados!	Apártalos, Amado,	5.0	false		
+0052_Canticoespiritual.txt	los ojos deseados	que tengo en mis entrañas dibujados!	4.0	false	5_CC	
+0052_Canticoespiritual.txt	si en esos tus semblantes plateados	formases de repente	3.0	false		
+0052_Canticoespiritual.txt	formases de repente	los ojos deseados	3.0	false		
+0052_Canticoespiritual.txt	que voy de vuelo.	EOT	5.0	false		
+0052_Canticoespiritual.txt	Apártalos, Amado,	que voy de vuelo.	5.0	false		
+0052_Canticoespiritual.txt	pues que ninguno basta a deshacellos,	y véante mis ojos,	4.0	false		
+0052_Canticoespiritual.txt	y véante mis ojos,	pues eres lumbre de ellos,	4.0	false		
+0052_Canticoespiritual.txt	pues eres lumbre de ellos,	y sólo para ti quiero tenellos.	4.0	false		
+0052_Canticoespiritual.txt	y sólo para ti quiero tenellos.	Descubre tu presencia	5.0	false		
+0052_Canticoespiritual.txt	Descubre tu presencia	y máteme tu vista y hermosura:	4.0	false		
+0052_Canticoespiritual.txt	y máteme tu vista y hermosura:	mira que la dolencia	4.0	false		
+0052_Canticoespiritual.txt	mira que la dolencia	de amor, que no se cura	2.0	true		2_NP
+0052_Canticoespiritual.txt	de amor, que no se cura	sino con la presencia y la figura.	3.0	false		
+0052_Canticoespiritual.txt	sino con la presencia y la figura.	¡Oh cristalina fuente,	5.0	false		
+0052_Canticoespiritual.txt	¡Oh cristalina fuente,	si en esos tus semblantes plateados	5.0	false		
+0052_Canticoespiritual.txt	¿por qué así lo dejaste	y no tomas el robo que robaste?	4.0	false		
+0052_Canticoespiritual.txt	Y, pues me lo has robado,	¿por qué así lo dejaste	4.0	false		
+0052_Canticoespiritual.txt	Apaga mis enojos,	pues que ninguno basta a deshacellos,	4.0	false		
+0052_Canticoespiritual.txt	y no tomas el robo que robaste?	Apaga mis enojos,	5.0	false		
+0079_Desnudo.txt	Pero el color, infiel a la penumbra,	se consolida en masa.	3.0	false		
+0079_Desnudo.txt	se consolida en masa.	Yacente en el verano de la casa,	5.0	false		
+0079_Desnudo.txt	Claridad aguzada entre perfiles,	de tan puros tranquilos	3.0	false		
+0079_Desnudo.txt	que cortan y aniquilan con sus filos	las confusiones viles.	3.0	false		
+0079_Desnudo.txt	una forma se alumbra.	Claridad aguzada entre perfiles,	5.0	false		
+0079_Desnudo.txt	Yacente en el verano de la casa,	una forma se alumbra.	4.0	false		
+0079_Desnudo.txt	de tan puros tranquilos	que cortan y aniquilan con sus filos	4.0	false	5_CC	
+0079_Desnudo.txt	Desnuda está la carne. Su evidencia	se resuelve en reposo.	3.0	false		
+0079_Desnudo.txt	las confusiones viles.	Desnuda está la carne. Su evidencia	5.0	false		
+0079_Desnudo.txt	Ningún primor: ni voz ni flor. ¿Destino?	¡Oh absoluto presente!	5.0	false		
+0079_Desnudo.txt	del cuerpo femenino!	Ningún primor: ni voz ni flor. ¿Destino?	5.0	false		
+0079_Desnudo.txt	¡Plenitud inmediata, sin ambiente,	del cuerpo femenino!	3.0	false		
+0079_Desnudo.txt	Blancos, rosas... Azules casi en veta,	retraídos, mentales.	3.0	false		
+0079_Desnudo.txt	retraídos, mentales.	Puntos de luz latente dan señales	5.0	false		
+0079_Desnudo.txt	Puntos de luz latente dan señales	de una sombra secreta.	2.0	true		2_NP
+0079_Desnudo.txt	de una sombra secreta.	Pero el color, infiel a la penumbra,	5.0	false		
+0079_Desnudo.txt	colmo de la presencia.	¡Plenitud inmediata, sin ambiente,	5.0	false		
+0079_Desnudo.txt	Monotonía justa: prodigioso	colmo de la presencia.	2.0	true		2_NP
+0079_Desnudo.txt	se resuelve en reposo.	Monotonía justa: prodigioso	3.0	false		
+0079_Desnudo.txt	¡Oh absoluto presente!	EOT	5.0	false		
+0078_MasAlla.txt	Y la mañana pesa,	Vibra sobre mis ojos,	4.0	false		
+0078_MasAlla.txt	Vibra sobre mis ojos,	Que volverán a ver	4.0	false	5_CC	
+0078_MasAlla.txt	Que volverán a ver	Lo extraordinario: todo.	3.0	false		
+0078_MasAlla.txt	Intacto aún, enorme,	Rodea el tiempo... Ruidos	3.0	false		
+0078_MasAlla.txt	La insinuada mañana.	Y la mañana pesa,	5.0	false		
+0078_MasAlla.txt	Rodea el tiempo... Ruidos	Irrumpen. ¡Cómo saltan	3.0	true		
+0078_MasAlla.txt	Y choca) — ¡Luz! Me invade	Todo mi ser. ¡Asombro!	3.0	false		
+0078_MasAlla.txt	Todo mi ser. ¡Asombro!	Intacto aún, enorme,	5.0	false		
+0078_MasAlla.txt	Se dirige a los ojos	Y choca) — ¡Luz! Me invade	4.0	false		
+0078_MasAlla.txt	(El alma vuelve al cuerpo,	Se dirige a los ojos	4.0	false		
+0078_MasAlla.txt	Todavía no agudos	De un sol hecho ternura	3.0	false		
+0078_MasAlla.txt	Eterno y para mí.	Y sobre los instantes	5.0	false		
+0078_MasAlla.txt	Me limitan, me centran!	¿Hubo un caos? Muy lejos	5.0	false		
+0078_MasAlla.txt	Que al disponerse en cosas	Me limitan, me centran!	3.0	false		
+0078_MasAlla.txt	Todas las consistencias	Que al disponerse en cosas	4.0	false	5_CC	
+0078_MasAlla.txt	Para estancia difusa,	Mientras van presentándose	4.0	false		
+0078_MasAlla.txt	de rayo alboreado	Para estancia difusa,	3.0	true		
+0078_MasAlla.txt	De un sol hecho ternura	de rayo alboreado	2.0	true		2_NP
+0078_MasAlla.txt	¿Hubo un caos? Muy lejos	De su origen, me brinda	2.0	true		2_ADJP
+0078_MasAlla.txt	Sobre los amarillos	Todavía no agudos	3.0	false		
+0078_MasAlla.txt	Frescura en chispas. ¡Día!	Una seguridad	5.0	false		
+0078_MasAlla.txt	Y sobre los instantes	Que pasan de continuo	4.0	false	4_CC	
+0078_MasAlla.txt	Voy salvando el presente,	Eternidad en vilo.	3.0	false		
+0078_MasAlla.txt	Que pasan de continuo	Voy salvando el presente,	4.0	false		
+0078_MasAlla.txt	Corre la sangre, corre	Con fatal avidez.	3.0	false		
+0078_MasAlla.txt	Con fatal avidez.	A ciegas acumulo	5.0	false		
+0078_MasAlla.txt	A ciegas acumulo	Destino: quiero ser.	3.0	false		
+0078_MasAlla.txt	Eternidad en vilo.	Corre la sangre, corre	5.0	false		
+0078_MasAlla.txt	Irrumpen. ¡Cómo saltan	Sobre los amarillos	3.0	false		
+0078_MasAlla.txt	El esplendor aploma	La insinuada mañana.	3.0	false		
+0078_MasAlla.txt	Una seguridad	Se extiende, cunde, manda,	3.0	false		
+0078_MasAlla.txt	Lo extraordinario: todo.	Todo está concentrado	5.0	false		
+0078_MasAlla.txt	Todo está concentrado	Por siglos de raíz	2.0	false		2_ADJP
+0078_MasAlla.txt	Por siglos de raíz	Dentro de este minuto,	3.0	false		
+0078_MasAlla.txt	Dentro de este minuto,	Eterno y para mí.	2.0	false		
+0078_MasAlla.txt	Ser, nada más. Y basta.	Es la absoluta dicha.	5.0	false		
+0078_MasAlla.txt	Alzarse con el ser,	Y a la fuerza fundirse	4.0	false		
+0078_MasAlla.txt	Destino: quiero ser.	Ser, nada más. Y basta.	5.0	false		
+0078_MasAlla.txt	Unicas de un tropel	Surgir entre los siglos,	3.0	false		
+0078_MasAlla.txt	Surgir entre los siglos,	Alzarse con el ser,	4.0	false		
+0078_MasAlla.txt	Tanto se identifica!	¡Al azar de las suertes	5.0	false		
+0078_MasAlla.txt	¡Con la esencia en silencio	Tanto se identifica!	3.0	false		
+0078_MasAlla.txt	Es la absoluta dicha.	¡Con la esencia en silencio	5.0	false		
+0078_MasAlla.txt	¡Al azar de las suertes	Unicas de un tropel	2.0	false		2_ADJP
+0078_MasAlla.txt	La realidad me inventa,	Soy su leyenda. ¡Salve!	4.0	false		
+0078_MasAlla.txt	Lo profundo es el aire.	La realidad me inventa,	5.0	false		
+0078_MasAlla.txt	Soy su leyenda. ¡Salve!	EOT	5.0	false		
+0078_MasAlla.txt	Se extiende, cunde, manda,	El esplendor aploma	4.0	false		
+0078_MasAlla.txt	De su origen, me brinda	Por entre hervor de luz	3.0	false		
+0078_MasAlla.txt	Por entre hervor de luz	Frescura en chispas. ¡Día!	3.0	false		
+0078_MasAlla.txt	Con la sonoridad	Más tenaz: sí, sí, sí,	2.0	false		2_NP
+0078_MasAlla.txt	Y a la fuerza fundirse	Con la sonoridad	3.0	false		
+0078_MasAlla.txt	La palabra del mar!	Todo me comunica,	5.0	false		
+0078_MasAlla.txt	Su brío para ser	De veras real, en triunfo.	3.0	false		
+0078_MasAlla.txt	Vencedor, hecho mundo,	Su brío para ser	4.0	false		
+0078_MasAlla.txt	Todo me comunica,	Vencedor, hecho mundo,	3.0	false		
+0078_MasAlla.txt	Más tenaz: sí, sí, sí,	La palabra del mar!	3.0	false		
+0078_MasAlla.txt	Soy, más, estoy. Respiro.	Lo profundo es el aire.	5.0	false		
+0078_MasAlla.txt	De veras real, en triunfo.	Soy, más, estoy. Respiro.	5.0	false		
+0071_Eucaristia.txt	de entregarte amoroso nos repites:	«¡Venid, comed, tomad: éste es mi cuerpo!»	4.0	false		
+0071_Eucaristia.txt	que no se sacia con abrazos, besos,	ni con enlace conyugal alguno.	2.0	false		2_PP
+0071_Eucaristia.txt	que se hizo carne; fiero amor de vida	que no se sacia con abrazos, besos,	4.0	false	5_CC	
+0071_Eucaristia.txt	hambre de la palabra creadora	que se hizo carne; fiero amor de vida	4.0	false	5_CC	
+0071_Eucaristia.txt	amor que es hambre, amor de las entrañas;	hambre de la palabra creadora	3.0	false		
+0071_Eucaristia.txt	Nuestro amor entrañado, amor hecho hambre,	¡oh Cordero de Dios! manjar te quiere;	3.0	false		
+0071_Eucaristia.txt	comer tu corazón, y que su pulpa	como maná celeste se derrita	3.0	false		
+0071_Eucaristia.txt	como maná celeste se derrita	sobre el ardor de nuestra seca lengua:	3.0	false		
+0071_Eucaristia.txt	¡oh Cordero de Dios! manjar te quiere;	quiere saber sabor de tus redaños,	4.0	false		
+0071_Eucaristia.txt	pasar para vivir muerte de vida.	Y tus brazos abriendo como en muestra	5.0	false		
+0071_Eucaristia.txt	Y tus brazos abriendo como en muestra	de entregarte amoroso nos repites:	2.0	true		2_NP
+0071_Eucaristia.txt	«¡Venid, comed, tomad: éste es mi cuerpo!»	Carne de Dios, Verbo encarnado, encarna	5.0	false		
+0071_Eucaristia.txt	que no es gozar en Ti: es hacerte nuestro,	carne de nuestra carne, y tus dolores	3.0	false		
+0071_Eucaristia.txt	carne de nuestra carne, y tus dolores	pasar para vivir muerte de vida.	3.0	false		
+0071_Eucaristia.txt	ni con enlace conyugal alguno.	Sólo comerte nos apaga el ansia,	5.0	false		
+0071_Eucaristia.txt	sobre el ardor de nuestra seca lengua:	que no es gozar en Ti: es hacerte nuestro,	4.0	false		
+0071_Eucaristia.txt	Sólo comerte nos apaga el ansia,	pan de inmortalidad, carne divina.	4.0	false		
+0071_Eucaristia.txt	Amor de Ti nos quema, blanco cuerpo;	amor que es hambre, amor de las entrañas;	4.0	false		
+0071_Eucaristia.txt	pan de inmortalidad, carne divina.	Nuestro amor entrañado, amor hecho hambre,	5.0	false		
+0071_Eucaristia.txt	quiere saber sabor de tus redaños,	comer tu corazón, y que su pulpa	4.0	false		
+0071_Eucaristia.txt	nuestra divina hambre carnal de Ti.	EOT	5.0	false		
+0071_Eucaristia.txt	Carne de Dios, Verbo encarnado, encarna	nuestra divina hambre carnal de Ti.	3.0	false		
+0093_DicenQueNoHablanLasPlantas.txt	de mí murmuran y exclaman:	— Ahí va la loca, soñando	3.0	false		
+0093_DicenQueNoHablanLasPlantas.txt	con la eterna primavera de la vida que se apaga	y la perenne frescura de los campos y las almas,	4.0	false		
+0093_DicenQueNoHablanLasPlantas.txt	— Ahí va la loca, soñando	con la eterna primavera de la vida y de los campos,	3.0	false		
+0093_DicenQueNoHablanLasPlantas.txt	Lo dicen; pero no es cierto, pues siempre cuando yo paso	de mí murmuran y exclaman:	3.0	false		
+0093_DicenQueNoHablanLasPlantas.txt	mas yo prosigo soñando, pobre, incurable sonámbula,	con la eterna primavera de la vida que se apaga	3.0	false		
+0093_DicenQueNoHablanLasPlantas.txt	Hay canas en mi cabeza; hay en los prados escarcha;	mas yo prosigo soñando, pobre, incurable sonámbula,	4.0	false		
+0093_DicenQueNoHablanLasPlantas.txt	con la eterna primavera de la vida y de los campos,	y ya bien pronto, bien pronto, tendrá los cabellos canos	4.0	false		
+0093_DicenQueNoHablanLasPlantas.txt	y ya bien pronto, bien pronto, tendrá los cabellos canos	y ve temblando, aterida, que cubre la escarcha el prado.	4.0	false		
+0093_DicenQueNoHablanLasPlantas.txt	y ve temblando, aterida, que cubre la escarcha el prado.	Hay canas en mi cabeza; hay en los prados escarcha;	5.0	false		
+0093_DicenQueNoHablanLasPlantas.txt	Dicen que no hablan las plantas, ni las fuentes, ni los pájaros,	ni el onda, con sus rumores, ni con su brillo los astros.	4.0	false		
+0093_DicenQueNoHablanLasPlantas.txt	ni el onda, con sus rumores, ni con su brillo los astros.	Lo dicen; pero no es cierto, pues siempre cuando yo paso	5.0	false		
+0093_DicenQueNoHablanLasPlantas.txt	sin ellos, ¿cómo admiraros, ni cómo vivir sin ellos?	EOT	5.0	false		
+0093_DicenQueNoHablanLasPlantas.txt	¡Astros y fuentes y flores!, no murmuréis de mis sueños;	sin ellos, ¿cómo admiraros, ni cómo vivir sin ellos?	4.0	false		
+0093_DicenQueNoHablanLasPlantas.txt	y la perenne frescura de los campos y las almas,	aunque los unos se agostan y aunque las otras se abrasan.	4.0	false		
+0093_DicenQueNoHablanLasPlantas.txt	aunque los unos se agostan y aunque las otras se abrasan.	¡Astros y fuentes y flores!, no murmuréis de mis sueños;	5.0	false		
+0066_ALaRosa.txt	que dudo si en sus lágrimas la aurora	mustia, tu nacimiento o muerte llora.	2.0	true		2_NP
+0066_ALaRosa.txt	mustia, tu nacimiento o muerte llora.	EOT	5.0	false		
+0066_ALaRosa.txt	Tan cerca, tan unida	está al morir tu vida,	3.0	false		
+0066_ALaRosa.txt	está al morir tu vida,	que dudo si en sus lágrimas la aurora	4.0	false		
+0066_ALaRosa.txt	de la deidad que dieron las espumas,	y esto, purpúrea flor, y esto, ¿no pudo	4.0	false		
+0066_ALaRosa.txt	Bañóte en su color sangre divina	de la deidad que dieron las espumas,	2.0	true		2_NP
+0066_ALaRosa.txt	¡Oh fiel imagen suya peregrina!	Bañóte en su color sangre divina	5.0	false		
+0066_ALaRosa.txt	y oro de su cabello dió a tu frente.	¡Oh fiel imagen suya peregrina!	5.0	false		
+0066_ALaRosa.txt	te dió Amor de sus alas blancas plumas,	y oro de su cabello dió a tu frente.	4.0	false		
+0066_ALaRosa.txt	Para las hojas de tu crespo seno	te dió Amor de sus alas blancas plumas,	3.0	false		
+0066_ALaRosa.txt	presto despojo de la llama ardiente.	Para las hojas de tu crespo seno	5.0	false		
+0066_ALaRosa.txt	el color y el aliento;	tiendes aun no las alas abrasadas,	4.0	false		
+0066_ALaRosa.txt	y esto, purpúrea flor, y esto, ¿no pudo	hacer menos violento el rayo agudo?	3.0	false		
+0066_ALaRosa.txt	Y no valdrán las puntas de tu rama	ni tu púrpura hermosa	4.0	false		
+0066_ALaRosa.txt	Pura, encendida rosa,	émula de la llama	3.0	false		
+0066_ALaRosa.txt	émula de la llama	que sale con el día,	4.0	false		
+0066_ALaRosa.txt	El mismo cerco alado,	que estoy viendo riente,	4.0	false		
+0066_ALaRosa.txt	si sabes que la edad que te da el cielo	es apenas un breve y veloz vuelo?	4.0	false		
+0066_ALaRosa.txt	que sale con el día,	¿cómo naces tan llena de alegría	4.0	false		
+0066_ALaRosa.txt	¿cómo naces tan llena de alegría	si sabes que la edad que te da el cielo	4.0	false		
+0066_ALaRosa.txt	la ejecución del hado presurosa.	El mismo cerco alado,	5.0	false		
+0066_ALaRosa.txt	ya temo amortiguado,	presto despojo de la llama ardiente.	3.0	false		
+0066_ALaRosa.txt	ni tu púrpura hermosa	a detener un punto	3.0	false		
+0066_ALaRosa.txt	a detener un punto	la ejecución del hado presurosa.	3.0	false		
+0066_ALaRosa.txt	es apenas un breve y veloz vuelo?	Y no valdrán las puntas de tu rama	5.0	false		
+0066_ALaRosa.txt	que estoy viendo riente,	ya temo amortiguado,	4.0	false		
+0066_ALaRosa.txt	Róbate en una hora,	róbote silencioso su ardimiento	4.0	false		
+0066_ALaRosa.txt	róbote silencioso su ardimiento	el color y el aliento;	3.0	false		
+0066_ALaRosa.txt	tiendes aun no las alas abrasadas,	y ya vuelan al suelo desmayadas.	4.0	false		
+0066_ALaRosa.txt	y ya vuelan al suelo desmayadas.	Tan cerca, tan unida	5.0	false		
+0066_ALaRosa.txt	hacer menos violento el rayo agudo?	Róbate en una hora,	5.0	false		
+0086_MeDijoUnAlbaDeLaPrimavera.txt	ni sé si está mi corazón florido.	Pero si aguardas la mañana pura	5.0	false		
+0086_MeDijoUnAlbaDeLaPrimavera.txt	Sólo tienen cristal los sueños míos.	Yo no conozco el hada de mis sueños	5.0	false		
+0086_MeDijoUnAlbaDeLaPrimavera.txt	Yo no conozco el hada de mis sueños	ni sé si está mi corazón florido.	4.0	false		
+0086_MeDijoUnAlbaDeLaPrimavera.txt	mi corazón tus lirios.	EOT	5.0	false		
+0086_MeDijoUnAlbaDeLaPrimavera.txt	Me dijo un alba de la primavera:	Yo florecí en tu corazón sombrío	4.0	false		
+0086_MeDijoUnAlbaDeLaPrimavera.txt	Respondí a la mañana:	Sólo tienen cristal los sueños míos.	4.0	false		
+0086_MeDijoUnAlbaDeLaPrimavera.txt	del hada de tu sueño adamantino?	Respondí a la mañana:	5.0	false		
+0086_MeDijoUnAlbaDeLaPrimavera.txt	el viejo aroma de mis viejos lirios?	¿Perfuman aún mis rosas la alba frente	5.0	false		
+0086_MeDijoUnAlbaDeLaPrimavera.txt	Pero si aguardas la mañana pura	que ha de romper el vaso cristalino,	4.0	false	5_CC	
+0086_MeDijoUnAlbaDeLaPrimavera.txt	que ha de romper el vaso cristalino,	quizás el hada te dará tus rosas	4.0	false		
+0086_MeDijoUnAlbaDeLaPrimavera.txt	quizás el hada te dará tus rosas	mi corazón tus lirios.	4.0	false		
+0086_MeDijoUnAlbaDeLaPrimavera.txt	que no cortas las flores del camino.	Tu corazón de sombra ¿acaso guarda	5.0	false		
+0086_MeDijoUnAlbaDeLaPrimavera.txt	¿Perfuman aún mis rosas la alba frente	del hada de tu sueño adamantino?	2.0	true		2_NP
+0086_MeDijoUnAlbaDeLaPrimavera.txt	Yo florecí en tu corazón sombrío	ha muchos años, caminante viejo	3.0	false		
+0086_MeDijoUnAlbaDeLaPrimavera.txt	ha muchos años, caminante viejo	que no cortas las flores del camino.	4.0	false	5_CC	
+0086_MeDijoUnAlbaDeLaPrimavera.txt	Tu corazón de sombra ¿acaso guarda	el viejo aroma de mis viejos lirios?	3.0	false		
+0096_EnLaAlturaLosCuervosGraznaban.txt	Bien pronto cesaron los fúnebres cantos,	esparcióse la turba curiosa,	4.0	false		
+0096_EnLaAlturaLosCuervosGraznaban.txt	algo negro, fantástico y mudo	que del alma las cuerdas hería.	4.0	false	5_CC	
+0096_EnLaAlturaLosCuervosGraznaban.txt	que del alma las cuerdas hería.	Bien pronto cesaron los fúnebres cantos,	5.0	false		
+0096_EnLaAlturaLosCuervosGraznaban.txt	en los ecos de tal sinfonía;	algo negro, fantástico y mudo	4.0	false		
+0096_EnLaAlturaLosCuervosGraznaban.txt	Algo había de irónico y rudo	en los ecos de tal sinfonía;	3.0	false		
+0096_EnLaAlturaLosCuervosGraznaban.txt	los deudos gemían en torno del muerto,	y las ondas airadas mezclaban	4.0	false		
+0096_EnLaAlturaLosCuervosGraznaban.txt	En la altura los cuervos graznaban,	los deudos gemían en torno del muerto,	4.0	false		
+0096_EnLaAlturaLosCuervosGraznaban.txt	que al ave nocturna los vientos robaron.	EOT	5.0	false		
+0096_EnLaAlturaLosCuervosGraznaban.txt	esparcióse la turba curiosa,	acabaron gemidos y llantos	4.0	false		
+0096_EnLaAlturaLosCuervosGraznaban.txt	y las ondas airadas mezclaban	sus bramidos al triste concierto.	3.0	false		
+0096_EnLaAlturaLosCuervosGraznaban.txt	sus bramidos al triste concierto.	Algo había de irónico y rudo	5.0	false		
+0096_EnLaAlturaLosCuervosGraznaban.txt	y dejaron al muerto en su fosa.	Tan sólo a lo lejos, rasgando la bruma,	5.0	false		
+0096_EnLaAlturaLosCuervosGraznaban.txt	acabaron gemidos y llantos	y dejaron al muerto en su fosa.	4.0	false		
+0096_EnLaAlturaLosCuervosGraznaban.txt	del negro estandarte las orlas flotaron,	como flota en el aire la pluma	4.0	false		
+0096_EnLaAlturaLosCuervosGraznaban.txt	Tan sólo a lo lejos, rasgando la bruma,	del negro estandarte las orlas flotaron,	4.0	false		
+0096_EnLaAlturaLosCuervosGraznaban.txt	como flota en el aire la pluma	que al ave nocturna los vientos robaron.	4.0	false	5_CC	
+0013_UnderwoodGirls.txt	Ellas suenan otra música:	fantasías de metal	3.0	false		
+0013_UnderwoodGirls.txt	de nieve, de viento, signos.	Despiértalas,	5.0	false		
+0013_UnderwoodGirls.txt	valses duros, al dictado.	Que se alcen desde siglos	5.0	false		
+0013_UnderwoodGirls.txt	Despiértalas,	con contactos saltarines	3.0	false		
+0013_UnderwoodGirls.txt	como a músicas antiguas.	Ellas suenan otra música:	5.0	false		
+0013_UnderwoodGirls.txt	como nubes,	redondas, blancas, y dentro	2.0	false		
+0013_UnderwoodGirls.txt	Míralas, aquí en su sueño,	como nubes,	3.0	false		
+0013_UnderwoodGirls.txt	Entre todas	sostienen el mundo.	3.0	false		
+0013_UnderwoodGirls.txt	fantasías de metal	valses duros, al dictado.	3.0	false		
+0013_UnderwoodGirls.txt	de dedos rápidos, leves,	como a músicas antiguas.	3.0	false		
+0013_UnderwoodGirls.txt	con contactos saltarines	de dedos rápidos, leves,	2.0	true		2_NP
+0013_UnderwoodGirls.txt	redondas, blancas, y dentro	destinos de trueno y rayo,	3.0	false		
+0013_UnderwoodGirls.txt	destinos de trueno y rayo,	destinos de lluvia lenta,	3.0	false		
+0013_UnderwoodGirls.txt	Por fin a la hazaña pura,	sin palabras, sin sentido,	3.0	false		
+0013_UnderwoodGirls.txt	blanco a blanco.	Por fin a la hazaña pura,	5.0	false		
+0013_UnderwoodGirls.txt	contra el gran mundo vacío,	blanco a blanco.	3.0	false		
+0013_UnderwoodGirls.txt	a las treinta, eternas ninfas	contra el gran mundo vacío,	3.0	false		
+0013_UnderwoodGirls.txt	raptas y las lanzas,	a las treinta, eternas ninfas	3.0	false		
+0013_UnderwoodGirls.txt	bien los dedos, y las	raptas y las lanzas,	3.0	true		
+0013_UnderwoodGirls.txt	Tú alócate	bien los dedos, y las	3.0	true		
+0013_UnderwoodGirls.txt	la fórmula, como siempre.	Tú alócate	5.0	false		
+0013_UnderwoodGirls.txt	Que se crean que es la carta,	la fórmula, como siempre.	3.0	false		
+0013_UnderwoodGirls.txt	y una gran alma secreta.	Que se crean que es la carta,	5.0	false		
+0013_UnderwoodGirls.txt	como las olas del mar	y una gran alma secreta.	3.0	false		
+0013_UnderwoodGirls.txt	todas iguales, distintas	como las olas del mar	3.0	false		
+0013_UnderwoodGirls.txt	sostienen el mundo.	Míralas, aquí en su sueño,	5.0	false		
+0013_UnderwoodGirls.txt	destinos de lluvia lenta,	de nieve, de viento, signos.	2.0	false		
+0013_UnderwoodGirls.txt	ese, zeda, jota, i...	EOT	5.0	false		
+0013_UnderwoodGirls.txt	sin palabras, sin sentido,	ese, zeda, jota, i...	3.0	false		
+0013_UnderwoodGirls.txt	Que se alcen desde siglos	todas iguales, distintas	3.0	false		
+0013_UnderwoodGirls.txt	las treinta, redondas, blancas.	Entre todas	5.0	false		
+0013_UnderwoodGirls.txt	Quietas, dormidas están,	las treinta, redondas, blancas.	3.0	false		
+0076_TrascieloDelCieloAzul.txt	¡Qué miedo!	¡Negro, de día, en mi tierra	5.0	false		
+0076_TrascieloDelCieloAzul.txt	sobre las paredes blancas!	¡Qué miedo!	5.0	false		
+0076_TrascieloDelCieloAzul.txt	— ¡negro! —	sobre las paredes blancas!	2.0	false		2_ADJP
+0076_TrascieloDelCieloAzul.txt	¡Negro, de día, en mi tierra	— ¡negro! —	4.0	false		
+0076_TrascieloDelCieloAzul.txt	¡Negro de día, en agosto!	¡Qué miedo!	5.0	false		
+0076_TrascieloDelCieloAzul.txt	¡Qué miedo!	¡Qué espanto en la siesta azul!	5.0	false		
+0076_TrascieloDelCieloAzul.txt	¡Negro!	¡Negro de día, en agosto!	5.0	false		
+0076_TrascieloDelCieloAzul.txt	¡Qué miedo el azul del cielo!	¡Negro!	5.0	false		
+0076_TrascieloDelCieloAzul.txt	¡Qué miedo!	EOT	5.0	false		
+0076_TrascieloDelCieloAzul.txt	¡Negro en las rosas y el río!	¡Qué miedo!	5.0	false		
+0076_TrascieloDelCieloAzul.txt	¡Negro!	¡Negro en las rosas y el río!	5.0	false		
+0076_TrascieloDelCieloAzul.txt	¡Qué espanto en la siesta azul!	¡Negro!	5.0	false		

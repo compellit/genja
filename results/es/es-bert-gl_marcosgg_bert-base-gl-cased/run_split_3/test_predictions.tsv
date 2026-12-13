@@ -1,0 +1,385 @@
+line1	line2	gold_encoded_label	gold_label	pred_encoded_label	predicted_label	correct
+a marea, de tan alta,	de tan alta, sin vaivén.	1	3	1	3	True
+de tan alta, sin vaivén.	EOT	3	5	3	5	True
+corrobora su presencia	con la vaga intermitencia	1	3	1	3	True
+¡Beato sillón! La casa	corrobora su presencia	1	3	1	3	True
+hecho. El instante lo exalta	a marea, de tan alta,	1	3	1	3	True
+saben. El mundo está bien	hecho. El instante lo exalta	0	2	1	3	False
+de su invocación en masa	a la memoria. No pasa	0	2	1	3	False
+con la vaga intermitencia	de su invocación en masa	0	2	0	2	True
+nada. Los ojos no ven,	saben. El mundo está bien	2	4	2	4	True
+a la memoria. No pasa	nada. Los ojos no ven,	1	3	1	3	True
+un transparente campo de batalla.	Nombras el agua, niña.	3	5	3	5	True
+y el espacio se vuelve	un transparente campo de batalla.	1	3	1	3	True
+Y la nubes pelean con el viento	y el espacio se vuelve	2	4	2	4	True
+Nombras el cielo, niña.	Y la nubes pelean con el viento	3	5	3	5	True
+Y el árbol crece, lento,	alto deslumbramiento,	1	3	1	3	True
+Nombras el árbol, niña.	Y el árbol crece, lento,	3	5	3	5	True
+en los cuatro horizontes nos dispersa	y nos devuelve, intactos,	2	4	2	4	True
+y nos devuelve, intactos,	en el centro del día, a ser nosotros.	1	3	1	3	True
+en su cresta nos alza,	en los cuatro horizontes nos dispersa	2	4	2	4	True
+la marea del sol,	en su cresta nos alza,	1	3	2	4	False
+Y la ola amarilla;	la marea del sol,	0	2	1	3	False
+No dices nada, niña.	Y la ola amarilla;	3	5	3	5	True
+y en húmedos vapores nos convierte.	No dices nada, niña.	3	5	3	5	True
+brilla en las hojas, habla entre las piedras	y en húmedos vapores nos convierte.	2	4	2	4	True
+Y el agua brota, no sé dónde,	brilla en las hojas, habla entre las piedras	2	4	2	4	True
+Nombras el agua, niña.	Y el agua brota, no sé dónde,	3	5	3	5	True
+hasta volvernos verde la mirada.	Nombras el cielo, niña.	3	5	3	5	True
+alto deslumbramiento,	hasta volvernos verde la mirada.	2	4	2	4	True
+en el centro del día, a ser nosotros.	EOT	3	5	3	5	True
+¡Ah, si el invierno triste de la vida,	Como tú de las flores y los céfiros,	2	4	2	4	True
+También precursor fuera de la hermosa	Y eterna primavera de mis sueños!	0	2	0	2	True
+Del tibio mayo y del abril risueño?	¡Ah, si el invierno triste de la vida,	3	5	3	5	True
+Y eterna primavera de mis sueños!	EOT	3	5	3	5	True
+Mil y mil veces bien venido seas.	Mi sombío y adusto compañero;	3	5	3	5	True
+Seguido del mastín que helado tiembla,	El labrador, cubierto	2	4	1	3	False
+Que parece que llaman por los muertos.	Seguido del mastín que helado tiembla,	3	5	3	5	True
+Tan extraños, tan hondos y dolientes,	Que parece que llaman por los muertos.	2	4	2	4	True
+Silba o finge lamentos	Tan extraños, tan hondos y dolientes,	0	2	1	3	False
+Al pasar por el bosque	Silba o finge lamentos	1	3	1	3	True
+Rumor suena, y el viento	Al pasar por el bosque	1	3	1	3	True
+De cuando en cuando de la lluvia el sordo	Rumor suena, y el viento	0	2	1	3	False
+¡El color de los viejos!	De cuando en cuando de la lluvia el sordo	3	5	3	5	True
+Triste, en la tierra, el color gris domina,	¡El color de los viejos!	2	4	2	4	True
+Las nubes que atraviesan por el cielo;	Triste, en la tierra, el color gris domina,	2	4	2	4	True
+Parda la bruma que los vela y pardas	Las nubes que atraviesan por el cielo;	0	2	1	3	False
+Arboles y los montes, cenicientos;	Parda la bruma que los vela y pardas	2	4	2	4	True
+Cenicientas las aguas; los desnudos	Arboles y los montes, cenicientos;	0	2	0	2	True
+¿No eres acaso el precursor dichoso	Del tibio mayo y del abril risueño?	0	2	0	2	True
+Mi sombío y adusto compañero;	¿No eres acaso el precursor dichoso	1	3	2	4	False
+Posa el vuelo la blanca gaviota,	Mientras graznan los cuervos.	2	4	2	4	True
+¡Oh mi amigo el invierno!	Mil y mil veces bien venido seas.	3	5	3	5	True
+Simpático a mi alma...	¡Oh mi amigo el invierno!	3	5	3	5	True
+El discorde concierto	Simpático a mi alma...	0	2	0	2	True
+Regocijada y pensativa escucho	El discorde concierto	1	3	1	3	True
+Que azotan los airados elementos,	Regocijada y pensativa escucho	2	4	1	3	False
+Yo, desde mi ventana,	Que azotan los airados elementos,	2	4	2	4	True
+Mientras graznan los cuervos.	Yo, desde mi ventana,	3	5	3	5	True
+Con su capa de juncos, cruza el monte;	El campo está desierto,	2	4	2	4	True
+Del ancho prado entre el verdor intenso	Posa el vuelo la blanca gaviota,	1	3	1	3	True
+Y tan sólo en los charcos que negrean	Del ancho prado entre el verdor intenso	1	3	1	3	True
+El campo está desierto,	Y tan sólo en los charcos que negrean	2	4	2	4	True
+Como tú de las flores y los céfiros,	También precursor fuera de la hermosa	1	3	2	4	False
+El labrador, cubierto	Con su capa de juncos, cruza el monte;	0	2	1	3	False
+en que era muy hermoso no pensar ni querer...	Mi ideal es tenderme, sin ilusión ninguna...	3	5	3	5	True
+¡Que todo como un aura se venga para mí!	¡Que las olas me traigan y las olas me lleven,	3	5	3	5	True
+¡Ambición! No la tengo. ¡Amor! No lo he sentido.	No ardí nunca en un fuego de fe ni gratitud.	3	5	3	5	True
+De cuando en cuando, un beso y un nombre de mujer.	En mi alma hermana de la tarde, no hay contornos...;	3	5	3	5	True
+Mi ideal es tenderme, sin ilusión ninguna...	De cuando en cuando, un beso y un nombre de mujer.	2	4	3	5	False
+Tengo el alma de nardo del árabe español.	Mi voluntad se ha muerto una noche de luna	3	5	3	5	True
+Besos ¡pero no darlos! Gloria... ¡la que me deben!	¡Que todo como un aura se venga para mí!	3	5	3	5	True
+y que no tiene aroma, ni forma, ni color.	Besos ¡pero no darlos! Gloria... ¡la que me deben!	3	5	3	5	True
+es una flor que nace en tierras ignoradas	y que no tiene aroma, ni forma, ni color.	2	4	2	4	True
+que todo lo ganaron y todo lo perdieron.	Tengo el alma de nardo del árabe español.	3	5	3	5	True
+Mi voluntad se ha muerto una noche de luna	en que era muy hermoso no pensar ni querer...	2	4	2	4	True
+Yo soy como las gentes que a mi tierra vinieron	— soy de la raza mora, vieja amiga del Sol —,	2	4	2	4	True
+— soy de la raza mora, vieja amiga del Sol —,	que todo lo ganaron y todo lo perdieron.	2	4	2	4	True
+¡Que las olas me traigan y las olas me lleven,	y que jamás me obliguen el camino a elegir!	2	4	2	4	True
+y que jamás me obliguen el camino a elegir!	¡Ambición! No la tengo. ¡Amor! No lo he sentido.	3	5	3	5	True
+En mi alma hermana de la tarde, no hay contornos...;	y la rosa simbólica de mi única pasión	2	4	2	4	True
+y la rosa simbólica de mi única pasión	es una flor que nace en tierras ignoradas	1	3	1	3	True
+No ardí nunca en un fuego de fe ni gratitud.	Un vago afán de arte tuve... Ya lo he perdido.	3	5	3	5	True
+Nada os pido. Ni os amo ni os odio. Con dejarme,	lo que hago por vosotros, hacer podéis por mí...	2	4	2	4	True
+Un vago afán de arte tuve... Ya lo he perdido.	Ni el vicio me seduce ni adoro la virtud.	3	5	3	5	True
+Ni el vicio me seduce ni adoro la virtud.	De mi alta aristocracia dudar jamás se pudo,	3	5	3	5	True
+Pero el lema de casa, el mote del escudo,	es una nube vaga que eclipsa un vano sol.	1	3	1	3	True
+es una nube vaga que eclipsa un vano sol.	Nada os pido. Ni os amo ni os odio. Con dejarme,	3	5	3	5	True
+De mi alta aristocracia dudar jamás se pudo,	no se ganan, se heredan, elegancia y blasón...	2	4	2	4	True
+no se ganan, se heredan, elegancia y blasón...	Pero el lema de casa, el mote del escudo,	2	4	3	5	False
+lo que hago por vosotros, hacer podéis por mí...	¡Que la vida se tome la pena de matarme,	3	5	3	5	True
+Mi voluntad se ha muerto una noche de luna	en que era muy hermoso no pensar ni querer...	2	4	2	4	True
+¡Que la vida se tome la pena de matarme,	ya que yo no me tomo la pena de vivir!...	2	4	2	4	True
+ya que yo no me tomo la pena de vivir!...	Mi voluntad se ha muerto una noche de luna	3	5	3	5	True
+en que era muy hermoso no pensar ni querer...	De cuando en cuando un beso, sin ilusión ninguna.	2	4	3	5	False
+De cuando en cuando un beso, sin ilusión ninguna.	¡El beso generoso que no he de devolver!	3	5	3	5	True
+¡El beso generoso que no he de devolver!	EOT	3	5	3	5	True
+¡Si tú has sido para mí,	desde el día	1	3	1	3	True
+despacio,	del caracol al celaje,	1	3	1	3	True
+del caracol al celaje,	brillo a brillo, pasmo a pasmo,	1	3	1	3	True
+en el silencio tan claro!	¡Si tú has sido para mí,	3	5	3	5	True
+¡Si antes de la voz, ya estaba	en el silencio tan claro!	1	3	1	3	True
+desde el día	que mis ojos te estrenaron,	2	4	2	4	True
+Contemplado!	EOT	3	5	3	5	True
+el contemplado, el constante	Contemplado!	0	2	0	2	True
+que mis ojos te estrenaron,	el contemplado, el constante	2	4	1	3	False
+de lo tarde que lo dicen.	¡Si era fatal el llamártelo!	3	5	3	5	True
+¡Si era fatal el llamártelo!	¡Si antes de la voz, ya estaba	3	5	3	5	True
+de horizonte a la arena,	despacio,	1	3	1	3	True
+De mirarte tanto y tanto,	de horizonte a la arena,	1	3	1	3	True
+brillo a brillo, pasmo a pasmo,	te he dado nombre; los ojos	2	4	2	4	True
+te he dado nombre; los ojos	te lo encontraron, mirándote.	1	3	1	3	True
+que hoy me descendió a los labios.	Y lo dicen asombrados	3	5	3	5	True
+Y lo dicen asombrados	de lo tarde que lo dicen.	0	2	1	3	False
+maduró, sin yo saberlo,	este nombre tan redondo	2	4	1	3	False
+este nombre tan redondo	que hoy me descendió a los labios.	2	4	2	4	True
+te lo encontraron, mirándote.	Por las noches,	3	5	3	5	True
+Por las noches,	soñando que te miraba,	1	3	2	4	False
+soñando que te miraba,	al abrigo de los párpados	2	4	1	3	False
+al abrigo de los párpados	maduró, sin yo saberlo,	1	3	1	3	True
+No me mires así a los ojos, hijo mío,	no quiero que me arranques mi secreto,	2	4	2	4	True
+y cuando yo te falte	sea el veneno de tu pobre vida.	2	4	1	3	False
+De imbécil, Dios te libre,	y de santo... ¡no sé lo qué decirte!	2	4	2	4	True
+y de santo... ¡no sé lo qué decirte!	EOT	3	5	3	5	True
+te vele el sol de la alegría dulce.	¿Alegría te dije?	3	5	3	5	True
+¿Alegría te dije?	no, no te quiero alegre,	3	5	2	4	False
+no, no te quiero alegre,	pues en la tierra	2	4	2	4	True
+pues en la tierra	para vivir alegre	1	3	1	3	True
+para vivir alegre	menester es ser santo o ser imbécil.	2	4	1	3	False
+no quiero que me arranques mi secreto,	y cuando yo te falte	2	4	2	4	True
+menester es ser santo o ser imbécil.	De imbécil, Dios te libre,	3	5	3	5	True
+sea el veneno de tu pobre vida.	Nunca, nunca, la sombra de tu padre	3	5	3	5	True
+Nunca, nunca, la sombra de tu padre	te vele el sol de la alegría dulce.	1	3	1	3	True
+Esta herida es testigo: nadie ha muerto.	EOT	3	5	3	5	True
+Tira tu daga. Tira tus sentidos.	Dentro de ti te engendra lo que has dado,	3	5	3	5	True
+Dentro de ti te engendra lo que has dado,	fue tuyo y siempre es acción continua.	2	4	2	4	True
+fue tuyo y siempre es acción continua.	Esta herida es testigo: nadie ha muerto.	3	5	3	5	True
+Aparente quietud ante tus ojos,	aquí, esta herida — no hay ajenos límites —,	1	3	2	4	False
+aquí, esta herida — no hay ajenos límites —,	hoy es el fiel de tu equilibrio estable.	2	4	2	4	True
+hoy es el fiel de tu equilibrio estable.	La herida es tuya, el cuerpo en que está abierta	3	5	3	5	True
+La herida es tuya, el cuerpo en que está abierta	es tuyo, aun yerto y lívido. Ven, toca,	2	4	1	3	False
+es tuyo, aun yerto y lívido. Ven, toca,	baja, más cerca. ¿Acaso ves tu origen	2	4	1	3	False
+baja, más cerca. ¿Acaso ves tu origen	entrando por tus ojos a esta parte	1	3	1	3	True
+entrando por tus ojos a esta parte	contraria de la vida? ¿Qué has hallado?	0	2	0	2	True
+contraria de la vida? ¿Qué has hallado?	¿Algo que no sea tuyo en permanencia?	3	5	3	5	True
+¿Algo que no sea tuyo en permanencia?	Tira tu daga. Tira tus sentidos.	3	5	3	5	True
+Leer, leer, leer, el alma olvida	las cosas que pasaron.	1	3	1	3	True
+que otros soñaron.	Leer, leer, leer, el alma olvida	3	5	3	5	True
+el poso de la espuma.	Leer, leer, leer; ¿seré lectura	3	5	3	5	True
+seré lo que pasó?	EOT	3	5	3	5	True
+¿Seré mi creador, mi criatura,	seré lo que pasó?	2	4	2	4	True
+mañana también yo?	¿Seré mi creador, mi criatura,	3	5	3	5	True
+Leer, leer, leer; ¿seré lectura	mañana también yo?	1	3	1	3	True
+las cosas que pasaron.	Se quedan las que quedan, las ficciones,	3	5	3	5	True
+Se quedan las que quedan, las ficciones,	las flores de la pluma,	1	3	1	3	True
+Leer, leer, leer, vivir la vida	que otros soñaron.	2	4	2	4	True
+las solas, las humanas creaciones,	el poso de la espuma.	1	3	1	3	True
+las flores de la pluma,	las solas, las humanas creaciones,	1	3	1	3	True
+las polvorientas encinas!...	¿Adónde el camino irá?	3	5	3	5	True
+doradas, los verdes pinos,	las polvorientas encinas!...	1	3	1	3	True
+de la tarde. ¡Las colinas	doradas, los verdes pinos,	0	2	0	2	True
+¿Adónde el camino irá?	Yo voy cantando, viajero,	3	5	3	5	True
+ya no siento el corazón.	Y todo el campo un momento	3	5	3	5	True
+logré arrancármela un día;	ya no siento el corazón.	2	4	2	4	True
+la espina de una pasión;	logré arrancármela un día;	2	4	2	4	True
+En el corazón tenía	la espina de una pasión;	1	3	1	3	True
+— La tarde cayendo está —.	En el corazón tenía	3	5	3	5	True
+a lo largo del sendero...	— La tarde cayendo está —.	2	4	3	5	False
+Yo voy cantando, viajero,	a lo largo del sendero...	1	3	1	3	True
+Mi cantar vuelve a plañir:	Aguda espina dorada,	2	4	2	4	True
+se enturbia y desaparece.	Mi cantar vuelve a plañir:	3	5	3	5	True
+y débilmente blanquea,	se enturbia y desaparece.	2	4	1	3	False
+y el camino se serpea	y débilmente blanquea,	2	4	2	4	True
+Yo voy soñando caminos	de la tarde. ¡Las colinas	0	2	0	2	True
+Y todo el campo un momento	se queda, mudo y sombrío,	1	3	1	3	True
+se queda, mudo y sombrío,	meditando. Suena el viento	1	3	1	3	True
+meditando. Suena el viento	en los álamos del río.	1	3	1	3	True
+en los álamos del río.	La tarde más se oscurece;	3	5	3	5	True
+en el corazón clavada.	EOT	3	5	3	5	True
+quién te volviera a sentir	en el corazón clavada.	1	3	1	3	True
+Aguda espina dorada,	quién te volviera a sentir	3	5	2	4	False
+La tarde más se oscurece;	y el camino se serpea	2	4	2	4	True
+Cogía la niña	la rosa florida.	1	3	1	3	True
+si no tiene amores?	Cogía la niña	3	5	3	5	True
+que coge las flores	si no tiene amores?	2	4	2	4	True
+si no tiene amores.	EOT	3	5	3	5	True
+la rosa florida.	El hortelanico	3	5	3	5	True
+El hortelanico	prendas le pedía,	1	3	1	3	True
+prendas le pedía,	si no tiene amores.	2	4	2	4	True
+¿Cuál es la niña	que coge las flores	2	4	2	4	True
+del petimetre en todo primoroso!»	Y ahora digo yo: «Llene un volumen	3	5	3	5	True
+lo seguro que estaba de su fama.	«¡Bella plata! ¡Qué brillo tan hermoso!»,	3	5	3	5	True
+dijo la dama, «¡viva el gusto y numen	del petimetre en todo primoroso!»	0	2	0	2	True
+Cierto galán a quien París aclama,	petimetre del gusto más extraño,	2	4	1	3	False
+celebrando los días de su dama,	unas hebillas estrenó de estaño,	2	4	1	3	False
+y el oro y plata sin temor derrama,	celebrando los días de su dama,	2	4	2	4	True
+unas hebillas estrenó de estaño,	sólo para probar con este engaño	2	4	2	4	True
+sólo para probar con este engaño	lo seguro que estaba de su fama.	1	3	1	3	True
+«¡Bella plata! ¡Qué brillo tan hermoso!»,	dijo la dama, «¡viva el gusto y numen	3	5	3	5	True
+que cuarenta vestidos muda al año	y el oro y plata sin temor derrama,	2	4	2	4	True
+petimetre del gusto más extraño,	que cuarenta vestidos muda al año	2	4	2	4	True
+Y ahora digo yo: «Llene un volumen	de disparates un autor famoso,	0	2	0	2	True
+y si no le alabaren, que me emplumen».	EOT	3	5	3	5	True
+de disparates un autor famoso,	y si no le alabaren, que me emplumen».	2	4	2	4	True
+cerrar los ojos a lo oscuro presente	para abrirlos a los radiantes límites de un cuerpo?	2	4	1	3	False
+si se sabe que amar es sólo olvidar la vida,	cerrar los ojos a lo oscuro presente	2	4	2	4	True
+¿Por qué besar tus labios, si se sabe que la muerte está próxima,	si se sabe que amar es sólo olvidar la vida,	2	4	2	4	True
+Sí, te he querido como nunca.	¿Por qué besar tus labios, si se sabe que la muerte está próxima,	3	5	3	5	True
+como el futuro de un niño que todavía no nace,	como el contacto de los amantes cuando la luna los ignora.	2	4	1	3	False
+como el cierzo o la nieve, como el carbón vigilante,	como el futuro de un niño que todavía no nace,	2	4	1	3	False
+Quiero vivir, vivir como la yerba dura,	como el cierzo o la nieve, como el carbón vigilante,	1	3	1	3	True
+tras los que nadie escucha el rumor de la vida.	Quiero vivir, vivir como la yerba dura,	3	5	3	5	True
+que quiebra los cristales de esos inmensos cielos	tras los que nadie escucha el rumor de la vida.	2	4	2	4	True
+proyectarla como esa piedra que se estrella en la frente,	que quiebra los cristales de esos inmensos cielos	2	4	2	4	True
+No quiero, no, clamar, alzar la lengua,	proyectarla como esa piedra que se estrella en la frente,	2	4	2	4	True
+ruedan como ese signo que el celeste ojo no entiende.	No quiero, no, clamar, alzar la lengua,	3	5	3	5	True
+cuando comprende que el mundo y este cuerpo	ruedan como ese signo que el celeste ojo no entiende.	1	3	1	3	True
+esa seguridad de vivir con que la carne comulga	cuando comprende que el mundo y este cuerpo	2	4	2	4	True
+dolorosa, esa arena mordida,	esa seguridad de vivir con que la carne comulga	1	3	1	3	True
+No quiero, no; renuncio a tragar ese polvo, esa tierra	dolorosa, esa arena mordida,	0	2	0	2	True
+signos que no comprendo echado entre los juncos.	No quiero, no; renuncio a tragar ese polvo, esa tierra	3	5	3	5	True
+ríos de los que unas voces inefables se alzan,	signos que no comprendo echado entre los juncos.	2	4	2	4	True
+embisten a las orillas límites de su anhelo,	ríos de los que unas voces inefables se alzan,	2	4	2	4	True
+No quiero asomarme a los ríos donde los peces colorados con el rubor de vivir,	embisten a las orillas límites de su anhelo,	1	3	2	4	False
+del que en pie en medio de las flechas gritadas,	muestra su pecho transparente que no impide mirar,	1	3	2	4	False
+Nadie puede ignorar la presencia del que vive,	del que en pie en medio de las flechas gritadas,	2	4	2	4	True
+el diminuto escarabajo que también brilla en el día.	Nadie puede ignorar la presencia del que vive,	3	5	3	5	True
+el avasallador tigre que despuebla la selva,	el diminuto escarabajo que también brilla en el día.	2	4	1	3	False
+la gacela que teme al río indiferente,	el avasallador tigre que despuebla la selva,	2	4	1	3	False
+soy el león torturado por su propia melena,	la gacela que teme al río indiferente,	2	4	2	4	True
+Soy el caballo que enciende su crin contra el pelado viento,	soy el león torturado por su propia melena,	2	4	2	4	True
+va a morir en un pecho oprimido.	Soy el destino que convoca a todos los que aman,	3	5	3	5	True
+que gira como la rosa rumorosa y total.	Soy el caballo que enciende su crin contra el pelado viento,	3	5	3	5	True
+Soy el destino que convoca a todos los que aman,	mar único al que vendrán todos los radios amantes	2	4	1	3	False
+mar único al que vendrán todos los radios amantes	que buscan su centro, rizados por el círculo	2	4	2	4	True
+que buscan su centro, rizados por el círculo	que gira como la rosa rumorosa y total.	2	4	2	4	True
+cruzada por unos pájaros cuyo sentido ignoro.	No quiero asomarme a los ríos donde los peces colorados con el rubor de vivir,	3	5	3	5	True
+renuncio a ese espejo que dondequiera las montañas ofrecen,	pelada roca donde se refleja mi frente	2	4	2	4	True
+Yo no quiero leer en los libros una verdad que poco a poco sube como un agua,	renuncio a ese espejo que dondequiera las montañas ofrecen,	2	4	2	4	True
+pelada roca donde se refleja mi frente	cruzada por unos pájaros cuyo sentido ignoro.	0	2	1	3	False
+para abrirlos a los radiantes límites de un cuerpo?	Yo no quiero leer en los libros una verdad que poco a poco sube como un agua,	3	5	3	5	True
+Soy la música que bajo tantos cabellos	hace el mundo en su vuelo misterioso,	1	3	1	3	True
+hace el mundo en su vuelo misterioso,	pájaro de inocencia que con sangre en las alas	2	4	2	4	True
+pájaro de inocencia que con sangre en las alas	va a morir en un pecho oprimido.	1	3	1	3	True
+como el contacto de los amantes cuando la luna los ignora.	Soy la música que bajo tantos cabellos	3	5	3	5	True
+muestra su pecho transparente que no impide mirar,	que nunca será cristal a pesar de su claridad,	2	4	2	4	True
+que nunca será cristal a pesar de su claridad,	por que si acercáis vuestras manos, podréis sentir la sangre.	2	4	2	4	True
+por que si acercáis vuestras manos, podréis sentir la sangre.	EOT	3	5	3	5	True
+obedecer las inmutables leyes.	¡Ay triste! que a la luz cerró los ojos,	3	5	3	5	True
+ídolos nuevos se forjó, que impío	adora humilde, y su tormento adora.	1	3	1	3	True
+Nublada su razón, murió en su pecho	su corazón: en su obcecada mente	1	3	1	3	True
+su corazón: en su obcecada mente	ídolos nuevos se forjó, que impío	1	3	1	3	True
+Vosotras sois, pasiones infelices,	los dioses del mortal, que eternamente	1	3	1	3	True
+a tu nombre retiembla y brota sangre.	Vosotras sois, pasiones infelices,	3	5	3	5	True
+son tus clarines; la anchurosa tierra	a tu nombre retiembla y brota sangre.	1	3	1	3	True
+sed de la fama; el hierro y la impostura	son tus clarines; la anchurosa tierra	1	3	1	3	True
+indolente placer, y a ti, oh terrible	sed de la fama; el hierro y la impostura	0	2	0	2	True
+a la inicua ambición, al letargoso	indolente placer, y a ti, oh terrible	0	2	0	2	True
+al mortífero honor, al oro infame,	a la inicua ambición, al letargoso	1	3	1	3	True
+sino a los monstruos que crió su idea;	al mortífero honor, al oro infame,	2	4	2	4	True
+Amó el hombre, sí, amó; mas no a su hermano,	sino a los monstruos que crió su idea;	2	4	2	4	True
+que le arrastrara, y en silencio humilde	obedecer las inmutables leyes.	1	3	1	3	True
+debió dejar al general impulso	que le arrastrara, y en silencio humilde	2	4	2	4	True
+y en abismos de mal cae despeñado.	Nublada su razón, murió en su pecho	2	4	3	5	False
+de sus acentos apartó el oído,	y en abismos de mal cae despeñado.	2	4	2	4	True
+con penetrante voz quiso atraerle;	de sus acentos apartó el oído,	2	4	2	4	True
+y en vano, en vano por doquier natura	con penetrante voz quiso atraerle;	1	3	1	3	True
+¡Ay triste! que a la luz cerró los ojos,	y en vano, en vano por doquier natura	2	4	2	4	True
+por nueva senda nuestro bien busquemos,	por virtud, por amor. Ciegos humanos,	1	3	1	3	True
+por virtud, por amor. Ciegos humanos,	sed felices, amad; que el orbe entero,	1	3	1	3	True
+sed felices, amad; que el orbe entero,	morada hermosa de hermanal familia,	1	3	1	3	True
+morada hermosa de hermanal familia,	sobre el amor levante a las virtudes	1	3	1	3	True
+sobre el amor levante a las virtudes	un delicioso altar, augusto trono	1	3	1	3	True
+un delicioso altar, augusto trono	de la felicidad de los mortales.	0	2	0	2	True
+de la felicidad de los mortales.	Lejos, lejos, honor, torpe codicia,	3	5	3	5	True
+Lejos, lejos, honor, torpe codicia,	insaciable ambición; huid, pasiones	1	3	1	3	True
+insaciable ambición; huid, pasiones	que regasteis con lágrimas la tierra;	2	4	2	4	True
+que regasteis con lágrimas la tierra;	vuestro reino expiró. La alma inocencia,	2	4	2	4	True
+vuestro reino expiró. La alma inocencia,	la activa compasión, la deliciosa	1	3	1	3	True
+la activa compasión, la deliciosa	beneficencia y el deseo noble	0	2	0	2	True
+beneficencia y el deseo noble	de ser feliz en la ventura ajena,	0	2	0	2	True
+de ser feliz en la ventura ajena,	han quebrantado vuestro duro pecho.	1	3	2	4	False
+han quebrantado vuestro duro pecho.	¡Salve, tierra de amor! ¡Mil veces salve,	3	5	3	5	True
+¡Salve, tierra de amor! ¡Mil veces salve,	madre de la virtud! Al fin mis ansias	1	3	1	3	True
+los dioses del mortal, que eternamente	vuestra falsa ilusión sigue anhelante.	1	3	1	3	True
+vuestra falsa ilusión sigue anhelante.	Busca, siempre infeliz, una ventura	3	5	3	5	True
+Busca, siempre infeliz, una ventura	que huye delante de él, hasta el sepulcro,	2	4	2	4	True
+que huye delante de él, hasta el sepulcro,	donde el remordimiento doloroso	2	4	2	4	True
+donde el remordimiento doloroso	de lo pasado levantando el velo,	0	2	0	2	True
+de lo pasado levantando el velo,	tanto mísero error al fin encierra.	2	4	1	3	False
+tanto mísero error al fin encierra.	¿Dó en eterna inquietud vagáis perdidos,	3	5	3	5	True
+¿Dó en eterna inquietud vagáis perdidos,	hijos del hombre, por la senda oscura	1	3	1	3	True
+hijos del hombre, por la senda oscura	do vuestros padres sin ventura erraron?	2	4	0	2	False
+do vuestros padres sin ventura erraron?	Desde sus tumbas, do en silencio vuelan	3	5	3	5	True
+Desde sus tumbas, do en silencio vuelan	injusticias y crímenes comprados	1	3	1	3	True
+injusticias y crímenes comprados	con un siglo de afán y de amargura,	0	2	1	3	False
+con un siglo de afán y de amargura,	nos clama el desengaño arrepentido.	2	4	1	3	False
+nos clama el desengaño arrepentido.	Escuchemos su voz y amaestrados	3	5	3	5	True
+Escuchemos su voz y amaestrados	en la escuela fatal de su desgracia,	0	2	1	3	False
+en la escuela fatal de su desgracia,	por nueva senda nuestro bien busquemos,	2	4	1	3	False
+adora humilde, y su tormento adora.	En lugar del amor, que hermana al hombre	3	5	3	5	True
+En lugar del amor, que hermana al hombre	con sus iguales, engranando a aquéstos	1	3	1	3	True
+con sus iguales, engranando a aquéstos	con los seres sin fin, rindió sus cultos	1	3	1	3	True
+con los seres sin fin, rindió sus cultos	a la dominación que injusta rompe	1	3	1	3	True
+a la dominación que injusta rompe	la trabazón del universo entero,	1	3	1	3	True
+en tus amores hallará reposo.	El vivir será amar, y donde quiera	3	5	3	5	True
+madre de la virtud! Al fin mis ansias	en ti se saciarán, y el pecho mío	1	3	1	3	True
+en ti se saciarán, y el pecho mío	en tus amores hallará reposo.	1	3	1	3	True
+del primer ruiseñor el nuevo canto.	¡Oh mil veces feliz, pájaro amante,	3	5	3	5	True
+y allá sobre un amor lejos oyendo	del primer ruiseñor el nuevo canto.	1	3	1	3	True
+su encendido color blanquea en torno...	Tente, tente, ilusión... Cayó la venda	3	5	3	5	True
+el hombre solo, en su razón perdido,	olvida tu dulzor, y es infelice.	1	3	2	4	False
+¡Vivificante ley!, el hombre insano,	el hombre solo, en su razón perdido,	1	3	1	3	True
+¡Oh mil veces feliz, pájaro amante,	que naces, amas, y en amando mueres!	2	4	2	4	True
+Tente, tente, ilusión... Cayó la venda	que me hacía feliz; un cefirillo	2	4	2	4	True
+que me hacía feliz; un cefirillo	de repente voló, y al son del ala	1	3	1	3	True
+El vivir será amar, y donde quiera	Clarisa me dará tu amable suelo.	2	4	1	3	False
+dictó a los seres maternal natura.	¡Vivificante ley!, el hombre insano,	3	5	3	5	True
+Clarisa me dará tu amable suelo.	EOT	3	5	3	5	True
+entre las flores que el Abril despliega,	y allá sobre un amor lejos oyendo	2	4	2	4	True
+llena el alma de amor y desamado	entre las flores que el Abril despliega,	1	3	1	3	True
+Torno ¡mísero! en mí, y hállome solo,	llena el alma de amor y desamado	2	4	2	4	True
+que naces, amas, y en amando mueres!	Esta es la ley que para ser dichosos	3	5	3	5	True
+Esta es la ley que para ser dichosos	dictó a los seres maternal natura.	2	4	1	3	False
+voló también mi error idolatrado.	Torno ¡mísero! en mí, y hállome solo,	3	5	3	5	True
+y al hombre aisla y a la especie humana.	Amó el hombre, sí, amó; mas no a su hermano,	3	5	3	5	True
+la trabazón del universo entero,	y al hombre aisla y a la especie humana.	2	4	2	4	True
+polvo invisible en el inmenso todo,	debió dejar al general impulso	1	3	1	3	True
+y acomodarse a sí. Soberbio reptil,	polvo invisible en el inmenso todo,	1	3	1	3	True
+quiso regir el universo entero	y acomodarse a sí. Soberbio reptil,	2	4	2	4	True
+El ignorante en su orgullosa mente	quiso regir el universo entero	1	3	1	3	True
+olvida tu dulzor, y es infelice.	El ignorante en su orgullosa mente	3	5	3	5	True
+Tendido allí sobre la verde alfombra	de grama y trébol, a la sombra dulce	0	2	0	2	True
+sin esperanza mi dolor exhalo.	Tendido allí sobre la verde alfombra	3	5	3	5	True
+busco la soledad, y en su silencio	sin esperanza mi dolor exhalo.	0	2	1	3	False
+yo, siempre herido de amorosa llama,	busco la soledad, y en su silencio	2	4	2	4	True
+del cortesano mar siempre agitado,	yo, siempre herido de amorosa llama,	2	4	2	4	True
+vagas errante entre el insano estruendo	del cortesano mar siempre agitado,	0	2	0	2	True
+de repente voló, y al son del ala	voló también mi error idolatrado.	1	3	1	3	True
+el labio imprimo, y donde toca ardiente,	su encendido color blanquea en torno...	1	3	1	3	True
+y llora y lloro, y en su faz hermosa	el labio imprimo, y donde toca ardiente,	1	3	1	3	True
+jura en su corazón mi amor eterno:	y llora y lloro, y en su faz hermosa	2	4	2	4	True
+Ella suspira, y con silencio amante	jura en su corazón mi amor eterno:	1	3	1	3	True
+y con el llanto mi pasión descubro.	Ella suspira, y con silencio amante	3	5	3	5	True
+el labio hablarla; ante sus pies me postro,	y con el llanto mi pasión descubro.	2	4	2	4	True
+a su presencia; tímido no puede	el labio hablarla; ante sus pies me postro,	1	3	1	3	True
+está Clarisa; el corazón palpita	a su presencia; tímido no puede	1	3	1	3	True
+de una hermosa virtud: ante mis ojos	está Clarisa; el corazón palpita	1	3	1	3	True
+Ya me finge la mente enamorado	de una hermosa virtud: ante mis ojos	0	2	0	2	True
+toda su variedad y sentimientos.	Ya me finge la mente enamorado	3	5	3	5	True
+en cuantas formas al amor recibe,	toda su variedad y sentimientos.	2	4	1	3	False
+mi ardiente corazón, hasta que prueba,	en cuantas formas al amor recibe,	2	4	1	3	False
+de amores en amores va arrastrando	mi ardiente corazón, hasta que prueba,	1	3	1	3	True
+de la imaginación, que en un momento	de amores en amores va arrastrando	0	2	0	2	True
+puede enfrenar la rápida carrera	de la imaginación, que en un momento	0	2	0	2	True
+ni siento sino a mí, ni ya la mente	puede enfrenar la rápida carrera	1	3	1	3	True
+Todo despareció: ya nada veo	ni siento sino a mí, ni ya la mente	2	4	2	4	True
+el fuego abrasador que me devora.	Todo despareció: ya nada veo	3	5	3	5	True
+y por mis ojos violento rompe	el fuego abrasador que me devora.	1	3	1	3	True
+en el pecho mi lánguida cabeza,	y por mis ojos violento rompe	2	4	2	4	True
+late mi corazón, cae, y se clava	en el pecho mi lánguida cabeza,	1	3	1	3	True
+con menudo llover regando el suelo,	late mi corazón, cae, y se clava	2	4	2	4	True
+de una nube feliz, que marcha lenta,	con menudo llover regando el suelo,	2	4	1	3	False
+de grama y trébol, a la sombra dulce	de una nube feliz, que marcha lenta,	0	2	0	2	True
+a la voz maternal de primavera,	vagas errante entre el insano estruendo	2	4	1	3	False
+Dulce Ramón, en tanto que dormido	a la voz maternal de primavera,	0	2	1	3	False
+pues no te abrí! ¡Qué extraño desvarío,	si de mi ingratitud el hielo frío	2	4	2	4	True
+¡Oh cuánto fueron mis entrañas duras,	pues no te abrí! ¡Qué extraño desvarío,	2	4	2	4	True
+¿Qué interés se te sigue, Jesús mío,	que a mi puerta cubierto de rocío	2	4	2	4	True
+¿Qué tengo yo que mi amistad procuras?	¿Qué interés se te sigue, Jesús mío,	3	5	3	5	True
+pasas las noches del invierno escuras?	¡Oh cuánto fueron mis entrañas duras,	3	5	3	5	True
+que a mi puerta cubierto de rocío	pasas las noches del invierno escuras?	1	3	1	3	True
+para lo mismo responder mañana!	EOT	3	5	3	5	True
+«Mañana le abriremos», respondía,	para lo mismo responder mañana!	2	4	2	4	True
+¡Y cuántas, hermosura soberana,	«Mañana le abriremos», respondía,	3	5	3	5	True
+verás con cuánto amor llamar porfía»!	¡Y cuántas, hermosura soberana,	3	5	3	5	True
+«Alma, asómate agora a la ventana,	verás con cuánto amor llamar porfía»!	2	4	2	4	True
+¡Cuántas veces el Ángel me decía:	«Alma, asómate agora a la ventana,	2	4	3	5	False
+secó las llagas de tus plantas puras!	¡Cuántas veces el Ángel me decía:	3	5	3	5	True
+si de mi ingratitud el hielo frío	secó las llagas de tus plantas puras!	1	3	1	3	True
+De los álamos vengo, madre,	de ver cómo los menea el aire.	3	5	1	3	False
+de ver cómo los menea el aire.	De los álamos de Sevilla	3	5	3	5	True
+De los álamos de Sevilla	de ver a mi linda amiga.	1	3	1	3	True
+de ver a mi linda amiga.	De los álamos vengo, madre,	3	5	3	5	True
+de ver cómo los menea el aire.	EOT	3	5	3	5	True
+De los álamos vengo, madre,	de ver cómo los menea el aire.	3	5	1	3	False

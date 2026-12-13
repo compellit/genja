@@ -1,0 +1,428 @@
+source	line1	line2	value	realisiert	CrossClause	phrasebreak
+0052_Canticoespiritual.txt	con sola su figura,	vestidos los dejó de su hermosura.	3.0	false		
+0052_Canticoespiritual.txt	¿Adónde te escondiste,	Amado, y me dejaste con gemido?	4.0	false		
+0052_Canticoespiritual.txt	Como el ciervo huíste,	habiéndome herido,	4.0	false		
+0052_Canticoespiritual.txt	Amado, y me dejaste con gemido?	Como el ciervo huíste,	5.0	false		
+0052_Canticoespiritual.txt	Pastores los que fuerdes	allá por las majadas al otero:	3.0	false		
+0052_Canticoespiritual.txt	salí tras ti clamando, y ya eras ido.	Pastores los que fuerdes	5.0	false		
+0052_Canticoespiritual.txt	allá por las majadas al otero:	si por ventura vierdes	4.0	false		
+0052_Canticoespiritual.txt	habiéndome herido,	salí tras ti clamando, y ya eras ido.	4.0	false		
+0052_Canticoespiritual.txt	iré por esos montes y riberas;	ni cogeré las flores,	4.0	false		
+0052_Canticoespiritual.txt	aquel que yo más quiero,	decidle que adolezco, peno y muero.	4.0	false		
+0052_Canticoespiritual.txt	decidle que adolezco, peno y muero.	Buscando mis amores,	5.0	false		
+0052_Canticoespiritual.txt	Buscando mis amores,	iré por esos montes y riberas;	4.0	false		
+0052_Canticoespiritual.txt	ni temeré las fieras	y pasaré los fuertes y fronteras.	4.0	false		
+0052_Canticoespiritual.txt	ni cogeré las flores,	ni temeré las fieras	4.0	false		
+0052_Canticoespiritual.txt	y pasaré los fuertes y fronteras.	¡Oh bosques y espesuras,	5.0	false		
+0052_Canticoespiritual.txt	si por ventura vierdes	aquel que yo más quiero,	3.0	false		
+0052_Canticoespiritual.txt	no quieras enviarme	de hoy más ya mensajero,	3.0	false		
+0052_Canticoespiritual.txt	plantadas por la mano del Amado,	oh prado de verduras,	5.0	false		
+0052_Canticoespiritual.txt	oh prado de verduras,	de flores esmaltado,	2.0	false		
+0052_Canticoespiritual.txt	de flores esmaltado,	decid si por vosotros ha pasado!	5.0	false		
+0052_Canticoespiritual.txt	decid si por vosotros ha pasado!	Mil gracias derramando,	5.0	false		
+0052_Canticoespiritual.txt	Mil gracias derramando,	pasó por estos sotos con presura,	4.0	false		
+0052_Canticoespiritual.txt	pasó por estos sotos con presura,	y, yéndolos mirando,	4.0	false		
+0052_Canticoespiritual.txt	y, yéndolos mirando,	con sola su figura,	4.0	false		
+0052_Canticoespiritual.txt	que no saben decirme lo que quiero.	Y todos cuantos vagan,	5.0	false		
+0052_Canticoespiritual.txt	vestidos los dejó de su hermosura.	¡Ay, quién podrá sanarme!	5.0	false		
+0052_Canticoespiritual.txt	¡Ay, quién podrá sanarme!	Acaba de entregarte ya de vero,	5.0	false		
+0052_Canticoespiritual.txt	Acaba de entregarte ya de vero,	no quieras enviarme	4.0	false		
+0052_Canticoespiritual.txt	Y todos cuantos vagan,	de ti me van mil gracias refiriendo,	4.0	false		
+0052_Canticoespiritual.txt	de hoy más ya mensajero,	que no saben decirme lo que quiero.	4.0	false		
+0052_Canticoespiritual.txt	¡Oh bosques y espesuras,	plantadas por la mano del Amado,	5.0	false		
+0052_Canticoespiritual.txt	de ti me van mil gracias refiriendo,	y todos más me llagan,	4.0	false		
+0052_Canticoespiritual.txt	pues que ninguno basta a deshacellos,	y véante mis ojos,	4.0	false		
+0052_Canticoespiritual.txt	que voy de vuelo.	EOT	5.0	false		
+0052_Canticoespiritual.txt	Apártalos, Amado,	que voy de vuelo.	5.0	false		
+0052_Canticoespiritual.txt	que tengo en mis entrañas dibujados!	Apártalos, Amado,	5.0	false		
+0052_Canticoespiritual.txt	los ojos deseados	que tengo en mis entrañas dibujados!	4.0	false	5_CC	
+0052_Canticoespiritual.txt	formases de repente	los ojos deseados	3.0	false		
+0052_Canticoespiritual.txt	si en esos tus semblantes plateados	formases de repente	3.0	false		
+0052_Canticoespiritual.txt	¡Oh cristalina fuente,	si en esos tus semblantes plateados	5.0	false		
+0052_Canticoespiritual.txt	sino con la presencia y la figura.	¡Oh cristalina fuente,	5.0	false		
+0052_Canticoespiritual.txt	de amor, que no se cura	sino con la presencia y la figura.	3.0	false		
+0052_Canticoespiritual.txt	mira que la dolencia	de amor, que no se cura	2.0	true		2_NP
+0052_Canticoespiritual.txt	y máteme tu vista y hermosura:	mira que la dolencia	4.0	false		
+0052_Canticoespiritual.txt	Descubre tu presencia	y máteme tu vista y hermosura:	4.0	false		
+0052_Canticoespiritual.txt	y sólo para ti quiero tenellos.	Descubre tu presencia	5.0	false		
+0052_Canticoespiritual.txt	pues eres lumbre de ellos,	y sólo para ti quiero tenellos.	4.0	false		
+0052_Canticoespiritual.txt	y véante mis ojos,	pues eres lumbre de ellos,	4.0	false		
+0052_Canticoespiritual.txt	las flechas que recibes	de lo que del Amado en ti concibes?	3.0	false		
+0052_Canticoespiritual.txt	Apaga mis enojos,	pues que ninguno basta a deshacellos,	4.0	false		
+0052_Canticoespiritual.txt	y no tomas el robo que robaste?	Apaga mis enojos,	5.0	false		
+0052_Canticoespiritual.txt	¿por qué así lo dejaste	y no tomas el robo que robaste?	4.0	false		
+0052_Canticoespiritual.txt	Y, pues me lo has robado,	¿por qué así lo dejaste	4.0	false		
+0052_Canticoespiritual.txt	a aqueste corazón, no le sanaste?	Y, pues me lo has robado,	5.0	false		
+0052_Canticoespiritual.txt	¿Por qué, pues has llegado	a aqueste corazón, no le sanaste?	3.0	false		
+0052_Canticoespiritual.txt	de lo que del Amado en ti concibes?	¿Por qué, pues has llegado	5.0	false		
+0052_Canticoespiritual.txt	un no sé qué que quedan balbuciendo.	Mas ¿cómo perseveras,	5.0	false		
+0052_Canticoespiritual.txt	y haciendo por que mueras	las flechas que recibes	3.0	false		
+0052_Canticoespiritual.txt	¡oh vida!, no viviendo donde vives,	y haciendo por que mueras	4.0	false		
+0052_Canticoespiritual.txt	Mas ¿cómo perseveras,	¡oh vida!, no viviendo donde vives,	5.0	false		
+0052_Canticoespiritual.txt	y todos más me llagan,	y déjame muriendo	4.0	false		
+0052_Canticoespiritual.txt	y déjame muriendo	un no sé qué que quedan balbuciendo.	4.0	false		
+0014_SueltaMiMansoMayoralExtrano.txt	como durmiendo en regalado sueño.	Si piensas que no soy su dueño, Alcino,	5.0	false		
+0014_SueltaMiMansoMayoralExtrano.txt	pues otro tienes de tu igual decoro,	deja la prenda que en el alma adoro,	4.0	false		
+0014_SueltaMiMansoMayoralExtrano.txt	Si pides señas, tiene el vellocino	pardo, encrespado, y los ojuelos tiene	2.0	true		2_NP
+0014_SueltaMiMansoMayoralExtrano.txt	deja la prenda que en el alma adoro,	perdida por tu bien y por mi daño.	4.0	false		
+0014_SueltaMiMansoMayoralExtrano.txt	perdida por tu bien y por mi daño.	Ponle su esquila de labrado estaño,	5.0	false		
+0014_SueltaMiMansoMayoralExtrano.txt	Ponle su esquila de labrado estaño,	y no le engañen tus collares de oro,	4.0	false		
+0014_SueltaMiMansoMayoralExtrano.txt	Suelta mi manso, mayoral extraño,	pues otro tienes de tu igual decoro,	4.0	false		
+0014_SueltaMiMansoMayoralExtrano.txt	y no le engañen tus collares de oro,	toma en albricias este blanco toro,	4.0	false		
+0014_SueltaMiMansoMayoralExtrano.txt	toma en albricias este blanco toro,	que a las primeras hierbas cumple un año.	4.0	false	5_CC	
+0014_SueltaMiMansoMayoralExtrano.txt	que a las primeras hierbas cumple un año.	Si pides señas, tiene el vellocino	5.0	false		
+0014_SueltaMiMansoMayoralExtrano.txt	pardo, encrespado, y los ojuelos tiene	como durmiendo en regalado sueño.	4.0	false		
+0014_SueltaMiMansoMayoralExtrano.txt	que aun tienen sal las manos de su dueño.	EOT	5.0	false		
+0014_SueltaMiMansoMayoralExtrano.txt	suelta, y verásle si a mi choza viene,	que aun tienen sal las manos de su dueño.	4.0	false		
+0014_SueltaMiMansoMayoralExtrano.txt	Si piensas que no soy su dueño, Alcino,	suelta, y verásle si a mi choza viene,	4.0	false		
+0069_EnMiCuadragesimoSextoCumpleanos.txt	Ahora que ya por fin gané la cumbre,	a mis ojos la niebla cubre el valle	4.0	false		
+0069_EnMiCuadragesimoSextoCumpleanos.txt	de mi descenso. Con la pesadumbre	de los agüeros vuelvo hacia la lumbre	2.0	false		2_NP
+0069_EnMiCuadragesimoSextoCumpleanos.txt	y no distingo a dónde va la calle	de mi descenso. Con la pesadumbre	2.0	true		2_NP
+0069_EnMiCuadragesimoSextoCumpleanos.txt	a mis ojos la niebla cubre el valle	y no distingo a dónde va la calle	4.0	false		
+0069_EnMiCuadragesimoSextoCumpleanos.txt	de las nieblas salí, vuelvo a las nieblas.	EOT	5.0	false		
+0069_EnMiCuadragesimoSextoCumpleanos.txt	confórmate al bajar de la pendiente;	de las nieblas salí, vuelvo a las nieblas.	4.0	false		
+0069_EnMiCuadragesimoSextoCumpleanos.txt	te pido esta mi ansión y que tu dalle	siegue al cabo, Señor, toda mi herrumbre.	3.0	true		
+0069_EnMiCuadragesimoSextoCumpleanos.txt	siegue al cabo, Señor, toda mi herrumbre.	Cuando puesto ya el sol contra mi frente	5.0	false		
+0069_EnMiCuadragesimoSextoCumpleanos.txt	de los agüeros vuelvo hacia la lumbre	que mengua la mirada. Que se acalle	4.0	false	5_CC	
+0069_EnMiCuadragesimoSextoCumpleanos.txt	mis esperanzas con recuerdos pueblas,	confórmate al bajar de la pendiente;	4.0	false		
+0069_EnMiCuadragesimoSextoCumpleanos.txt	Tú, Señor de mis años, que clemente	mis esperanzas con recuerdos pueblas,	3.0	true		
+0069_EnMiCuadragesimoSextoCumpleanos.txt	me amaguen de la noche las tinieblas,	Tú, Señor de mis años, que clemente	4.0	false		
+0069_EnMiCuadragesimoSextoCumpleanos.txt	Cuando puesto ya el sol contra mi frente	me amaguen de la noche las tinieblas,	4.0	false		
+0069_EnMiCuadragesimoSextoCumpleanos.txt	que mengua la mirada. Que se acalle	te pido esta mi ansión y que tu dalle	3.0	true		
+0006_ElContemplado.txt	¡Si tú has sido para mí,	desde el día	3.0	false		
+0006_ElContemplado.txt	en el silencio tan claro!	¡Si tú has sido para mí,	5.0	false		
+0006_ElContemplado.txt	¡Si antes de la voz, ya estaba	en el silencio tan claro!	3.0	false		
+0006_ElContemplado.txt	Contemplado!	EOT	5.0	false		
+0006_ElContemplado.txt	el contemplado, el constante	Contemplado!	2.0	false		2_NP
+0006_ElContemplado.txt	que mis ojos te estrenaron,	el contemplado, el constante	4.0	false		
+0006_ElContemplado.txt	te lo encontraron, mirándote.	Por las noches,	5.0	false		
+0006_ElContemplado.txt	soñando que te miraba,	al abrigo de los párpados	4.0	false		
+0006_ElContemplado.txt	te he dado nombre; los ojos	te lo encontraron, mirándote.	3.0	false		
+0006_ElContemplado.txt	brillo a brillo, pasmo a pasmo,	te he dado nombre; los ojos	4.0	false		
+0006_ElContemplado.txt	del caracol al celaje,	brillo a brillo, pasmo a pasmo,	3.0	false		
+0006_ElContemplado.txt	maduró, sin yo saberlo,	este nombre tan redondo	4.0	false		
+0006_ElContemplado.txt	despacio,	del caracol al celaje,	3.0	false		
+0006_ElContemplado.txt	¡Si era fatal el llamártelo!	¡Si antes de la voz, ya estaba	5.0	false		
+0006_ElContemplado.txt	que hoy me descendió a los labios.	Y lo dicen asombrados	5.0	false		
+0006_ElContemplado.txt	Y lo dicen asombrados	de lo tarde que lo dicen.	2.0	false		2_ADJP
+0006_ElContemplado.txt	de lo tarde que lo dicen.	¡Si era fatal el llamártelo!	5.0	false		
+0006_ElContemplado.txt	este nombre tan redondo	que hoy me descendió a los labios.	4.0	false	5_CC	
+0006_ElContemplado.txt	desde el día	que mis ojos te estrenaron,	4.0	false	4_CC	
+0006_ElContemplado.txt	al abrigo de los párpados	maduró, sin yo saberlo,	3.0	false		
+0006_ElContemplado.txt	Por las noches,	soñando que te miraba,	3.0	false		
+0006_ElContemplado.txt	De mirarte tanto y tanto,	de horizonte a la arena,	3.0	false		
+0006_ElContemplado.txt	de horizonte a la arena,	despacio,	3.0	false		
+0084_SoyElDestino.txt	¿Por qué besar tus labios, si se sabe que la muerte está próxima,	si se sabe que amar es sólo olvidar la vida,	4.0	false		
+0084_SoyElDestino.txt	que quiebra los cristales de esos inmensos cielos	tras los que nadie escucha el rumor de la vida.	4.0	false	5_CC	
+0084_SoyElDestino.txt	Sí, te he querido como nunca.	¿Por qué besar tus labios, si se sabe que la muerte está próxima,	5.0	false		
+0084_SoyElDestino.txt	No quiero, no, clamar, alzar la lengua,	proyectarla como esa piedra que se estrella en la frente,	4.0	false		
+0084_SoyElDestino.txt	ruedan como ese signo que el celeste ojo no entiende.	No quiero, no, clamar, alzar la lengua,	5.0	false		
+0084_SoyElDestino.txt	cuando comprende que el mundo y este cuerpo	ruedan como ese signo que el celeste ojo no entiende.	3.0	false		
+0084_SoyElDestino.txt	proyectarla como esa piedra que se estrella en la frente,	que quiebra los cristales de esos inmensos cielos	4.0	false	5_CC	
+0084_SoyElDestino.txt	como el cierzo o la nieve, como el carbón vigilante,	como el futuro de un niño que todavía no nace,	4.0	false		
+0084_SoyElDestino.txt	el avasallador tigre que despuebla la selva,	el diminuto escarabajo que también brilla en el día.	4.0	false		
+0084_SoyElDestino.txt	por que si acercáis vuestras manos, podréis sentir la sangre.	EOT	5.0	false		
+0084_SoyElDestino.txt	que nunca será cristal a pesar de su claridad,	por que si acercáis vuestras manos, podréis sentir la sangre.	4.0	false		
+0084_SoyElDestino.txt	muestra su pecho transparente que no impide mirar,	que nunca será cristal a pesar de su claridad,	4.0	false		
+0084_SoyElDestino.txt	del que en pie en medio de las flechas gritadas,	muestra su pecho transparente que no impide mirar,	3.0	false		
+0084_SoyElDestino.txt	Nadie puede ignorar la presencia del que vive,	del que en pie en medio de las flechas gritadas,	4.0	false		
+0084_SoyElDestino.txt	el diminuto escarabajo que también brilla en el día.	Nadie puede ignorar la presencia del que vive,	5.0	false		
+0084_SoyElDestino.txt	pelada roca donde se refleja mi frente	cruzada por unos pájaros cuyo sentido ignoro.	2.0	false		2_NP
+0084_SoyElDestino.txt	como el futuro de un niño que todavía no nace,	como el contacto de los amantes cuando la luna los ignora.	4.0	false		
+0084_SoyElDestino.txt	como el contacto de los amantes cuando la luna los ignora.	Soy la música que bajo tantos cabellos	5.0	false		
+0084_SoyElDestino.txt	Soy la música que bajo tantos cabellos	hace el mundo en su vuelo misterioso,	3.0	false		
+0084_SoyElDestino.txt	hace el mundo en su vuelo misterioso,	pájaro de inocencia que con sangre en las alas	4.0	false		
+0084_SoyElDestino.txt	pájaro de inocencia que con sangre en las alas	va a morir en un pecho oprimido.	3.0	false		
+0084_SoyElDestino.txt	va a morir en un pecho oprimido.	Soy el destino que convoca a todos los que aman,	5.0	false		
+0084_SoyElDestino.txt	Soy el destino que convoca a todos los que aman,	mar único al que vendrán todos los radios amantes	4.0	false		
+0084_SoyElDestino.txt	mar único al que vendrán todos los radios amantes	que buscan su centro, rizados por el círculo	4.0	false	5_CC	
+0084_SoyElDestino.txt	que buscan su centro, rizados por el círculo	que gira como la rosa rumorosa y total.	4.0	false	4_CC	
+0084_SoyElDestino.txt	que gira como la rosa rumorosa y total.	Soy el caballo que enciende su crin contra el pelado viento,	5.0	false		
+0084_SoyElDestino.txt	Soy el caballo que enciende su crin contra el pelado viento,	soy el león torturado por su propia melena,	4.0	false		
+0084_SoyElDestino.txt	soy el león torturado por su propia melena,	la gacela que teme al río indiferente,	4.0	false		
+0084_SoyElDestino.txt	la gacela que teme al río indiferente,	el avasallador tigre que despuebla la selva,	4.0	false		
+0084_SoyElDestino.txt	tras los que nadie escucha el rumor de la vida.	Quiero vivir, vivir como la yerba dura,	5.0	false		
+0084_SoyElDestino.txt	Quiero vivir, vivir como la yerba dura,	como el cierzo o la nieve, como el carbón vigilante,	3.0	false		
+0084_SoyElDestino.txt	Yo no quiero leer en los libros una verdad que poco a poco sube como un agua,	renuncio a ese espejo que dondequiera las montañas ofrecen,	4.0	false		
+0084_SoyElDestino.txt	renuncio a ese espejo que dondequiera las montañas ofrecen,	pelada roca donde se refleja mi frente	4.0	false		
+0084_SoyElDestino.txt	para abrirlos a los radiantes límites de un cuerpo?	Yo no quiero leer en los libros una verdad que poco a poco sube como un agua,	5.0	false		
+0084_SoyElDestino.txt	embisten a las orillas límites de su anhelo,	ríos de los que unas voces inefables se alzan,	4.0	false		
+0084_SoyElDestino.txt	ríos de los que unas voces inefables se alzan,	signos que no comprendo echado entre los juncos.	4.0	false		
+0084_SoyElDestino.txt	signos que no comprendo echado entre los juncos.	No quiero, no; renuncio a tragar ese polvo, esa tierra	5.0	false		
+0084_SoyElDestino.txt	No quiero, no; renuncio a tragar ese polvo, esa tierra	dolorosa, esa arena mordida,	2.0	true		2_NP
+0084_SoyElDestino.txt	dolorosa, esa arena mordida,	esa seguridad de vivir con que la carne comulga	3.0	false		
+0084_SoyElDestino.txt	esa seguridad de vivir con que la carne comulga	cuando comprende que el mundo y este cuerpo	4.0	false		
+0084_SoyElDestino.txt	cerrar los ojos a lo oscuro presente	para abrirlos a los radiantes límites de un cuerpo?	4.0	false		
+0084_SoyElDestino.txt	No quiero asomarme a los ríos donde los peces colorados con el rubor de vivir,	embisten a las orillas límites de su anhelo,	3.0	false		
+0084_SoyElDestino.txt	cruzada por unos pájaros cuyo sentido ignoro.	No quiero asomarme a los ríos donde los peces colorados con el rubor de vivir,	5.0	false		
+0084_SoyElDestino.txt	si se sabe que amar es sólo olvidar la vida,	cerrar los ojos a lo oscuro presente	4.0	false		
+0110_DelRosalVengoMiMadre.txt	A riberas de aquel vado	viera estar rosal granado:	3.0	false		
+0110_DelRosalVengoMiMadre.txt	viera estar rosal granado:	vengo del rosale.	4.0	false		
+0110_DelRosalVengoMiMadre.txt	Del rosal vengo, mi madre,	vengo del rosale.	4.0	false		
+0110_DelRosalVengoMiMadre.txt	vengo del rosale.	A riberas de aquel río	5.0	false		
+0110_DelRosalVengoMiMadre.txt	vengo del rosale.	Viera estar rosal florido.	5.0	false		
+0110_DelRosalVengoMiMadre.txt	viera estar rosal florido:	vengo del rosale.	4.0	false		
+0110_DelRosalVengoMiMadre.txt	vengo del rosale.	Del rosal vengo, mi madre,	5.0	false		
+0110_DelRosalVengoMiMadre.txt	cogí rosas con cuidado:	vengo del rosale.	4.0	false		
+0110_DelRosalVengoMiMadre.txt	Viera estar rosal granado,	cogí rosas con cuidado:	4.0	false		
+0110_DelRosalVengoMiMadre.txt	vengo del rosale.	Viera estar rosal granado,	5.0	false		
+0110_DelRosalVengoMiMadre.txt	cogí rosas con sospiro:	vengo del rosale.	4.0	false		
+0110_DelRosalVengoMiMadre.txt	A riberas de aquel río	viera estar rosal florido:	3.0	false		
+0110_DelRosalVengoMiMadre.txt	Del rosal vengo, mi madre,	vengo del rosale.	4.0	false		
+0110_DelRosalVengoMiMadre.txt	vengo del rosale.	EOT	5.0	false		
+0110_DelRosalVengoMiMadre.txt	Viera estar rosal florido.	cogí rosas con sospiro:	4.0	false		
+0110_DelRosalVengoMiMadre.txt	vengo del rosale.	A riberas de aquel vado	5.0	false		
+0109_MuyGraciosaEsLaDoncella.txt	¡cómo es bella y hermosa!	Digas tú, el marinero	5.0	false		
+0109_MuyGraciosaEsLaDoncella.txt	si la nave o la vela o la estrella	es tan bella.	3.0	false		
+0109_MuyGraciosaEsLaDoncella.txt	que en las naves vivías,	si la nave o la vela o la estrella	4.0	false		
+0109_MuyGraciosaEsLaDoncella.txt	Digas tú, el marinero	que en las naves vivías,	4.0	false	4_CC	
+0109_MuyGraciosaEsLaDoncella.txt	es tan bella.	Digas tú, el caballero	5.0	false		
+0109_MuyGraciosaEsLaDoncella.txt	es tan bella.	EOT	5.0	false		
+0109_MuyGraciosaEsLaDoncella.txt	si el ganado o los valles o la sierra	es tan bella.	3.0	false		
+0109_MuyGraciosaEsLaDoncella.txt	si el caballo o las armas o la guerra	es tan bella.	3.0	false		
+0109_MuyGraciosaEsLaDoncella.txt	es tan bella.	Digas tú, el pastorcico	5.0	false		
+0109_MuyGraciosaEsLaDoncella.txt	que el ganadico guardas,	si el ganado o los valles o la sierra	4.0	false		
+0109_MuyGraciosaEsLaDoncella.txt	Digas tú, el pastorcico	que el ganadico guardas,	4.0	false	4_CC	
+0109_MuyGraciosaEsLaDoncella.txt	Muy graciosa es la doncella,	¡cómo es bella y hermosa!	4.0	false		
+0109_MuyGraciosaEsLaDoncella.txt	Digas tú, el caballero	que las armas vestías,	4.0	false	4_CC	
+0109_MuyGraciosaEsLaDoncella.txt	que las armas vestías,	si el caballo o las armas o la guerra	4.0	false		
+0072_FueUnaClaraTardeTristeYSonolienta.txt	Rechinó en la vieja cancela mi llave;	con agrio ruido abrióse la puerta	4.0	false		
+0072_FueUnaClaraTardeTristeYSonolienta.txt	fuente es más amarga que la pena mía.	Rechinó en la vieja cancela mi llave;	5.0	false		
+0072_FueUnaClaraTardeTristeYSonolienta.txt	de hierro mohoso y, al cerrarse, grave	sonó en el silencio de la tarde muerta.	3.0	true		
+0072_FueUnaClaraTardeTristeYSonolienta.txt	con agrio ruido abrióse la puerta	de hierro mohoso y, al cerrarse, grave	2.0	true		2_NP
+0072_FueUnaClaraTardeTristeYSonolienta.txt	Adiós para siempre; tu monotonía,	fuente es más amarga que la pena mía.	3.0	false		
+0072_FueUnaClaraTardeTristeYSonolienta.txt	sonó en el silencio de la tarde muerta.	EOT	5.0	false		
+0072_FueUnaClaraTardeTristeYSonolienta.txt	— Adiós para siempre, la fuente sonora,	del parque dormido eterna cantora.	3.0	false		
+0072_FueUnaClaraTardeTristeYSonolienta.txt	del parque dormido eterna cantora.	Adiós para siempre; tu monotonía,	5.0	false		
+0072_FueUnaClaraTardeTristeYSonolienta.txt	Fue una clara tarde del lento verano...	Tú venías solo con tu pena, hermano;	5.0	false		
+0072_FueUnaClaraTardeTristeYSonolienta.txt	Tú venías solo con tu pena, hermano;	tus labios besaron tu linfa serena,	4.0	false		
+0072_FueUnaClaraTardeTristeYSonolienta.txt	tus labios besaron tu linfa serena,	y, en la clara tarde, dijeron tu pena.	4.0	false		
+0072_FueUnaClaraTardeTristeYSonolienta.txt	y, en la clara tarde, dijeron tu pena.	Dijeron tu pena tus labios que ardían;	5.0	false		
+0072_FueUnaClaraTardeTristeYSonolienta.txt	Dijeron tu pena tus labios que ardían;	la sed que ahora tienen, entonces tenían.	4.0	false		
+0072_FueUnaClaraTardeTristeYSonolienta.txt	la sed que ahora tienen, entonces tenían.	— Adiós para siempre, la fuente sonora,	5.0	false		
+0072_FueUnaClaraTardeTristeYSonolienta.txt	al muro del parque, negra y polvorienta...	La fuente sonaba.	4.0	false		
+0072_FueUnaClaraTardeTristeYSonolienta.txt	Fue una clara tarde, triste y soñolienta,	del lento verano. La hiedra asomaba	2.0	false		2_NP
+0072_FueUnaClaraTardeTristeYSonolienta.txt	del lento verano. La hiedra asomaba	al muro del parque, negra y polvorienta...	3.0	false		
+0072_FueUnaClaraTardeTristeYSonolienta.txt	que sueña en la tarde de verano vieja.	Yo sé que tus bellos espejos cantores	5.0	false		
+0072_FueUnaClaraTardeTristeYSonolienta.txt	Yo sé que tus bellos espejos cantores	copiaron antiguos delirios de amores:	3.0	false		
+0072_FueUnaClaraTardeTristeYSonolienta.txt	copiaron antiguos delirios de amores:	mas cuéntame, fuente de lengua encantada,	4.0	false		
+0072_FueUnaClaraTardeTristeYSonolienta.txt	mas cuéntame, fuente de lengua encantada,	cuéntame mi alegre leyenda olvidada.	4.0	false		
+0072_FueUnaClaraTardeTristeYSonolienta.txt	que escuchas. Del rubio color de la llama,	el fruto maduro pendía en la rama,	3.0	false		
+0072_FueUnaClaraTardeTristeYSonolienta.txt	el fruto maduro pendía en la rama,	lo mismo que ahora. ¿Recuerdas, hermano?...	3.0	false		
+0072_FueUnaClaraTardeTristeYSonolienta.txt	lo mismo que ahora. ¿Recuerdas, hermano?...	Fue esta misma lenta tarde de verano.	4.0	false		
+0072_FueUnaClaraTardeTristeYSonolienta.txt	— Yo no sé leyendas de antigua alegría,	sino historias viejas de melancolía.	4.0	false		
+0072_FueUnaClaraTardeTristeYSonolienta.txt	cuéntame mi alegre leyenda olvidada.	— Yo no sé leyendas de antigua alegría,	5.0	false		
+0072_FueUnaClaraTardeTristeYSonolienta.txt	sino historias viejas de melancolía.	Fue una clara tarde del lento verano...	5.0	false		
+0072_FueUnaClaraTardeTristeYSonolienta.txt	Fue esta misma lenta tarde de verano.	— No sé qué me dice tu copla riente	5.0	false		
+0072_FueUnaClaraTardeTristeYSonolienta.txt	— No sé qué me dice tu copla riente	de ensueños lejanos, hermana la fuente.	2.0	true		2_NP
+0072_FueUnaClaraTardeTristeYSonolienta.txt	de ensueños lejanos, hermana la fuente.	Yo sé que tu claro cristal de alegría	5.0	false		
+0072_FueUnaClaraTardeTristeYSonolienta.txt	Yo sé que tu claro cristal de alegría	ya supo del árbol la fruta bermeja;	3.0	false		
+0072_FueUnaClaraTardeTristeYSonolienta.txt	ya supo del árbol la fruta bermeja;	yo sé que es lejana la amargura mía	4.0	false		
+0072_FueUnaClaraTardeTristeYSonolienta.txt	yo sé que es lejana la amargura mía	que sueña en la tarde de verano vieja.	4.0	false	5_CC	
+0072_FueUnaClaraTardeTristeYSonolienta.txt	Fue esta misma tarde: mi cristal vertía	como hoy sobre el mármol su monotonía.	3.0	false		
+0072_FueUnaClaraTardeTristeYSonolienta.txt	La fuente sonaba.	Rechinó en la vieja cancela mi llave;	5.0	false		
+0072_FueUnaClaraTardeTristeYSonolienta.txt	con agrio ruido abrióse la puerta	de hierro mohoso y, al cerrarse, grave	2.0	true		2_NP
+0072_FueUnaClaraTardeTristeYSonolienta.txt	Rechinó en la vieja cancela mi llave;	con agrio ruido abrióse la puerta	4.0	false		
+0072_FueUnaClaraTardeTristeYSonolienta.txt	como hoy sobre el mármol su monotonía.	¿Recuerdas, hermano?... Los mirtos talares,	5.0	false		
+0072_FueUnaClaraTardeTristeYSonolienta.txt	que ves, sombreaban los claros cantares	que escuchas. Del rubio color de la llama,	4.0	false	5_CC	
+0072_FueUnaClaraTardeTristeYSonolienta.txt	¿Recuerdas, hermano?... Los mirtos talares,	que ves, sombreaban los claros cantares	4.0	false	4_CC	
+0072_FueUnaClaraTardeTristeYSonolienta.txt	de hierro mohoso y, al cerrarse, grave	golpeó el silencio de la tarde muerta.	3.0	false		
+0072_FueUnaClaraTardeTristeYSonolienta.txt	golpeó el silencio de la tarde muerta.	En el solitario parque, la sonora	5.0	false		
+0072_FueUnaClaraTardeTristeYSonolienta.txt	En el solitario parque, la sonora	copla borbollante del agua cantora,	2.0	false		2_NP
+0072_FueUnaClaraTardeTristeYSonolienta.txt	copla borbollante del agua cantora,	me guió a la fuente, que alegre vertía	3.0	true		
+0072_FueUnaClaraTardeTristeYSonolienta.txt	me guió a la fuente, que alegre vertía	sobre el blanco mármol su monotonía.	3.0	true		
+0072_FueUnaClaraTardeTristeYSonolienta.txt	sobre el blanco mármol su monotonía.	La fuente cantaba: ¿Te recuerda, hermano,	5.0	false		
+0072_FueUnaClaraTardeTristeYSonolienta.txt	La fuente cantaba: ¿Te recuerda, hermano,	un sueño lejano mi canto presente?...	3.0	false		
+0072_FueUnaClaraTardeTristeYSonolienta.txt	un sueño lejano mi canto presente?...	Fue una tarde lenta del lento verano.	5.0	false		
+0072_FueUnaClaraTardeTristeYSonolienta.txt	Fue una tarde lenta del lento verano.	Respondí a la fuente:	5.0	false		
+0072_FueUnaClaraTardeTristeYSonolienta.txt	Respondí a la fuente:	No recuerdo, hermana,	4.0	false		
+0072_FueUnaClaraTardeTristeYSonolienta.txt	No recuerdo, hermana,	mas sé que tu copla presente es lejana.	4.0	false		
+0072_FueUnaClaraTardeTristeYSonolienta.txt	mas sé que tu copla presente es lejana.	Fue esta misma tarde: mi cristal vertía	5.0	false		
+0041_queTengoYoQueMiAmistadProcuras.txt	«Mañana le abriremos», respondía,	para lo mismo responder mañana!	4.0	false		
+0041_queTengoYoQueMiAmistadProcuras.txt	para lo mismo responder mañana!	EOT	5.0	false		
+0041_queTengoYoQueMiAmistadProcuras.txt	verás con cuánto amor llamar porfía»!	¡Y cuántas, hermosura soberana,	5.0	false		
+0041_queTengoYoQueMiAmistadProcuras.txt	¡Y cuántas, hermosura soberana,	«Mañana le abriremos», respondía,	5.0	false		
+0041_queTengoYoQueMiAmistadProcuras.txt	¡Oh cuánto fueron mis entrañas duras,	pues no te abrí! ¡Qué extraño desvarío,	4.0	false		
+0041_queTengoYoQueMiAmistadProcuras.txt	pasas las noches del invierno escuras?	¡Oh cuánto fueron mis entrañas duras,	5.0	false		
+0041_queTengoYoQueMiAmistadProcuras.txt	¡Cuántas veces el Ángel me decía:	«Alma, asómate agora a la ventana,	4.0	false		
+0041_queTengoYoQueMiAmistadProcuras.txt	¿Qué interés se te sigue, Jesús mío,	que a mi puerta cubierto de rocío	4.0	false		
+0041_queTengoYoQueMiAmistadProcuras.txt	¿Qué tengo yo que mi amistad procuras?	¿Qué interés se te sigue, Jesús mío,	5.0	false		
+0041_queTengoYoQueMiAmistadProcuras.txt	secó las llagas de tus plantas puras!	¡Cuántas veces el Ángel me decía:	5.0	false		
+0041_queTengoYoQueMiAmistadProcuras.txt	si de mi ingratitud el hielo frío	secó las llagas de tus plantas puras!	3.0	false		
+0041_queTengoYoQueMiAmistadProcuras.txt	pues no te abrí! ¡Qué extraño desvarío,	si de mi ingratitud el hielo frío	4.0	false		
+0041_queTengoYoQueMiAmistadProcuras.txt	que a mi puerta cubierto de rocío	pasas las noches del invierno escuras?	3.0	false		
+0041_queTengoYoQueMiAmistadProcuras.txt	«Alma, asómate agora a la ventana,	verás con cuánto amor llamar porfía»!	4.0	false		
+0062_AlAlbaVenidBuenAmigo.txt	Amigo el que yo más amaba,	venid a la luz del alba.	4.0	false		
+0062_AlAlbaVenidBuenAmigo.txt	venid a la luz del alba.	Venid a la luz del día,	5.0	false		
+0062_AlAlbaVenidBuenAmigo.txt	Amigo el que yo más quería,	venid al alba del día.	4.0	false		
+0062_AlAlbaVenidBuenAmigo.txt	venid al alba del día.	Amigo el que yo más amaba,	5.0	false		
+0062_AlAlbaVenidBuenAmigo.txt	Al alba venid, buen amigo,	al alba venid.	4.0	false		
+0062_AlAlbaVenidBuenAmigo.txt	al alba venid.	Amigo el que yo más quería,	5.0	false		
+0062_AlAlbaVenidBuenAmigo.txt	Venid a la luz del alba,	non traigáis gran compaña.	4.0	false		
+0062_AlAlbaVenidBuenAmigo.txt	non traigáis gran compaña.	EOT	5.0	false		
+0062_AlAlbaVenidBuenAmigo.txt	Venid a la luz del día,	non trayáis compañía.	4.0	false		
+0062_AlAlbaVenidBuenAmigo.txt	non trayáis compañía.	Venid a la luz del alba,	5.0	false		
+0078_MasAlla.txt	Que al disponerse en cosas	Me limitan, me centran!	3.0	false		
+0078_MasAlla.txt	Todas las consistencias	Que al disponerse en cosas	4.0	false	5_CC	
+0078_MasAlla.txt	Para estancia difusa,	Mientras van presentándose	4.0	false		
+0078_MasAlla.txt	de rayo alboreado	Para estancia difusa,	3.0	true		
+0078_MasAlla.txt	Por entre hervor de luz	Frescura en chispas. ¡Día!	3.0	false		
+0078_MasAlla.txt	De su origen, me brinda	Por entre hervor de luz	3.0	false		
+0078_MasAlla.txt	(El alma vuelve al cuerpo,	Se dirige a los ojos	4.0	false		
+0078_MasAlla.txt	Se dirige a los ojos	Y choca) — ¡Luz! Me invade	4.0	false		
+0078_MasAlla.txt	El esplendor aploma	La insinuada mañana.	3.0	false		
+0078_MasAlla.txt	Se extiende, cunde, manda,	El esplendor aploma	4.0	false		
+0078_MasAlla.txt	Una seguridad	Se extiende, cunde, manda,	3.0	false		
+0078_MasAlla.txt	Frescura en chispas. ¡Día!	Una seguridad	5.0	false		
+0078_MasAlla.txt	Voy salvando el presente,	Eternidad en vilo.	3.0	false		
+0078_MasAlla.txt	Que pasan de continuo	Voy salvando el presente,	4.0	false		
+0078_MasAlla.txt	Y sobre los instantes	Que pasan de continuo	4.0	false	4_CC	
+0078_MasAlla.txt	Eterno y para mí.	Y sobre los instantes	5.0	false		
+0078_MasAlla.txt	Dentro de este minuto,	Eterno y para mí.	2.0	false		
+0078_MasAlla.txt	Por siglos de raíz	Dentro de este minuto,	3.0	false		
+0078_MasAlla.txt	Todo está concentrado	Por siglos de raíz	2.0	false		2_ADJP
+0078_MasAlla.txt	Lo extraordinario: todo.	Todo está concentrado	5.0	false		
+0078_MasAlla.txt	Que volverán a ver	Lo extraordinario: todo.	3.0	false		
+0078_MasAlla.txt	Vibra sobre mis ojos,	Que volverán a ver	4.0	false	5_CC	
+0078_MasAlla.txt	Y la mañana pesa,	Vibra sobre mis ojos,	4.0	false		
+0078_MasAlla.txt	La insinuada mañana.	Y la mañana pesa,	5.0	false		
+0078_MasAlla.txt	Surgir entre los siglos,	Alzarse con el ser,	4.0	false		
+0078_MasAlla.txt	Unicas de un tropel	Surgir entre los siglos,	3.0	false		
+0078_MasAlla.txt	¡Al azar de las suertes	Unicas de un tropel	2.0	false		2_ADJP
+0078_MasAlla.txt	Tanto se identifica!	¡Al azar de las suertes	5.0	false		
+0078_MasAlla.txt	Más tenaz: sí, sí, sí,	La palabra del mar!	3.0	false		
+0078_MasAlla.txt	Con la sonoridad	Más tenaz: sí, sí, sí,	2.0	false		2_NP
+0078_MasAlla.txt	¿Hubo un caos? Muy lejos	De su origen, me brinda	2.0	true		2_ADJP
+0078_MasAlla.txt	Me limitan, me centran!	¿Hubo un caos? Muy lejos	5.0	false		
+0078_MasAlla.txt	De un sol hecho ternura	de rayo alboreado	2.0	true		2_NP
+0078_MasAlla.txt	Todavía no agudos	De un sol hecho ternura	3.0	false		
+0078_MasAlla.txt	Sobre los amarillos	Todavía no agudos	3.0	false		
+0078_MasAlla.txt	Irrumpen. ¡Cómo saltan	Sobre los amarillos	3.0	false		
+0078_MasAlla.txt	Y choca) — ¡Luz! Me invade	Todo mi ser. ¡Asombro!	3.0	false		
+0078_MasAlla.txt	Todo mi ser. ¡Asombro!	Intacto aún, enorme,	5.0	false		
+0078_MasAlla.txt	Intacto aún, enorme,	Rodea el tiempo... Ruidos	3.0	false		
+0078_MasAlla.txt	Rodea el tiempo... Ruidos	Irrumpen. ¡Cómo saltan	3.0	true		
+0078_MasAlla.txt	De veras real, en triunfo.	Soy, más, estoy. Respiro.	5.0	false		
+0078_MasAlla.txt	Todo me comunica,	Vencedor, hecho mundo,	3.0	false		
+0078_MasAlla.txt	Su brío para ser	De veras real, en triunfo.	3.0	false		
+0078_MasAlla.txt	La palabra del mar!	Todo me comunica,	5.0	false		
+0078_MasAlla.txt	Destino: quiero ser.	Ser, nada más. Y basta.	5.0	false		
+0078_MasAlla.txt	Ser, nada más. Y basta.	Es la absoluta dicha.	5.0	false		
+0078_MasAlla.txt	Es la absoluta dicha.	¡Con la esencia en silencio	5.0	false		
+0078_MasAlla.txt	¡Con la esencia en silencio	Tanto se identifica!	3.0	false		
+0078_MasAlla.txt	Alzarse con el ser,	Y a la fuerza fundirse	4.0	false		
+0078_MasAlla.txt	Y a la fuerza fundirse	Con la sonoridad	3.0	false		
+0078_MasAlla.txt	Corre la sangre, corre	Con fatal avidez.	3.0	false		
+0078_MasAlla.txt	A ciegas acumulo	Destino: quiero ser.	3.0	false		
+0078_MasAlla.txt	La realidad me inventa,	Soy su leyenda. ¡Salve!	4.0	false		
+0078_MasAlla.txt	Lo profundo es el aire.	La realidad me inventa,	5.0	false		
+0078_MasAlla.txt	Soy, más, estoy. Respiro.	Lo profundo es el aire.	5.0	false		
+0078_MasAlla.txt	Con fatal avidez.	A ciegas acumulo	5.0	false		
+0078_MasAlla.txt	Vencedor, hecho mundo,	Su brío para ser	4.0	false		
+0078_MasAlla.txt	Soy su leyenda. ¡Salve!	EOT	5.0	false		
+0078_MasAlla.txt	Eternidad en vilo.	Corre la sangre, corre	5.0	false		
+0019_PrendimientoDeAntonitoElCamborio.txt	que iban por el monte solos!	Están los viejos cuchillos	5.0	false		
+0019_PrendimientoDeAntonitoElCamborio.txt	hubieras hecho una fuente	de sangre con cinco chorros.	2.0	false		2_NP
+0019_PrendimientoDeAntonitoElCamborio.txt	Si te llamaras Camborio,	hubieras hecho una fuente	4.0	false		
+0019_PrendimientoDeAntonitoElCamborio.txt	Están los viejos cuchillos	tiritando bajo el polvo.	3.0	false		
+0019_PrendimientoDeAntonitoElCamborio.txt	como la grupa de un potro.	EOT	5.0	false		
+0019_PrendimientoDeAntonitoElCamborio.txt	lo llevan al calabozo,	mientras los guardias civiles	4.0	false		
+0019_PrendimientoDeAntonitoElCamborio.txt	mientras los guardias civiles	beben limonada todos.	3.0	false		
+0019_PrendimientoDeAntonitoElCamborio.txt	beben limonada todos.	Y a las nueve de la noche	5.0	false		
+0019_PrendimientoDeAntonitoElCamborio.txt	Y a las nueve de la noche	le cierran el calabozo,	3.0	false		
+0019_PrendimientoDeAntonitoElCamborio.txt	le cierran el calabozo,	mientras el cielo reluce	4.0	false		
+0019_PrendimientoDeAntonitoElCamborio.txt	mientras el cielo reluce	como la grupa de un potro.	3.0	false		
+0019_PrendimientoDeAntonitoElCamborio.txt	tiritando bajo el polvo.	A las nueve de la noche	5.0	false		
+0019_PrendimientoDeAntonitoElCamborio.txt	A las nueve de la noche	lo llevan al calabozo,	3.0	false		
+0019_PrendimientoDeAntonitoElCamborio.txt	viene sin vara de mimbre	entre los cinco tricornios.	3.0	false		
+0019_PrendimientoDeAntonitoElCamborio.txt	hijo y nieto de Camborios,	viene sin vara de mimbre	3.0	false		
+0019_PrendimientoDeAntonitoElCamborio.txt	Antonio, ¿quién eres tú?	Si te llamaras Camborio,	5.0	false		
+0019_PrendimientoDeAntonitoElCamborio.txt	entre los cinco tricornios.	Antonio, ¿quién eres tú?	5.0	false		
+0019_PrendimientoDeAntonitoElCamborio.txt	¡Se acabaron los gitanos	que iban por el monte solos!	4.0	false	5_CC	
+0019_PrendimientoDeAntonitoElCamborio.txt	ni legítimo Camborio.	¡Se acabaron los gitanos	5.0	false		
+0019_PrendimientoDeAntonitoElCamborio.txt	Ni tú eres hijo de nadie,	ni legítimo Camborio.	4.0	false		
+0019_PrendimientoDeAntonitoElCamborio.txt	de sangre con cinco chorros.	Ni tú eres hijo de nadie,	5.0	false		
+0019_PrendimientoDeAntonitoElCamborio.txt	Antonio Torres Heredia,	hijo y nieto de Camborios,	3.0	false		
+0019_PrendimientoDeAntonitoElCamborio.txt	salta los montes de plomo.	Antonio Torres Heredia,	5.0	false		
+0019_PrendimientoDeAntonitoElCamborio.txt	con una vara de mimbre	va a Sevilla a ver los toros.	3.0	false		
+0019_PrendimientoDeAntonitoElCamborio.txt	va a Sevilla a ver los toros.	Moreno de verde luna	5.0	false		
+0019_PrendimientoDeAntonitoElCamborio.txt	Moreno de verde luna	anda despacio y garboso.	3.0	false		
+0019_PrendimientoDeAntonitoElCamborio.txt	anda despacio y garboso.	Sus empavonados bucles	5.0	false		
+0019_PrendimientoDeAntonitoElCamborio.txt	Sus empavonados bucles	le brillan entre los ojos.	3.0	false		
+0019_PrendimientoDeAntonitoElCamborio.txt	le brillan entre los ojos.	A la mitad del camino	5.0	false		
+0019_PrendimientoDeAntonitoElCamborio.txt	Antonio Torres Heredia,	hijo y nieto de Camborios,	3.0	false		
+0019_PrendimientoDeAntonitoElCamborio.txt	A la mitad del camino	cortó limones redondos,	3.0	false		
+0019_PrendimientoDeAntonitoElCamborio.txt	cortó limones redondos,	y los fue tirando al agua	4.0	false		
+0019_PrendimientoDeAntonitoElCamborio.txt	y los fue tirando al agua	hasta que la puso de oro.	3.0	false		
+0019_PrendimientoDeAntonitoElCamborio.txt	hasta que la puso de oro.	Y a la mitad del camino,	5.0	false		
+0019_PrendimientoDeAntonitoElCamborio.txt	Y a la mitad del camino,	bajo las ramas de un olmo,	3.0	false		
+0019_PrendimientoDeAntonitoElCamborio.txt	bajo las ramas de un olmo,	guardia civil caminera	3.0	false		
+0019_PrendimientoDeAntonitoElCamborio.txt	guardia civil caminera	lo llevó codo con codo.	3.0	false		
+0019_PrendimientoDeAntonitoElCamborio.txt	lo llevó codo con codo.	El día se va despacio,	5.0	false		
+0019_PrendimientoDeAntonitoElCamborio.txt	El día se va despacio,	la tarde colgada a un hombro,	3.0	false		
+0019_PrendimientoDeAntonitoElCamborio.txt	la tarde colgada a un hombro,	dando una larga torera	4.0	false		
+0019_PrendimientoDeAntonitoElCamborio.txt	dando una larga torera	sobre el mar y los arroyos.	3.0	false		
+0019_PrendimientoDeAntonitoElCamborio.txt	sobre el mar y los arroyos.	Las aceitunas aguardan	5.0	false		
+0019_PrendimientoDeAntonitoElCamborio.txt	Las aceitunas aguardan	la noche de Capricornio,	3.0	false		
+0019_PrendimientoDeAntonitoElCamborio.txt	la noche de Capricornio,	y una corta brisa, ecuestre,	4.0	false		
+0019_PrendimientoDeAntonitoElCamborio.txt	y una corta brisa, ecuestre,	salta los montes de plomo.	3.0	false		
+0019_PrendimientoDeAntonitoElCamborio.txt	hijo y nieto de Camborios,	con una vara de mimbre	3.0	false		
+0083_Toro.txt	quietud, caricia, toro, toro de cien poderes,	frente a un bosque parado de espanto al borde.	3.0	false		
+0083_Toro.txt	frente a un bosque parado de espanto al borde.	Toro o mundo que no,	5.0	false		
+0083_Toro.txt	sólo quiero los bordes de la lucha.	Oh tú, toro hermosísimo, piel sorprendida,	5.0	false		
+0083_Toro.txt	Aquí, mastines, pronto; paloma, vuela; salta, toro,	toro de luna o miel que no despega.	3.0	false		
+0083_Toro.txt	toro de luna o miel que no despega.	Aquí, pronto; escapad, escapad; sólo quiero,	5.0	false		
+0083_Toro.txt	Oh tú, toro hermosísimo, piel sorprendida,	ciega suavidad como un mar hacia adentro,	3.0	false		
+0083_Toro.txt	Aquí, pronto; escapad, escapad; sólo quiero,	sólo quiero los bordes de la lucha.	4.0	false		
+0083_Toro.txt	mar brillante y caliente, anca pujante y dulce,	abandono asombroso del bulto que deshace	3.0	false		
+0083_Toro.txt	Ternura delicada sobre una piel de mar	mar brillante y caliente, anca pujante y dulce,	3.0	false		
+0083_Toro.txt	vastedad de esta hora. Cuerno o cielo ostentoso,	toro negro que aguanta caricia, seda, mano.	3.0	false		
+0083_Toro.txt	toro negro que aguanta caricia, seda, mano.	Ternura delicada sobre una piel de mar	5.0	false		
+0083_Toro.txt	ciega suavidad como un mar hacia adentro,	quietud, caricia, toro, toro de cien poderes,	4.0	false		
+0083_Toro.txt	Mano inmensa que cubre celeste toro en tierra.	EOT	5.0	false		
+0083_Toro.txt	abandono asombroso del bulto que deshace	sus fuerzas casi cósmicas como leche de estrellas.	3.0	true		
+0083_Toro.txt	sus fuerzas casi cósmicas como leche de estrellas.	Mano inmensa que cubre celeste toro en tierra.	5.0	false		
+0083_Toro.txt	que no muge. Silencio;	vastedad de esta hora. Cuerno o cielo ostentoso,	5.0	false		
+0083_Toro.txt	Toro o mundo que no,	que no muge. Silencio;	4.0	false		
+0083_Toro.txt	Esa mentira o casta.	Aquí, mastines, pronto; paloma, vuela; salta, toro,	5.0	false		
+0012_Malva-luna-de-yelo.txt	Las floridas espaldas ya en la nieve,	y los cabellos de marfil al viento.	3.0	false		
+0012_Malva-luna-de-yelo.txt	color halo de luna cuando llueve.	¡Oh qué clamor bajo del seno breve;	5.0	false		
+0012_Malva-luna-de-yelo.txt	Agua muerta en la sien, el pensamiento	color halo de luna cuando llueve.	2.0	false		
+0012_Malva-luna-de-yelo.txt	y los cabellos de marfil al viento.	Agua muerta en la sien, el pensamiento	5.0	false		
+0012_Malva-luna-de-yelo.txt	el pie descalzo, que a morir se atreve!	¡Brazos de mar, en cruz, sobre la helada	5.0	false		
+0012_Malva-luna-de-yelo.txt	Malva-luna-de-yelo, amortajada	bajo las mares de los ojos míos!	2.0	true		2_ADJP
+0012_Malva-luna-de-yelo.txt	bajo las mares de los ojos míos!	EOT	5.0	false		
+0012_Malva-luna-de-yelo.txt	de donde surte, yerta, la alborada;	oh piernas como dos celestes ríos,	5.0	false		
+0012_Malva-luna-de-yelo.txt	oh piernas como dos celestes ríos,	Malva-luna-de-yelo, amortajada	3.0	false		
+0012_Malva-luna-de-yelo.txt	bandeja de la noche; senos fríos,	de donde surte, yerta, la alborada;	4.0	false	5_CC	
+0012_Malva-luna-de-yelo.txt	¡Brazos de mar, en cruz, sobre la helada	bandeja de la noche; senos fríos,	2.0	true		2_ADJP
+0012_Malva-luna-de-yelo.txt	qué témpano cogido al firmamento,	el pie descalzo, que a morir se atreve!	3.0	false		
+0012_Malva-luna-de-yelo.txt	qué palma al aire el solitario aliento,	qué témpano cogido al firmamento,	3.0	false		
+0012_Malva-luna-de-yelo.txt	¡Oh qué clamor bajo del seno breve;	qué palma al aire el solitario aliento,	3.0	false		
+0108_NoTeTardesQueMeMuero.txt	La primer vez que me viste	sin te vencer me venciste;	4.0	false		
+0108_NoTeTardesQueMeMuero.txt	suéltame, pues me prendiste.	Carcelero,	5.0	false		
+0108_NoTeTardesQueMeMuero.txt	Carcelero,	no te tardes que me muero.	3.0	false		
+0108_NoTeTardesQueMeMuero.txt	no te tardes que me muero.	La llave para soltarme	4.0	false		
+0108_NoTeTardesQueMeMuero.txt	La llave para soltarme	ha de ser galardonarme,	3.0	false		
+0108_NoTeTardesQueMeMuero.txt	ha de ser galardonarme,	proponiendo no olvidarme.	4.0	false		
+0108_NoTeTardesQueMeMuero.txt	proponiendo no olvidarme.	Carcelero,	5.0	false		
+0108_NoTeTardesQueMeMuero.txt	No te tardes que me muero,	carcelero,	3.0	false		
+0108_NoTeTardesQueMeMuero.txt	no te tardes que me muero.	Apresura tu venida	5.0	false		
+0108_NoTeTardesQueMeMuero.txt	Apresura tu venida	porque no pierda la vida,	4.0	false		
+0108_NoTeTardesQueMeMuero.txt	porque no pierda la vida,	que la fe no está perdida,	4.0	false		
+0108_NoTeTardesQueMeMuero.txt	que la fe no está perdida,	carcelero,	3.0	false		
+0108_NoTeTardesQueMeMuero.txt	carcelero,	no te tardes que me muero.	4.0	false		
+0108_NoTeTardesQueMeMuero.txt	no te tardes que me muero.	Bien sabes que la tardança	5.0	false		
+0108_NoTeTardesQueMeMuero.txt	Bien sabes que la tardança	trae gran desconfiança;	4.0	false		
+0108_NoTeTardesQueMeMuero.txt	trae gran desconfiança;	ven y cumple mi esperança,	4.0	false		
+0108_NoTeTardesQueMeMuero.txt	sin te vencer me venciste;	suéltame, pues me prendiste.	4.0	false		
+0108_NoTeTardesQueMeMuero.txt	pues tu tardar me condena.	Carcelero,	5.0	false		
+0108_NoTeTardesQueMeMuero.txt	que recibo muy gran pena,	pues tu tardar me condena.	4.0	false		
+0108_NoTeTardesQueMeMuero.txt	Sácame desta cadena,	que recibo muy gran pena,	4.0	false	5_CC	
+0108_NoTeTardesQueMeMuero.txt	no te tardes que me muero.	Sácame desta cadena,	5.0	false		
+0108_NoTeTardesQueMeMuero.txt	carcelero,	no te tardes que me muero.	4.0	false		
+0108_NoTeTardesQueMeMuero.txt	ven y cumple mi esperança,	carcelero,	3.0	false		
+0108_NoTeTardesQueMeMuero.txt	no te tardes que me muero.	La primer vez que me viste	5.0	false		
+0108_NoTeTardesQueMeMuero.txt	Carcelero,	no te tardes que me muero.	3.0	false		
+0108_NoTeTardesQueMeMuero.txt	Carcelero,	no te tardes que me muero.	3.0	false		
+0108_NoTeTardesQueMeMuero.txt	no te tardes que me muero.	EOT	5.0	false		

@@ -1,0 +1,506 @@
+line1	line2	gold_encoded_label	gold_label	pred_encoded_label	predicted_label	correct
+cravudos, bertorellas e pateiros,	escalos, arroaces,	0	2	0	2	True
+alfóndegas e pirlos e pescadas,	samborcas, pintarroxas, zamoriñas,	0	2	0	2	True
+panchoces, cherlas, eixes, peix'espadas,	besugos e douradas,	0	2	0	2	True
+besugos e douradas,	cravudos, bertorellas e pateiros,	0	2	0	2	True
+escachos, lapas, lirios e anduriñas,	rañartes, congros, chocos e carneiros,	0	2	0	2	True
+ameixas e fanecas	escachos, lapas, lirios e anduriñas,	0	2	0	2	True
+xarretas, sollas, brecas,	ameixas e fanecas	0	2	0	2	True
+rañartes, congros, chocos e carneiros,	panchoces, cherlas, eixes, peix'espadas,	0	2	0	2	True
+centolas, bois, atúns, e barallocas,	sabenlas, pintos, lorchas e zancados,	0	2	0	2	True
+praguetas e xurelos e sardiñas,	centolas, bois, atúns, e barallocas,	0	2	0	2	True
+bonitos, lirpas, mendos, cabaliños,	EOT	3	5	3	5	True
+sabenlas, pintos, lorchas e zancados,	bonitos, lirpas, mendos, cabaliños,	0	2	0	2	True
+eiroas, robalizas e basocas,	praguetas e xurelos e sardiñas,	0	2	0	2	True
+escalos, arroaces,	eiroas, robalizas e basocas,	0	2	0	2	True
+samborcas, pintarroxas, zamoriñas,	xarretas, sollas, brecas,	0	2	0	2	True
+—Tod’está negro, as somhras envolven á vereda,	E nin o ceu ten ollos, nin o pinar ten lengua.	2	4	2	4	True
+Me sai cal sai d’o mare, ô cabo un corpo morto.	¡Houbera, e que saira!... mais non, déntro te levo;	3	5	3	5	True
+E nin o ceu ten ollos, nin o pinar ten lengua.	¡Vamos! D’o que hay oculto,¿quen midéu as fonduras?	3	5	3	5	True
+¡Vamos! D’o que hay oculto,¿quen midéu as fonduras?	¡Alma n’habrá que sepa!... ¡ven!... á noit’está escura.	3	5	3	5	True
+¡Alma n’habrá que sepa!... ¡ven!... á noit’está escura.	—¿Escura?...mais relumbra non sei que luz traidora...	3	5	3	5	True
+—¿Escura?...mais relumbra non sei que luz traidora...	—E un-ha estrela que brila, n’as auguas bulidoras.	3	5	3	5	True
+—E un-ha estrela que brila, n’as auguas bulidoras.	—¿E non oyes que runxe algo ond’aquel herbal?	3	5	3	5	True
+—¿E non oyes que runxe algo ond’aquel herbal?	—Eo vento que anda tolo, corrend’antr’á follax.	3	5	3	5	True
+—Eo vento que anda tolo, corrend’antr’á follax.	—Escoita, sinto pasos, e asoma seica un bulto...	3	5	2	4	False
+—Escoita, sinto pasos, e asoma seica un bulto...	—¡S’é un vivo, matarémolo! non fala s’é difunto.	3	5	2	4	False
+¡Houbera, e que saira!... mais non, déntro te levo;	Fantasma pavoroso d’os meus remordementos!	2	4	3	5	False
+Fantasma pavoroso d’os meus remordementos!	EOT	3	5	3	5	True
+—¡S’é un vivo, matarémolo! non fala s’é difunto.	—Mais aqui ond’este cómaro, hay un-ha cova fonda,	3	5	3	5	True
+Y é que ó que dentro levo de min, penso que ô rostro	Me sai cal sai d’o mare, ô cabo un corpo morto.	1	3	2	4	False
+Y as olladas d’os homes, n’a yalma me penetran.	Y é que ó que dentro levo de min, penso que ô rostro	3	5	3	5	True
+A luz d’o dia asómbrame, pásmame o d’as estrelas.	Y as olladas d’os homes, n’a yalma me penetran.	3	5	3	5	True
+Que xa ninguen me vexa y eu non veixa á ninguen?	A luz d’o dia asómbrame, pásmame o d’as estrelas.	3	5	3	5	True
+—Mais aqui ond’este cómaro, hay un-ha cova fonda,	Ven, e santos ou deños, que nos atopen óra.	3	5	1	3	False
+¿A donde irei conmigo? ¿donde m’esconderei?	Que xa ninguen me vexa y eu non veixa á ninguen?	3	5	3	5	True
+Ven, e santos ou deños, que nos atopen óra.	¿A donde irei conmigo? ¿donde m’esconderei?	3	5	3	5	True
+Adiós Virxe d’ Asunción,	Branca com’ un serafín	2	4	1	3	False
+Herbiñas do camposanto,	Donde meu pay s' enterrou,	2	4	2	4	True
+Adios, adios que me vou,	Herbiñas do camposanto,	2	4	1	3	False
+Fontiña do cabañar.	Adios, adios que me vou,	3	5	3	5	True
+Arboriños que prantei,	Fontiña do cabañar.	3	5	1	3	False
+Fogueiriña dó meu lár,	Arboriños que prantei,	3	5	2	4	False
+Hortiña que tanto amei,	Fogueiriña dó meu lár,	3	5	3	5	True
+Téñovos pois que deixar,	Hortiña que tanto amei,	2	4	2	4	True
+Branca com’ un serafín	Lévobos no coraçon,	3	5	1	3	False
+Xa s’ oyen lonxe, moy lonxe	As campanas do pomar,	1	3	1	3	True
+Lévobos no coraçon,	Pedídelle á Dios por min	2	4	2	4	True
+Pedídelle á Dios por min	Miña Virxe d’ Asunción.	2	4	1	3	False
+Miña Virxe d’ Asunción.	Xa s’ oyen lonxe, moy lonxe	3	5	3	5	True
+Desd' á veiriña do mar.	Non m' olvides, queridiña,	3	5	3	5	True
+Terriña que nos criou.	Adiós Virxe d’ Asunción,	3	5	3	5	True
+Herbiñas que biquey tanto,	Terriña que nos criou.	3	5	1	3	False
+Donde meu pay s' enterrou,	Herbiñas que biquey tanto,	3	5	2	4	False
+O que naceu desdichado.	Téñovos pois que deixar,	3	5	3	5	True
+A miña terra n' é miña,	Qu' hastra lle dán de prestado	2	4	2	4	True
+Qu' hastra lle dán de prestado	A veira por que camiña	1	3	2	4	False
+A veira por que camiña	O que naceu desdichado.	2	4	2	4	True
+Mais son prob' e mal pecado,	A miña terra n' é miña,	2	4	2	4	True
+Terra donde m' eu criey,	Ortiña que quero tanto,	3	5	2	4	False
+Ortiña que quero tanto,	Figueiriñas que prantey.	3	5	2	4	False
+Figueiriñas que prantey.	Prados, rios, arboredas,	3	5	3	5	True
+Prados, rios, arboredas,	Pinares que move ó vento,	3	5	1	3	False
+Pinares que move ó vento,	Paxariños piadores,	3	5	1	3	False
+Deixo, en fin, canto ben quero...	¡Que pudera non deixar!...	2	4	2	4	True
+¡Que pudera non deixar!...	Mais son prob' e mal pecado,	3	5	3	5	True
+Adios rios, adios fontes,	Adios regatos pequenos,	3	5	1	3	False
+Tantas legoas mar adentro...	¡Miña casiña! meu lar!	3	5	3	5	True
+Si morro de soidás...	Tantas legoas mar adentro...	3	5	3	5	True
+Non m' olvides, queridiña,	Si morro de soidás...	2	4	2	4	True
+¡Miña casiña! meu lar!	EOT	3	5	3	5	True
+As campanas do pomar,	Para min ¡ay! coitadiño	2	4	1	3	False
+Para min ¡ay! coitadiño	Nunca mais han de tocar.	3	5	1	3	False
+Nunca mais han de tocar.	Xa s’ oyen lonxe, mais lonxe,	3	5	3	5	True
+Xa s’ oyen lonxe, mais lonxe,	Cada balada e un dolor,	2	4	1	3	False
+Cada balada e un dolor,	Voume soyo, sin arrimo,	2	4	2	4	True
+Voume soyo, sin arrimo,	Miña terra, adiós! adiós!	2	4	3	5	False
+Miña terra, adiós! adiós!	Adios tamén, queridiña...	3	5	3	5	True
+Adios tamén, queridiña...	Adios por sempre quizais!...	3	5	3	5	True
+Adios por sempre quizais!...	Dígoch' este adios chorando	3	5	3	5	True
+Dígoch' este adios chorando	Desd' á veiriña do mar.	1	3	2	4	False
+Adios regatos pequenos,	Adios vista dos meus ollos	3	5	1	3	False
+Deixo á veiga pó lo mar,	Deixo, en fin, canto ben quero...	2	4	2	4	True
+Adios vista dos meus ollos	Non sei cando nos veremos.	3	5	3	5	True
+Non sei cando nos veremos.	Miña terra, miña terra,	3	5	3	5	True
+Miña terra, miña terra,	Terra donde m' eu criey,	3	5	3	5	True
+Dá igrexiña dó lugar.	Amoriñas d' ás silveiras	3	5	3	5	True
+Amoriñas d' ás silveiras	Qu' eu lle dab' ó meu amor,	2	4	3	5	False
+Qu' eu lle dab' ó meu amor,	Camiñiños antr' ó millo,	3	5	2	4	False
+Camiñiños antr' ó millo,	Adios para sempr' adios!	3	5	2	4	False
+Casiña dó meu contento.	Muhiño d' os castañares,	3	5	3	5	True
+Muhiño d' os castañares,	Noites craras de luar,	3	5	0	2	False
+Noites craras de luar,	Campaniñas trimbadoras	3	5	0	2	False
+Campaniñas trimbadoras	Dá igrexiña dó lugar.	0	2	1	3	False
+Paxariños piadores,	Casiña dó meu contento.	3	5	3	5	True
+Deixo á casa onde nacin,	Deixo á aldea que conoço,	2	4	2	4	True
+Adios para sempr' adios!	Adios groria! adios contento!	3	5	3	5	True
+Deixo á aldea que conoço,	Por un mundo que non vin!	2	4	2	4	True
+Deixo amigos por estraños,	Deixo á veiga pó lo mar,	2	4	2	4	True
+Por un mundo que non vin!	Deixo amigos por estraños,	3	5	3	5	True
+Adios groria! adios contento!	Deixo á casa onde nacin,	3	5	3	5	True
+[withheld]	EOT	3	5	3	5	True
+[withheld]	[withheld]	3	5	3	5	True
+[withheld]	[withheld]	1	3	1	3	True
+[withheld]	[withheld]	0	2	1	3	False
+[withheld]	[withheld]	0	2	1	3	False
+[withheld]	[withheld]	0	2	1	3	False
+[withheld]	[withheld]	1	3	1	3	True
+[withheld]	[withheld]	3	5	3	5	True
+[withheld]	[withheld]	2	4	2	4	True
+[withheld]	[withheld]	2	4	2	4	True
+[withheld]	[withheld]	1	3	2	4	False
+[withheld]	[withheld]	1	3	0	2	False
+[withheld]	[withheld]	3	5	3	5	True
+[withheld]	[withheld]	0	2	1	3	False
+[withheld]	[withheld]	0	2	0	2	True
+[withheld]	[withheld]	3	5	3	5	True
+[withheld]	[withheld]	0	2	0	2	True
+[withheld]	[withheld]	3	5	3	5	True
+[withheld]	[withheld]	0	2	1	3	False
+e soltos e cegos?	EOT	3	5	3	5	True
+Xa pasara o Burgo	todo o reximento	1	3	1	3	True
+todo o reximento	cando, a retaguardia,	2	4	2	4	True
+cando, a retaguardia,	levado era un preso	1	3	1	3	True
+coa forza do vento;	Nubarrós arriba	2	4	2	4	True
+volvendose o día	coa escuridá negro;	1	3	1	3	True
+se vían no ceo	volvendose o día	2	4	2	4	True
+magoaban os ollos	coa forza do vento;	1	3	1	3	True
+de polvo se ergueron	magoaban os ollos	2	4	2	4	True
+Nubarrós arriba	se vían no ceo	1	3	1	3	True
+Non sabía o probe	que alí o seu enterro	2	4	2	4	True
+¡disgraciado Pedro !	Non sabía o probe	3	5	3	5	True
+cos brazos atados	¡disgraciado Pedro !	2	4	1	3	False
+por ir derradeiro	cos brazos atados	1	3	1	3	True
+Parez que natura	viña a poñer medo	1	3	2	4	False
+fragoso e horrendo;	Parez que natura	2	4	2	4	True
+oíuse un trebón	fragoso e horrendo;	0	2	0	2	True
+tras de Montecelo	oíuse un trebón	1	3	1	3	True
+Alá da outra banda	tras de Montecelo	1	3	1	3	True
+se vían no medio;	Alá da outra banda	2	4	2	4	True
+e sombras terribles	se vían no medio;	1	3	1	3	True
+de cores verdellos,	e sombras terribles	2	4	0	2	False
+As ágoas se puñan	de cores verdellos,	1	3	0	2	False
+coa escuridá negro;	As ágoas se puñan	2	4	2	4	True
+amores furiosos,	e soltos e cegos?	0	2	0	2	True
+con paus nin con ferros,	amores furiosos,	1	3	1	3	True
+¿Pero quén atalla	con paus nin con ferros,	1	3	1	3	True
+cruel pensamento;	¿Pero quén atalla	2	4	2	4	True
+por que se atallase	cruel pensamento;	1	3	1	3	True
+viña a poñer medo	por que se atallase	2	4	2	4	True
+naquel día mesmo;	Axiña remuíños	2	4	2	4	True
+Axiña remuíños	de polvo se ergueron	0	2	1	3	False
+tería a súa Rosa	naquel día mesmo;	1	3	0	2	False
+que alí o seu enterro	tería a súa Rosa	1	3	1	3	True
+que entraba na ponte	por ir derradeiro	1	3	1	3	True
+levado era un preso	que entraba na ponte	2	4	2	4	True
+con un fero melitar	que por seu xenio rabiado	2	4	2	4	True
+Unha devota, casada	con un fero melitar	0	2	1	3	False
+como San Inacio ... Máis	do que lle pidía... deume...	1	3	2	4	False
+dicíalles: «Non hai santo	como San Inacio ... Máis	1	3	2	4	False
+o marido da devota	enterrado estaba xa;	1	3	1	3	True
+Ó cabo de tres somanas	─dun ataque pulmonar─	1	3	1	3	True
+era máis malo que un can,	a San Inacio en novena	2	4	0	2	False
+que por seu xenio rabiado	era máis malo que un can,	1	3	1	3	True
+e cando amigos e amigas	o pésame ll’iban dar,	1	3	1	3	True
+o pésame ll’iban dar,	dicíalles: «Non hai santo	2	4	2	4	True
+i esto... só tal Santo fai».	EOT	3	5	3	5	True
+do que lle pidía... deume...	i esto... só tal Santo fai».	2	4	2	4	True
+enterrado estaba xa;	e cando amigos e amigas	2	4	2	4	True
+─dun ataque pulmonar─	o marido da devota	1	3	1	3	True
+puxo pra lle sopricar	que reformás’en seguida	2	4	2	4	True
+a San Inacio en novena	puxo pra lle sopricar	1	3	2	4	False
+do seu marid’o xenial;	Ó cabo de tres somanas	2	4	2	4	True
+que reformás’en seguida	do seu marid’o xenial;	1	3	1	3	True
+e todos caladiños san formados	car’ó camiño en sepulcral ringleira.	1	3	1	3	True
+brancos pantasmas cunha luz accesa	e todos caladiños san formados	2	4	2	4	True
+soben ó espazo graus de luz, que súpetos	cán espallados na compauta brétema.	1	3	1	3	True
+da prioral axigantada eirexa	soben ó espazo graus de luz, que súpetos	1	3	2	4	False
+Vai alta a noite. No adro silenzoso	da prioral axigantada eirexa	0	2	3	5	False
+cán espallados na compauta brétema.	Por entr’as lousas quedas vans’erguendo	3	5	3	5	True
+Por entr’as lousas quedas vans’erguendo	brancos pantasmas cunha luz accesa	1	3	1	3	True
+car’ó camiño en sepulcral ringleira.	EOT	3	5	3	5	True
+ve nas súas terras sempre traballando;	EOT	2	4	2	4	True
+Gallegos, erpertai do abatimento	en que vos ten o sono da indifrenza,	2	4	2	4	True
+inframado resoe en aas do vento	un «¡viva a nosa santa independenza!».	1	3	1	3	True
+un «¡viva a nosa santa independenza!».	Mais non, é cedo pra que ben responda	3	5	3	5	True
+o pobo a ise sagrado chamamento,	anque en vertudes e valor abonda,	2	4	2	4	True
+Mais non, é cedo pra que ben responda	o pobo a ise sagrado chamamento,	1	3	2	4	False
+anque en vertudes e valor abonda,	faltalle a ilustración do pensamento;	1	3	2	4	False
+vaia esparxindo a lus polas aldeas,	e que algún xenio coa súa voz consiga	2	4	2	4	True
+en que vos ten o sono da indifrenza,	inframado resoe en aas do vento	2	4	2	4	True
+e que algún xenio coa súa voz consiga	moitos trunfos no campo das ideas;	1	3	1	3	True
+diste pobo rural; non indo á escola	¿como ha de recibir a lus da cencia?	2	4	2	4	True
+¿como ha de recibir a lus da cencia?	Sai o sol con brilantes resprandores	3	5	3	5	True
+o monte, o val, e soutos alumando	i astra que morre ós probes labradores	2	4	2	4	True
+Sai o sol con brilantes resprandores	o monte, o val, e soutos alumando	2	4	1	3	False
+grande fai encarnada na concencia	diste pobo rural; non indo á escola	0	2	2	4	False
+faltalle a ilustración do pensamento;	É necesario que unha mau amiga	2	4	2	4	True
+O decí-lo é door, nin unha sola	grande fai encarnada na concencia	0	2	1	3	False
+moitos trunfos no campo das ideas;	O decí-lo é door, nin unha sola	2	4	2	4	True
+É necesario que unha mau amiga	vaia esparxindo a lus polas aldeas,	1	3	1	3	True
+i astra que morre ós probes labradores	ve nas súas terras sempre traballando;	1	3	1	3	True
+¡ai! solamentres vos fai	istruír as dilixencias	1	3	1	3	True
+teño un escozor no corpo	que nin sosego me trai	2	4	2	4	True
+o que o tén en propiedá,	decraroume procesado	2	4	2	4	True
+porque é un alcalde de vila,	cal poucos alcaldes hai,	2	4	0	2	False
+pra que falle o tribunal.	Eu que de leis non entendo,	3	5	3	5	True
+o xuez municipal,	namentres foi con licencia,	2	4	2	4	True
+Estas son cousas de trámite	polas que un tén que pasar,	2	4	2	4	True
+polas que un tén que pasar,	pois non é quen o Xuzgado	2	4	2	4	True
+pois non é quen o Xuzgado	en denuncias desta cras	2	4	1	3	False
+en denuncias desta cras	pra decirlle ó denunciante,	1	3	2	4	False
+pra decirlle ó denunciante,	vendo qu’inxurias non hai,	2	4	2	4	True
+que nin sosego me trai	e de meterme a lexista	2	4	2	4	True
+Sendo xuez d’istrución	o xuez municipal,	1	3	0	2	False
+cal poucos alcaldes hai,	meteuselle nos meolos	2	4	2	4	True
+e de meterme a lexista	cuase que antoxos me dan.	1	3	2	4	False
+cuase que antoxos me dan.	EOT	3	5	3	5	True
+namentres foi con licencia,	o que o tén en propiedá,	2	4	2	4	True
+vendo qu’inxurias non hai,	que non tén lei nin dereito	2	4	2	4	True
+que non tén lei nin dereito	en que a denuncia fundar.	2	4	2	4	True
+en que a denuncia fundar.	Nestes casos o xuez,	3	5	3	5	True
+cal si fose un criminal,	porque é un alcalde de vila,	2	4	2	4	True
+decraroume procesado	cal si fose un criminal,	2	4	2	4	True
+meteuselle nos meolos	qu’é unha inxuria dudar	2	4	2	4	True
+pois non saín de sachar,	teño un escozor no corpo	2	4	2	4	True
+Eu que de leis non entendo,	pois non saín de sachar,	2	4	2	4	True
+istruír as dilixencias	pra que falle o tribunal.	2	4	2	4	True
+Nestes casos o xuez,	¡ai! solamentres vos fai	1	3	1	3	True
+ó pórlle a vara na man.	Estas son cousas de trámite	3	5	3	5	True
+qu’é unha inxuria dudar	de que lle deron talento	1	3	2	4	False
+de que lle deron talento	ó pórlle a vara na man.	2	4	2	4	True
+probar quixesen o mesmo,	soilo lograr porbar	2	4	2	4	True
+soilo lograr porbar	que n’humán’entendemento	2	4	2	4	True
+os homes tontos dixeron;	pois anqu’algús qu’eran sábeos	2	4	2	4	True
+pois anqu’algús qu’eran sábeos	probar quixesen o mesmo,	1	3	2	4	False
+que n’humán’entendemento	todo é falibre e que poden	1	3	2	4	False
+todo é falibre e que poden	os máis grandes teren erros;	1	3	2	4	False
+de crarísemo talento	EOT	3	5	3	5	True
+que tiveron tantos tempros,	e prás qu’aínda os poetas	2	4	2	4	True
+eu non me met’a estudear	si tein húmido o cerebro,	2	4	2	4	True
+Ós que negan á muller	intelixencia e talento,	1	3	0	2	False
+os máis grandes teren erros;	eu non me met’a estudear	2	4	2	4	True
+e prás qu’aínda os poetas	erguen altares no peito?	1	3	1	3	True
+erguen altares no peito?	Mulleres foron sen duda	3	5	3	5	True
+Mulleres foron sen duda	de crarísemo talento	1	3	0	2	False
+si tein húmido o cerebro,	nin cal é forma millor	2	4	2	4	True
+nin cal é forma millor	pra ter as almas asentos	2	4	2	4	True
+nunca tiveron enseño	como os homes, qu’eran tontas,	1	3	2	4	False
+como os homes, qu’eran tontas,	os homes tontos dixeron;	2	4	2	4	True
+porqu’eu as causas non busco,	que soilo busco os efeutos;	2	4	2	4	True
+pra ter as almas asentos	porqu’eu as causas non busco,	2	4	2	4	True
+que soilo busco os efeutos;	inda nos tempos que foron	2	4	2	4	True
+inda nos tempos que foron	na noit’escura dos tempos	1	3	1	3	True
+perdidos, cicais brilaron	con luminosos refrexos	1	3	1	3	True
+na noit’escura dos tempos	perdidos, cicais brilaron	0	2	0	2	True
+os femeniles talentos;	¿quén foi Minerva ? decí,	2	4	2	4	True
+¿quén foi Minerva ? decí,	¿porqu’as cencias se puxeron	2	4	2	4	True
+con luminosos refrexos	coma soles esprendentes	1	3	1	3	True
+coma soles esprendentes	os femeniles talentos;	1	3	1	3	True
+¿porqu’as cencias se puxeron	debaixo do seu amparo	0	2	1	3	False
+debaixo do seu amparo	e lle queimaron incenso?	2	4	2	4	True
+¿Quén foron as nov’irmás	que tiveron tantos tempros,	2	4	1	3	False
+e lle queimaron incenso?	¿Quén foron as nov’irmás	3	5	3	5	True
+cicais que fose o disprecio;	¿d’ónde sacaron qu’as almas	2	4	2	4	True
+¿d’ónde sacaron qu’as almas	teñen com’os corpos seuso?	1	3	2	4	False
+intelixencia e talento,	a millor contestaceón	2	4	1	3	False
+a millor contestaceón	cicais que fose o disprecio;	1	3	2	4	False
+teñen com’os corpos seuso?	Porqu’as probes das mulleres	3	5	3	5	True
+Porqu’as probes das mulleres	nunca tiveron enseño	1	3	1	3	True
+Os caixóns, foles, e huchas	Onde gardo as vituallas;	2	4	1	3	False
+Onde gardo as vituallas;	¡Asta os óculos me furtan...	2	4	2	4	True
+Por ver que levas camiño	De chegar logo a ser santa;	0	2	1	3	False
+De chegar logo a ser santa;	Así te quero, Ampariño ;	2	4	2	4	True
+Muitísimo, a Dios gracias,	Por ver que levas camiño	2	4	2	4	True
+Alegreime muito, muito,	Muitísimo, a Dios gracias,	1	3	0	2	False
+Saír da misa o domingo	Con outras dúas rapazas;	1	3	1	3	True
+Con outras dúas rapazas;	Alegreime muito, muito,	2	4	2	4	True
+¡Condenados, si cegaran!...	EOT	3	5	3	5	True
+De saia nova, mui maja,	Saír da misa o domingo	1	3	2	4	False
+E que reces unhas cantas	Salves á Nostra Señora,	0	2	1	3	False
+De librarme destes demos	De ratos, que me esfuracan	1	3	0	2	False
+¡Asta os óculos me furtan...	¡Condenados, si cegaran!...	2	4	2	4	True
+Estas letras mal formadas	Escritas cun garabullo	2	4	1	3	False
+Escritas cun garabullo	Ás túas mansiñas brancas;	1	3	1	3	True
+Ás túas mansiñas brancas;	Van mui mal, tortas e coxas,	3	5	2	4	False
+Van mui mal, tortas e coxas,	Por faltarme as antiparras,	2	4	2	4	True
+Por faltarme as antiparras,	Que mas furtaron os ratos	2	4	2	4	True
+Que mas furtaron os ratos	Da hucha, qu’está furada;	1	3	2	4	False
+Da hucha, qu’está furada;	Pero ti que xa les ben,	2	4	2	4	True
+De ratos, que me esfuracan	Os caixóns, foles, e huchas	1	3	1	3	True
+Como estou coa vendima	Non fun inda á túa casa,	2	4	2	4	True
+E escrebes moi boas pranas,	Con tal que entendas a solfa	2	4	2	4	True
+Pero ti que xa les ben,	E escrebes moi boas pranas,	2	4	2	4	True
+Disimularás as faltas;	Como estou coa vendima	2	4	2	4	True
+Con tal que entendas a solfa	Disimularás as faltas;	2	4	1	3	False
+Pero preguntei por ti	Á filla da tía Pancha ,	1	3	0	2	False
+Á filla da tía Pancha ,	E dixome que te vira	2	4	2	4	True
+E dixome que te vira	De saia nova, mui maja,	1	3	0	2	False
+Folgareime cheguen presto	Estas letras mal formadas	1	3	1	3	True
+Non fun inda á túa casa,	Pero preguntei por ti	2	4	2	4	True
+Así te quero, Ampariño ;	E que reces unhas cantas	3	5	2	4	False
+Para que me faga a gracia	De librarme destes demos	0	2	2	4	False
+Salves á Nostra Señora,	Para que me faga a gracia	2	4	2	4	True
+dónde té-lo pensamento.	EOT	3	5	3	5	True
+en Xallas é maián.	Xacobiño de Fontán ,	3	5	3	5	True
+O cantar bergantiñán,	o cantar de Bergantiños	0	2	0	2	True
+o cantar de Bergantiños	en Xallas é maián.	1	3	1	3	True
+Xacobiño de Fontán ,	quen che cobizá-la morte	3	5	2	4	False
+quen che cobizá-la morte	veñall’a súa, mañán.	2	4	2	4	True
+veñall’a súa, mañán.	Tomasiña do Gamallo ,	3	5	3	5	True
+Tomasiña do Gamallo ,	se non me caso contigo	3	5	2	4	False
+xoguei contigo e perdín:	non quero máis do teu naipe.	2	4	2	4	True
+Adiós, meu diamante,	xoguei contigo e perdín:	3	5	1	3	False
+nunca me verás casado.	Adiós, meu diamante,	3	5	3	5	True
+se non me caso contigo	nunca me verás casado.	2	4	2	4	True
+era do pai do avó.	Manöeliño do vento,	3	5	3	5	True
+sombreiro que o noivo leva	era do pai do avó.	2	4	1	3	False
+Manöeliño do vento,	quen me dera a min saber	3	5	2	4	False
+quen me dera a min saber	dónde té-lo pensamento.	2	4	2	4	True
+Tamén o gardar é bo!	sombreiro que o noivo leva	3	5	3	5	True
+non quero máis do teu naipe.	Tamén o gardar é bo!	3	5	3	5	True
+—¡Ay! quen fora riquiño un solo dia!	EOT	3	5	3	5	True
+Por eso antre suspiros repitia	—¡Ay! quen fora riquiño un solo dia!	2	4	2	4	True
+Naide á festa do porco ó convidaba	Qu' era probe Vidal y era olvidado	2	4	2	4	True
+De negra soledade acompañado:	Naide á festa do porco ó convidaba	2	4	2	4	True
+Y á presença d' un probe ali estorbaba	Por eso antre suspiros repitia	2	4	1	3	False
+Qu' era probe Vidal y era olvidado	Y á presença d' un probe ali estorbaba	2	4	2	4	True
+Qu' era todo nubrado e tristesiña.	Nas frias pedras do seu lar sentado	3	5	3	5	True
+Nin porco, nin mondongo, nin risiña,	Qu' era todo nubrado e tristesiña.	2	4	2	4	True
+Solo na chouza de Vidal n' habia	Nin porco, nin mondongo, nin risiña,	1	3	1	3	True
+Mais por que lle sirvise de tormento	Solo na chouza de Vidal n' habia	2	4	1	3	False
+Por qu' era á sobriedá santa e saudabe	Segun á xente de poder decia	2	4	2	4	True
+Segun á xente de poder decia	Anqu' ela ben folgaba e ben comia.	2	4	2	4	True
+Tan vareo movemento contempraba	De negra soledade acompañado:	1	3	1	3	True
+Nas frias pedras do seu lar sentado	Tan vareo movemento contempraba	2	4	2	4	True
+Y ô compango Vidal nunca probaba	Por qu' era á sobriedá santa e saudabe	2	4	2	4	True
+Dos que dín—Nunca dés do que ben sabe.—	Y ô compango Vidal nunca probaba	3	5	2	4	False
+E refrans sabios con afan buscaba	Dos que dín—Nunca dés do que ben sabe.—	2	4	2	4	True
+Con parsimonia concençuda e grave,	E refrans sabios con afan buscaba	2	4	2	4	True
+Olendo á cocho pó los aires iña!	¡Qu' arremangar d'as nenas mondongueiras!	3	5	3	5	True
+¡Qu' alegre fumo antr' olmos e figueiras	Olendo á cocho pó los aires iña!	2	4	2	4	True
+O despertar da fresca mañanciña !...	¡Qu' alegre fumo antr' olmos e figueiras	3	5	3	5	True
+¡Qu' amabre chamuscar nas limpas eiras	O despertar da fresca mañanciña !...	1	3	0	2	False
+Sempre por dicha prá Vidal habia	Caldo e mais pan nalgún lariño alleo,	1	3	1	3	True
+Comer dempois berciñas e pan duro.	Tal conta á xente corda se botaba	3	5	3	5	True
+Traballo lle custara á bon seguro	Comer dempois berciñas e pan duro.	2	4	1	3	False
+Que fora un mal matarlle outro deseo.	Que si á cousas mellores s' afacia	3	5	3	5	True
+Que si á cousas mellores s' afacia	Y outro vareo comer y outro recreo,	2	4	1	3	False
+Y outro vareo comer y outro recreo,	Traballo lle custara á bon seguro	2	4	2	4	True
+Anqu' ela ben folgaba e ben comia.	Cando d'os porcos á matanza viña	3	5	3	5	True
+Cando d'os porcos á matanza viña	¡Qu' amabre chamuscar nas limpas eiras	2	4	2	4	True
+¡Que rica e que ben feita frixolada!	Fígado con cebola ben frixida	3	5	3	5	True
+Y aló no lar, ¡que fogo! que larada!	¡Que rica e que ben feita frixolada!	3	5	3	5	True
+¡Qu' ir e vir dend' o banco hastr' a cociña!	Y aló no lar, ¡que fogo! que larada!	3	5	3	5	True
+¡Qu' arremangar d'as nenas mondongueiras!	¡Qu' ir e vir dend' o banco hastr' a cociña!	3	5	3	5	True
+Fígado con cebola ben frixida	Y un-ha folliña de laurel cheirosa,	1	3	1	3	True
+Y un-ha folliña de laurel cheirosa,	Qu' inda á un morto ben morto dera vida	2	4	2	4	True
+Qu' inda á un morto ben morto dera vida	De tan rica, tan tenra, e tan sabrosa:	1	3	0	2	False
+De tan rica, tan tenra, e tan sabrosa:	Raxo en sorsa c' un cheiro que convida,	2	4	2	4	True
+A que fagan morcillas convidando.	Cuadro tan agradabr' e farturento	3	5	3	5	True
+En fregada caldeira rebotando	A que fagan morcillas convidando.	2	4	2	4	True
+Y á sangre d'as morcillas sustanciosa	En fregada caldeira rebotando	1	3	1	3	True
+Raxo en sorsa c' un cheiro que convida,	Y á sangre d'as morcillas sustanciosa	2	4	2	4	True
+Que suceso tan grande ó requeria.	Mais por que lle sirvise de tormento	3	5	3	5	True
+Con garular, e risa, e gran contento,	Que suceso tan grande ó requeria.	2	4	2	4	True
+Por tod' á vecindá se repetia	Con garular, e risa, e gran contento,	1	3	1	3	True
+Cuadro tan agradabr' e farturento	Por tod' á vecindá se repetia	1	3	2	4	False
+En jamás ó infeliz decir poidera	—Esto que teño é meu!—qu' á sorte dura	2	4	1	3	False
+—Esto que teño é meu!—qu' á sorte dura	N' inda por conceder lle concedera	1	3	3	5	False
+N' inda por conceder lle concedera	Un pouco de querer ou de ternura,	1	3	1	3	True
+O que por probe neste mundo pasa.	En jamás ó infeliz decir poidera	3	5	3	5	True
+Que dan de porta en porta ô qu' é perdido	Qu' asi lle din con bulra non escasa	2	4	2	4	True
+Qu' asi lle din con bulra non escasa	O que por probe neste mundo pasa.	2	4	2	4	True
+Tiña ó sustento escaso e mal seguro	Que dan de porta en porta ô qu' é perdido	2	4	2	4	True
+Naide na terra se topou tan solo	De canto en polvo terrenal se viste	2	4	2	4	True
+De canto en polvo terrenal se viste	Inda correndo un polo y outro polo,	2	4	2	4	True
+Inda correndo un polo y outro polo,	Qu' era prob' e dorido antr' os doridos	2	4	2	4	True
+Qu' era prob' e dorido antr' os doridos	E afrixido antr' os tristes afrixidos.	2	4	1	3	False
+E afrixido antr' os tristes afrixidos.	Tiña por casa un cortelliño escuro	3	5	3	5	True
+Tiña por casa un cortelliño escuro	Tiña por leito ó chan humedecido	2	4	2	4	True
+Tiña por leito ó chan humedecido	Por cubirtor á neve e vento duro	2	4	2	4	True
+Por cubirtor á neve e vento duro	Qu' entraba pó las fendas arresido.	2	4	2	4	True
+Qu' entraba pó las fendas arresido.	Tiña ó sustento escaso e mal seguro	3	5	3	5	True
+Que se chamou Vidal ó sin ventura.	Orfo ende que nacera, á sorte triste	3	5	3	5	True
+C'o á negra soledá, qu' ô probe asiste;	Naide na terra se topou tan solo	2	4	2	4	True
+Déralle por herencia ó desconsolo,	C'o á negra soledá, qu' ô probe asiste;	1	3	2	4	False
+Orfo ende que nacera, á sorte triste	Déralle por herencia ó desconsolo,	1	3	1	3	True
+O seu peito fortísimo oprimindo	Nó mais que á desdichada criatura	2	4	1	3	False
+Nó mais que á desdichada criatura	Que se chamou Vidal ó sin ventura.	2	4	2	4	True
+Caldo e mais pan nalgún lariño alleo,	Y á mais á caridá non s' estendia	2	4	2	4	True
+Tal conta á xente corda se botaba	Con parsimonia concençuda e grave,	1	3	1	3	True
+Y á entradiña da porta non traspasan.	Sempre por dicha prá Vidal habia	3	5	3	5	True
+Groria, dicha, e querer correndo pasan	Y á entradiña da porta non traspasan.	2	4	2	4	True
+Pobreza, e soledad' e desventura,	Groria, dicha, e querer correndo pasan	2	4	0	2	False
+Nin un pouco d' amor, que donde houbera	Pobreza, e soledad' e desventura,	1	3	1	3	True
+Un pouco de querer ou de ternura,	Nin un pouco d' amor, que donde houbera	1	3	2	4	False
+Y á mais á caridá non s' estendia	Que fora un mal matarlle outro deseo.	2	4	2	4	True
+No seyo d' as rosiñas se dormia	E cal dempois toliño e rebuldeiro	2	4	2	4	True
+E cal dempois toliño e rebuldeiro	Pó lo espaço inmensisimo subia,	1	3	1	3	True
+Mentras no lar o pote sarpullente	C' as ricas berzas á cachon fervia.	1	3	1	3	True
+D' os campos ás chousiñas se volvia	Mentras no lar o pote sarpullente	2	4	1	3	False
+Pasiño á paso á traballada xente	D' os campos ás chousiñas se volvia	1	3	1	3	True
+Y aire, rio, e floriñas axitaba:	Pasiño á paso á traballada xente	2	4	2	4	True
+Con pasiño lixeiro s' achegaba	Y aire, rio, e floriñas axitaba:	2	4	1	3	False
+De arulos misteriosos impregnado	Con pasiño lixeiro s' achegaba	1	3	1	3	True
+C' as ricas berzas á cachon fervia.	As fabas y as balocas xuntamente	3	5	3	5	True
+As fabas y as balocas xuntamente	Có touciño sabroso nel se via	0	2	1	3	False
+Có abó, qu' á longa historia contar sabe.	O rosario da Virxe proveitoso	3	5	3	5	True
+O rosario da Virxe proveitoso	Logo rezaban con asento grave	1	3	2	4	False
+Có touciño sabroso nel se via	En compañ' amigabre e farturenta	1	3	2	4	False
+En compañ' amigabre e farturenta	Qu' alegra, que convida e que sustenta.	2	4	2	4	True
+Qu' alegra, que convida e que sustenta.	Dempois da frugal cea, ô cariñoso	3	5	3	5	True
+Dempois da frugal cea, ô cariñoso	Resplandor do luar claro e soave	0	2	1	3	False
+Resplandor do luar claro e soave	Iban gozar ô enxido de reposo	1	3	1	3	True
+Iban gozar ô enxido de reposo	Có abó, qu' á longa historia contar sabe.	1	3	2	4	False
+Nin oubo ali á soberba qu' envenena,	Nin vano goce, nin fatal tormento,	2	4	2	4	True
+Tod' era craro azul no firmamento,	Nin oubo ali á soberba qu' envenena,	2	4	2	4	True
+Tod' era paz e amor, y augua serena,	Tod' era craro azul no firmamento,	2	4	2	4	True
+Esperando ó folgor do novo dia.	Tod' era paz e amor, y augua serena,	3	5	3	5	True
+Y alma e corpo tranquilo se dormia	Esperando ó folgor do novo dia.	2	4	2	4	True
+Logo rezaban con asento grave	Y alma e corpo tranquilo se dormia	2	4	2	4	True
+Nin vano goce, nin fatal tormento,	Nin louco rebuldar, nin fonda pena,	2	4	1	3	False
+Nin louco rebuldar, nin fonda pena,	Nin baixo aborrecido pensamento	2	4	2	4	True
+Y un qu' afroxa de mais y outro qu' estira	Foranse acomodando e repartindo,	2	4	2	4	True
+Qu' uns ben y outros non mal foran vivindo,	Y un qu' afroxa de mais y outro qu' estira	2	4	2	4	True
+Naide naquel lugar probe se vira	Qu' uns ben y outros non mal foran vivindo,	2	4	2	4	True
+Pois doce e mainamente se folgaba.	Naide naquel lugar probe se vira	3	5	3	5	True
+Vidiña tan risoña atormentaba,	Pois doce e mainamente se folgaba.	2	4	2	4	True
+Nin baixo aborrecido pensamento	Vidiña tan risoña atormentaba,	2	4	1	3	False
+Foranse acomodando e repartindo,	Ningun da negra fame á man sentira	2	4	2	4	True
+Ningun da negra fame á man sentira	O seu peito fortísimo oprimindo	1	3	1	3	True
+Veiga frorida e prado deleitoso	Qu' á os campiños do Eden s' acomparara,	2	4	2	4	True
+Qu' á luz do sol na terr' alumeara,	Veiga frorida e prado deleitoso	2	4	1	3	False
+Aló no currunchiño mais hermoso	Qu' á luz do sol na terr' alumeara,	2	4	1	3	False
+Qu' á os campiños do Eden s' acomparara,	Aló ond' ó Sar soberbo e caudaloso	2	4	2	4	True
+Aló ond' ó Sar soberbo e caudaloso	Parece que se dorme e que se para	2	4	2	4	True
+Santa paz sin remorso nin saudades.	Horas que van mainiñas camiñando,	3	5	3	5	True
+E como da seran ó alento frio	De arulos misteriosos impregnado	0	2	1	3	False
+Cal viaxeiro sedento e fatigado,	E como da seran ó alento frio	2	4	2	4	True
+Pousaban calorosos e sin brio	Cal viaxeiro sedento e fatigado,	2	4	2	4	True
+Brisas, aires, pradiños e arborado	Pousaban calorosos e sin brio	1	3	1	3	True
+E como ô mediodia, fast' o rio	Brisas, aires, pradiños e arborado	2	4	1	3	False
+Qu' en trubias ondas á subir s' atreve:	E como ô mediodia, fast' o rio	2	4	2	4	True
+Nas aliñas levand' ó fumo leve	Qu' en trubias ondas á subir s' atreve:	2	4	1	3	False
+Por enriba d' as chouzas rebulia	Nas aliñas levand' ó fumo leve	1	3	1	3	True
+E volvendo á baixar murmuradeiro	Por enriba d' as chouzas rebulia	2	4	2	4	True
+Pó lo espaço inmensisimo subia,	E volvendo á baixar murmuradeiro	2	4	2	4	True
+Nin brillo d' os honores fementido	Foran trubar tan doces soledades,	1	3	1	3	True
+Nunca da louca socied' as vaidades	Nin brillo d' os honores fementido	2	4	1	3	False
+Nunca ó rumor do mundo corrompido	Nunca da louca socied' as vaidades	2	4	1	3	False
+Iban có gando as feitas aldeanas.	Nunca ó rumor do mundo corrompido	3	5	3	5	True
+Que frescas, que polidas, que galanas,	Iban có gando as feitas aldeanas.	1	3	2	4	False
+Ir e vir dos cabirtos xuntadiños,	Que frescas, que polidas, que galanas,	2	4	2	4	True
+Ceo azul, sol d' amor, campo frorido,	Santa paz sin remorso nin saudades.	1	3	0	2	False
+Foran trubar tan doces soledades,	Ceo azul, sol d' amor, campo frorido,	1	3	0	2	False
+Que libre respirar... que placenteiro.	Ir e vir dos cabirtos xuntadiños,	3	5	3	5	True
+Douraba fontes, lagos e campiños.	Que libre respirar... que placenteiro.	3	5	3	5	True
+Parece que se dorme e que se para	(Tan maino corr' antre á robreda escura)	2	4	2	4	True
+(Tan maino corr' antre á robreda escura)	Ali naceu Vidal ó sin ventura	2	4	3	5	False
+Ali naceu Vidal ó sin ventura	Que reposo! que luz!... que garruleiro	2	4	1	3	False
+Que reposo! que luz!... que garruleiro	Brando cantar d' os vareos paxariños	0	2	3	5	False
+Brando cantar d' os vareos paxariños	Cand' ó salir do sol pó lo quinteiro	2	4	1	3	False
+Cand' ó salir do sol pó lo quinteiro	Douraba fontes, lagos e campiños.	2	4	1	3	False
+Horas que van mainiñas camiñando,	Tal alí tempo e vida iban pasando.	2	4	2	4	True
+Tal alí tempo e vida iban pasando.	Como ó ventiño da mañan pirmeiro	3	5	3	5	True
+Como ó ventiño da mañan pirmeiro	No seyo d' as rosiñas se dormia	1	3	2	4	False
+Disnos que dende a Corte de Galicia	iráste pra Bos Aires , Antonciño :	1	3	1	3	True
+puxoseme a chorar com’unha nena.	Eu, anque non chorei, pois nunca tiven	3	5	3	5	True
+e de maneira tal acongoxado,	que por un pouco... ¿e porque non decí-lo?	2	4	2	4	True
+que por un pouco... ¿e porque non decí-lo?	non rompín a chorar esconsolado.	3	5	3	5	True
+sentínme malancónico, intranquilo,	e de maneira tal acongoxado,	1	3	1	3	True
+bagullas que regasen meus delores	pois son daqueles qu’afogando viven	2	4	2	4	True
+pois son daqueles qu’afogando viven	no corazón as saudades mores,	1	3	1	3	True
+no corazón as saudades mores,	sentínme malancónico, intranquilo,	2	4	2	4	True
+coa pena que colleu (que foi boa pena)	o que nunca fixera na súa vida,	2	4	2	4	True
+sabendo que che temos gran cariño.	Tanto nos disgustou, que a Margarida ,	3	5	3	5	True
+non sei como nos dás esta noticia	sabendo que che temos gran cariño.	2	4	2	4	True
+iráste pra Bos Aires , Antonciño :	non sei como nos dás esta noticia	3	5	2	4	False
+Eu, anque non chorei, pois nunca tiven	bagullas que regasen meus delores	1	3	2	4	False
+non rompín a chorar esconsolado.	EOT	3	5	3	5	True
+o que nunca fixera na súa vida,	puxoseme a chorar com’unha nena.	2	4	2	4	True
+Tanto nos disgustou, que a Margarida ,	coa pena que colleu (que foi boa pena)	1	3	2	4	False
+Cal Euro repentino na espesura	Do silvestre arboredo subiando,	0	2	0	2	True
+De tanta nave que sobre el se aferra	E alzando a voz e con falar aceso	2	4	2	4	True
+E alzando a voz e con falar aceso	De tanta ira tremulento berra:	1	3	1	3	True
+De tanta ira tremulento berra:	«─¿De qué mostros estranos son opreso	2	4	2	4	True
+«─¿De qué mostros estranos son opreso	Que con hórrido estrondo en son de guerra	2	4	2	4	True
+E que de gran poder tanto alardeas;	Garda garda que o Xove noso irado	2	4	2	4	True
+Garda garda que o Xove noso irado	Non che teña un castigo reservado!	1	3	1	3	True
+Non che teña un castigo reservado!	EOT	3	5	3	5	True
+¡ Albión Albión a cubizosa	Cántos males a todos acarreas	2	4	1	3	False
+Do silvestre arboredo subiando,	Que todo racha con braveza dura	2	4	2	4	True
+Que todo racha con braveza dura	E o que atopa por diante vai levando,	2	4	2	4	True
+E o que atopa por diante vai levando,	As campinas enchendo de paúra,	2	4	2	4	True
+As campinas enchendo de paúra,	O lago neptunino alborotando;	2	4	2	4	True
+O lago neptunino alborotando;	Así chegaron súpeto os ingleses	2	4	2	4	True
+Así chegaron súpeto os ingleses	Cando menos cuidaban os cruñeses.	2	4	1	3	False
+Cando menos cuidaban os cruñeses.	Xemiu o Orzán co tremebundo peso	3	5	3	5	True
+Xemiu o Orzán co tremebundo peso	De tanta nave que sobre el se aferra	0	2	0	2	True
+Cántos males a todos acarreas	Co esa sede tan vil e vergoñosa!	1	3	1	3	True
+Co esa sede tan vil e vergoñosa!	Ti que en guerras e roubos te recreas	3	5	3	5	True
+Ti que en guerras e roubos te recreas	Os homes revolvendo penzoñosa	2	4	2	4	True
+Os homes revolvendo penzoñosa	E que de gran poder tanto alardeas;	2	4	2	4	True
+Que con hórrido estrondo en son de guerra	De un novo Averno truculentos saen	2	4	1	3	False
+De un novo Averno truculentos saen	E sobre min enfurecidos caen?	2	4	2	4	True
+E sobre min enfurecidos caen?	¡ Albión Albión a cubizosa	3	5	3	5	True

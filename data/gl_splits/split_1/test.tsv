@@ -1,0 +1,506 @@
+source	line1	line2	value
+so81	cravudos, bertorellas e pateiros,	escalos, arroaces,	2.0
+so81	alfóndegas e pirlos e pescadas,	samborcas, pintarroxas, zamoriñas,	2.0
+so81	panchoces, cherlas, eixes, peix'espadas,	besugos e douradas,	2.0
+so81	besugos e douradas,	cravudos, bertorellas e pateiros,	2.0
+so81	escachos, lapas, lirios e anduriñas,	rañartes, congros, chocos e carneiros,	2.0
+so81	ameixas e fanecas	escachos, lapas, lirios e anduriñas,	2.0
+so81	xarretas, sollas, brecas,	ameixas e fanecas	2.0
+so81	rañartes, congros, chocos e carneiros,	panchoces, cherlas, eixes, peix'espadas,	2.0
+so81	centolas, bois, atúns, e barallocas,	sabenlas, pintos, lorchas e zancados,	2.0
+so81	praguetas e xurelos e sardiñas,	centolas, bois, atúns, e barallocas,	2.0
+so81	bonitos, lirpas, mendos, cabaliños,	EOT	5.0
+so81	sabenlas, pintos, lorchas e zancados,	bonitos, lirpas, mendos, cabaliños,	2.0
+so81	eiroas, robalizas e basocas,	praguetas e xurelos e sardiñas,	2.0
+so81	escalos, arroaces,	eiroas, robalizas e basocas,	2.0
+so81	samborcas, pintarroxas, zamoriñas,	xarretas, sollas, brecas,	2.0
+22	—Tod’está negro, as somhras envolven á vereda,	E nin o ceu ten ollos, nin o pinar ten lengua.	4.0
+22	Me sai cal sai d’o mare, ô cabo un corpo morto.	¡Houbera, e que saira!... mais non, déntro te levo;	5.0
+22	E nin o ceu ten ollos, nin o pinar ten lengua.	¡Vamos! D’o que hay oculto,¿quen midéu as fonduras?	5.0
+22	¡Vamos! D’o que hay oculto,¿quen midéu as fonduras?	¡Alma n’habrá que sepa!... ¡ven!... á noit’está escura.	5.0
+22	¡Alma n’habrá que sepa!... ¡ven!... á noit’está escura.	—¿Escura?...mais relumbra non sei que luz traidora...	5.0
+22	—¿Escura?...mais relumbra non sei que luz traidora...	—E un-ha estrela que brila, n’as auguas bulidoras.	5.0
+22	—E un-ha estrela que brila, n’as auguas bulidoras.	—¿E non oyes que runxe algo ond’aquel herbal?	5.0
+22	—¿E non oyes que runxe algo ond’aquel herbal?	—Eo vento que anda tolo, corrend’antr’á follax.	5.0
+22	—Eo vento que anda tolo, corrend’antr’á follax.	—Escoita, sinto pasos, e asoma seica un bulto...	5.0
+22	—Escoita, sinto pasos, e asoma seica un bulto...	—¡S’é un vivo, matarémolo! non fala s’é difunto.	5.0
+22	¡Houbera, e que saira!... mais non, déntro te levo;	Fantasma pavoroso d’os meus remordementos!	4.0
+22	Fantasma pavoroso d’os meus remordementos!	EOT	5.0
+22	—¡S’é un vivo, matarémolo! non fala s’é difunto.	—Mais aqui ond’este cómaro, hay un-ha cova fonda,	5.0
+22	Y é que ó que dentro levo de min, penso que ô rostro	Me sai cal sai d’o mare, ô cabo un corpo morto.	3.0
+22	Y as olladas d’os homes, n’a yalma me penetran.	Y é que ó que dentro levo de min, penso que ô rostro	5.0
+22	A luz d’o dia asómbrame, pásmame o d’as estrelas.	Y as olladas d’os homes, n’a yalma me penetran.	5.0
+22	Que xa ninguen me vexa y eu non veixa á ninguen?	A luz d’o dia asómbrame, pásmame o d’as estrelas.	5.0
+22	—Mais aqui ond’este cómaro, hay un-ha cova fonda,	Ven, e santos ou deños, que nos atopen óra.	5.0
+22	¿A donde irei conmigo? ¿donde m’esconderei?	Que xa ninguen me vexa y eu non veixa á ninguen?	5.0
+22	Ven, e santos ou deños, que nos atopen óra.	¿A donde irei conmigo? ¿donde m’esconderei?	5.0
+6	Adiós Virxe d’ Asunción,	Branca com’ un serafín	4.0
+6	Herbiñas do camposanto,	Donde meu pay s' enterrou,	4.0
+6	Adios, adios que me vou,	Herbiñas do camposanto,	4.0
+6	Fontiña do cabañar.	Adios, adios que me vou,	5.0
+6	Arboriños que prantei,	Fontiña do cabañar.	5.0
+6	Fogueiriña dó meu lár,	Arboriños que prantei,	5.0
+6	Hortiña que tanto amei,	Fogueiriña dó meu lár,	5.0
+6	Téñovos pois que deixar,	Hortiña que tanto amei,	4.0
+6	Branca com’ un serafín	Lévobos no coraçon,	5.0
+6	Xa s’ oyen lonxe, moy lonxe	As campanas do pomar,	3.0
+6	Lévobos no coraçon,	Pedídelle á Dios por min	4.0
+6	Pedídelle á Dios por min	Miña Virxe d’ Asunción.	4.0
+6	Miña Virxe d’ Asunción.	Xa s’ oyen lonxe, moy lonxe	5.0
+6	Desd' á veiriña do mar.	Non m' olvides, queridiña,	5.0
+6	Terriña que nos criou.	Adiós Virxe d’ Asunción,	5.0
+6	Herbiñas que biquey tanto,	Terriña que nos criou.	5.0
+6	Donde meu pay s' enterrou,	Herbiñas que biquey tanto,	5.0
+6	O que naceu desdichado.	Téñovos pois que deixar,	5.0
+6	A miña terra n' é miña,	Qu' hastra lle dán de prestado	4.0
+6	Qu' hastra lle dán de prestado	A veira por que camiña	3.0
+6	A veira por que camiña	O que naceu desdichado.	4.0
+6	Mais son prob' e mal pecado,	A miña terra n' é miña,	4.0
+6	Terra donde m' eu criey,	Ortiña que quero tanto,	5.0
+6	Ortiña que quero tanto,	Figueiriñas que prantey.	5.0
+6	Figueiriñas que prantey.	Prados, rios, arboredas,	5.0
+6	Prados, rios, arboredas,	Pinares que move ó vento,	5.0
+6	Pinares que move ó vento,	Paxariños piadores,	5.0
+6	Deixo, en fin, canto ben quero...	¡Que pudera non deixar!...	4.0
+6	¡Que pudera non deixar!...	Mais son prob' e mal pecado,	5.0
+6	Adios rios, adios fontes,	Adios regatos pequenos,	5.0
+6	Tantas legoas mar adentro...	¡Miña casiña! meu lar!	5.0
+6	Si morro de soidás...	Tantas legoas mar adentro...	5.0
+6	Non m' olvides, queridiña,	Si morro de soidás...	4.0
+6	¡Miña casiña! meu lar!	EOT	5.0
+6	As campanas do pomar,	Para min ¡ay! coitadiño	4.0
+6	Para min ¡ay! coitadiño	Nunca mais han de tocar.	5.0
+6	Nunca mais han de tocar.	Xa s’ oyen lonxe, mais lonxe,	5.0
+6	Xa s’ oyen lonxe, mais lonxe,	Cada balada e un dolor,	4.0
+6	Cada balada e un dolor,	Voume soyo, sin arrimo,	4.0
+6	Voume soyo, sin arrimo,	Miña terra, adiós! adiós!	4.0
+6	Miña terra, adiós! adiós!	Adios tamén, queridiña...	5.0
+6	Adios tamén, queridiña...	Adios por sempre quizais!...	5.0
+6	Adios por sempre quizais!...	Dígoch' este adios chorando	5.0
+6	Dígoch' este adios chorando	Desd' á veiriña do mar.	3.0
+6	Adios regatos pequenos,	Adios vista dos meus ollos	5.0
+6	Deixo á veiga pó lo mar,	Deixo, en fin, canto ben quero...	4.0
+6	Adios vista dos meus ollos	Non sei cando nos veremos.	5.0
+6	Non sei cando nos veremos.	Miña terra, miña terra,	5.0
+6	Miña terra, miña terra,	Terra donde m' eu criey,	5.0
+6	Dá igrexiña dó lugar.	Amoriñas d' ás silveiras	5.0
+6	Amoriñas d' ás silveiras	Qu' eu lle dab' ó meu amor,	4.0
+6	Qu' eu lle dab' ó meu amor,	Camiñiños antr' ó millo,	5.0
+6	Camiñiños antr' ó millo,	Adios para sempr' adios!	5.0
+6	Casiña dó meu contento.	Muhiño d' os castañares,	5.0
+6	Muhiño d' os castañares,	Noites craras de luar,	5.0
+6	Noites craras de luar,	Campaniñas trimbadoras	5.0
+6	Campaniñas trimbadoras	Dá igrexiña dó lugar.	2.0
+6	Paxariños piadores,	Casiña dó meu contento.	5.0
+6	Deixo á casa onde nacin,	Deixo á aldea que conoço,	4.0
+6	Adios para sempr' adios!	Adios groria! adios contento!	5.0
+6	Deixo á aldea que conoço,	Por un mundo que non vin!	4.0
+6	Deixo amigos por estraños,	Deixo á veiga pó lo mar,	4.0
+6	Por un mundo que non vin!	Deixo amigos por estraños,	5.0
+6	Adios groria! adios contento!	Deixo á casa onde nacin,	5.0
+Celso Emilio Ferreiro_Longa Noite de Pedra_Longa Noite de Pedra	[withheld]	EOT	5.0
+Celso Emilio Ferreiro_Longa Noite de Pedra_Longa Noite de Pedra	[withheld]	[withheld]	5.0
+Celso Emilio Ferreiro_Longa Noite de Pedra_Longa Noite de Pedra	[withheld]	[withheld]	3.0
+Celso Emilio Ferreiro_Longa Noite de Pedra_Longa Noite de Pedra	[withheld]	[withheld]	2.0
+Celso Emilio Ferreiro_Longa Noite de Pedra_Longa Noite de Pedra	[withheld]	[withheld]	2.0
+Celso Emilio Ferreiro_Longa Noite de Pedra_Longa Noite de Pedra	[withheld]	[withheld]	2.0
+Celso Emilio Ferreiro_Longa Noite de Pedra_Longa Noite de Pedra	[withheld]	[withheld]	3.0
+Celso Emilio Ferreiro_Longa Noite de Pedra_Longa Noite de Pedra	[withheld]	[withheld]	5.0
+Celso Emilio Ferreiro_Longa Noite de Pedra_Longa Noite de Pedra	[withheld]	[withheld]	4.0
+Celso Emilio Ferreiro_Longa Noite de Pedra_Longa Noite de Pedra	[withheld]	[withheld]	4.0
+Celso Emilio Ferreiro_Longa Noite de Pedra_Longa Noite de Pedra	[withheld]	[withheld]	3.0
+Celso Emilio Ferreiro_Longa Noite de Pedra_Longa Noite de Pedra	[withheld]	[withheld]	3.0
+Celso Emilio Ferreiro_Longa Noite de Pedra_Longa Noite de Pedra	[withheld]	[withheld]	5.0
+Celso Emilio Ferreiro_Longa Noite de Pedra_Longa Noite de Pedra	[withheld]	[withheld]	2.0
+Celso Emilio Ferreiro_Longa Noite de Pedra_Longa Noite de Pedra	[withheld]	[withheld]	2.0
+Celso Emilio Ferreiro_Longa Noite de Pedra_Longa Noite de Pedra	[withheld]	[withheld]	5.0
+Celso Emilio Ferreiro_Longa Noite de Pedra_Longa Noite de Pedra	[withheld]	[withheld]	2.0
+Celso Emilio Ferreiro_Longa Noite de Pedra_Longa Noite de Pedra	[withheld]	[withheld]	5.0
+Celso Emilio Ferreiro_Longa Noite de Pedra_Longa Noite de Pedra	[withheld]	[withheld]	2.0
+so64	e soltos e cegos?	EOT	5.0
+so64	Xa pasara o Burgo	todo o reximento	3.0
+so64	todo o reximento	cando, a retaguardia,	4.0
+so64	cando, a retaguardia,	levado era un preso	3.0
+so64	coa forza do vento;	Nubarrós arriba	4.0
+so64	volvendose o día	coa escuridá negro;	3.0
+so64	se vían no ceo	volvendose o día	4.0
+so64	magoaban os ollos	coa forza do vento;	3.0
+so64	de polvo se ergueron	magoaban os ollos	4.0
+so64	Nubarrós arriba	se vían no ceo	3.0
+so64	Non sabía o probe	que alí o seu enterro	4.0
+so64	¡disgraciado Pedro !	Non sabía o probe	5.0
+so64	cos brazos atados	¡disgraciado Pedro !	4.0
+so64	por ir derradeiro	cos brazos atados	3.0
+so64	Parez que natura	viña a poñer medo	3.0
+so64	fragoso e horrendo;	Parez que natura	4.0
+so64	oíuse un trebón	fragoso e horrendo;	2.0
+so64	tras de Montecelo	oíuse un trebón	3.0
+so64	Alá da outra banda	tras de Montecelo	3.0
+so64	se vían no medio;	Alá da outra banda	4.0
+so64	e sombras terribles	se vían no medio;	3.0
+so64	de cores verdellos,	e sombras terribles	4.0
+so64	As ágoas se puñan	de cores verdellos,	3.0
+so64	coa escuridá negro;	As ágoas se puñan	4.0
+so64	amores furiosos,	e soltos e cegos?	2.0
+so64	con paus nin con ferros,	amores furiosos,	3.0
+so64	¿Pero quén atalla	con paus nin con ferros,	3.0
+so64	cruel pensamento;	¿Pero quén atalla	4.0
+so64	por que se atallase	cruel pensamento;	3.0
+so64	viña a poñer medo	por que se atallase	4.0
+so64	naquel día mesmo;	Axiña remuíños	4.0
+so64	Axiña remuíños	de polvo se ergueron	2.0
+so64	tería a súa Rosa	naquel día mesmo;	3.0
+so64	que alí o seu enterro	tería a súa Rosa	3.0
+so64	que entraba na ponte	por ir derradeiro	3.0
+so64	levado era un preso	que entraba na ponte	4.0
+so27	con un fero melitar	que por seu xenio rabiado	4.0
+so27	Unha devota, casada	con un fero melitar	2.0
+so27	como San Inacio ... Máis	do que lle pidía... deume...	3.0
+so27	dicíalles: «Non hai santo	como San Inacio ... Máis	3.0
+so27	o marido da devota	enterrado estaba xa;	3.0
+so27	Ó cabo de tres somanas	─dun ataque pulmonar─	3.0
+so27	era máis malo que un can,	a San Inacio en novena	4.0
+so27	que por seu xenio rabiado	era máis malo que un can,	3.0
+so27	e cando amigos e amigas	o pésame ll’iban dar,	3.0
+so27	o pésame ll’iban dar,	dicíalles: «Non hai santo	4.0
+so27	i esto... só tal Santo fai».	EOT	5.0
+so27	do que lle pidía... deume...	i esto... só tal Santo fai».	4.0
+so27	enterrado estaba xa;	e cando amigos e amigas	4.0
+so27	─dun ataque pulmonar─	o marido da devota	3.0
+so27	puxo pra lle sopricar	que reformás’en seguida	4.0
+so27	a San Inacio en novena	puxo pra lle sopricar	3.0
+so27	do seu marid’o xenial;	Ó cabo de tres somanas	4.0
+so27	que reformás’en seguida	do seu marid’o xenial;	3.0
+so56	e todos caladiños san formados	car’ó camiño en sepulcral ringleira.	3.0
+so56	brancos pantasmas cunha luz accesa	e todos caladiños san formados	4.0
+so56	soben ó espazo graus de luz, que súpetos	cán espallados na compauta brétema.	3.0
+so56	da prioral axigantada eirexa	soben ó espazo graus de luz, que súpetos	3.0
+so56	Vai alta a noite. No adro silenzoso	da prioral axigantada eirexa	2.0
+so56	cán espallados na compauta brétema.	Por entr’as lousas quedas vans’erguendo	5.0
+so56	Por entr’as lousas quedas vans’erguendo	brancos pantasmas cunha luz accesa	3.0
+so56	car’ó camiño en sepulcral ringleira.	EOT	5.0
+so51	ve nas súas terras sempre traballando;	EOT	4.0
+so51	Gallegos, erpertai do abatimento	en que vos ten o sono da indifrenza,	4.0
+so51	inframado resoe en aas do vento	un «¡viva a nosa santa independenza!».	3.0
+so51	un «¡viva a nosa santa independenza!».	Mais non, é cedo pra que ben responda	5.0
+so51	o pobo a ise sagrado chamamento,	anque en vertudes e valor abonda,	4.0
+so51	Mais non, é cedo pra que ben responda	o pobo a ise sagrado chamamento,	3.0
+so51	anque en vertudes e valor abonda,	faltalle a ilustración do pensamento;	3.0
+so51	vaia esparxindo a lus polas aldeas,	e que algún xenio coa súa voz consiga	4.0
+so51	en que vos ten o sono da indifrenza,	inframado resoe en aas do vento	4.0
+so51	e que algún xenio coa súa voz consiga	moitos trunfos no campo das ideas;	3.0
+so51	diste pobo rural; non indo á escola	¿como ha de recibir a lus da cencia?	4.0
+so51	¿como ha de recibir a lus da cencia?	Sai o sol con brilantes resprandores	5.0
+so51	o monte, o val, e soutos alumando	i astra que morre ós probes labradores	4.0
+so51	Sai o sol con brilantes resprandores	o monte, o val, e soutos alumando	4.0
+so51	grande fai encarnada na concencia	diste pobo rural; non indo á escola	2.0
+so51	faltalle a ilustración do pensamento;	É necesario que unha mau amiga	4.0
+so51	O decí-lo é door, nin unha sola	grande fai encarnada na concencia	2.0
+so51	moitos trunfos no campo das ideas;	O decí-lo é door, nin unha sola	4.0
+so51	É necesario que unha mau amiga	vaia esparxindo a lus polas aldeas,	3.0
+so51	i astra que morre ós probes labradores	ve nas súas terras sempre traballando;	3.0
+so59	¡ai! solamentres vos fai	istruír as dilixencias	3.0
+so59	teño un escozor no corpo	que nin sosego me trai	4.0
+so59	o que o tén en propiedá,	decraroume procesado	4.0
+so59	porque é un alcalde de vila,	cal poucos alcaldes hai,	4.0
+so59	pra que falle o tribunal.	Eu que de leis non entendo,	5.0
+so59	o xuez municipal,	namentres foi con licencia,	4.0
+so59	Estas son cousas de trámite	polas que un tén que pasar,	4.0
+so59	polas que un tén que pasar,	pois non é quen o Xuzgado	4.0
+so59	pois non é quen o Xuzgado	en denuncias desta cras	4.0
+so59	en denuncias desta cras	pra decirlle ó denunciante,	3.0
+so59	pra decirlle ó denunciante,	vendo qu’inxurias non hai,	4.0
+so59	que nin sosego me trai	e de meterme a lexista	4.0
+so59	Sendo xuez d’istrución	o xuez municipal,	3.0
+so59	cal poucos alcaldes hai,	meteuselle nos meolos	4.0
+so59	e de meterme a lexista	cuase que antoxos me dan.	3.0
+so59	cuase que antoxos me dan.	EOT	5.0
+so59	namentres foi con licencia,	o que o tén en propiedá,	4.0
+so59	vendo qu’inxurias non hai,	que non tén lei nin dereito	4.0
+so59	que non tén lei nin dereito	en que a denuncia fundar.	4.0
+so59	en que a denuncia fundar.	Nestes casos o xuez,	5.0
+so59	cal si fose un criminal,	porque é un alcalde de vila,	4.0
+so59	decraroume procesado	cal si fose un criminal,	4.0
+so59	meteuselle nos meolos	qu’é unha inxuria dudar	4.0
+so59	pois non saín de sachar,	teño un escozor no corpo	4.0
+so59	Eu que de leis non entendo,	pois non saín de sachar,	4.0
+so59	istruír as dilixencias	pra que falle o tribunal.	4.0
+so59	Nestes casos o xuez,	¡ai! solamentres vos fai	3.0
+so59	ó pórlle a vara na man.	Estas son cousas de trámite	5.0
+so59	qu’é unha inxuria dudar	de que lle deron talento	3.0
+so59	de que lle deron talento	ó pórlle a vara na man.	4.0
+so24	probar quixesen o mesmo,	soilo lograr porbar	4.0
+so24	soilo lograr porbar	que n’humán’entendemento	4.0
+so24	os homes tontos dixeron;	pois anqu’algús qu’eran sábeos	4.0
+so24	pois anqu’algús qu’eran sábeos	probar quixesen o mesmo,	3.0
+so24	que n’humán’entendemento	todo é falibre e que poden	3.0
+so24	todo é falibre e que poden	os máis grandes teren erros;	3.0
+so24	de crarísemo talento	EOT	5.0
+so24	que tiveron tantos tempros,	e prás qu’aínda os poetas	4.0
+so24	eu non me met’a estudear	si tein húmido o cerebro,	4.0
+so24	Ós que negan á muller	intelixencia e talento,	3.0
+so24	os máis grandes teren erros;	eu non me met’a estudear	4.0
+so24	e prás qu’aínda os poetas	erguen altares no peito?	3.0
+so24	erguen altares no peito?	Mulleres foron sen duda	5.0
+so24	Mulleres foron sen duda	de crarísemo talento	3.0
+so24	si tein húmido o cerebro,	nin cal é forma millor	4.0
+so24	nin cal é forma millor	pra ter as almas asentos	4.0
+so24	nunca tiveron enseño	como os homes, qu’eran tontas,	3.0
+so24	como os homes, qu’eran tontas,	os homes tontos dixeron;	4.0
+so24	porqu’eu as causas non busco,	que soilo busco os efeutos;	4.0
+so24	pra ter as almas asentos	porqu’eu as causas non busco,	4.0
+so24	que soilo busco os efeutos;	inda nos tempos que foron	4.0
+so24	inda nos tempos que foron	na noit’escura dos tempos	3.0
+so24	perdidos, cicais brilaron	con luminosos refrexos	3.0
+so24	na noit’escura dos tempos	perdidos, cicais brilaron	2.0
+so24	os femeniles talentos;	¿quén foi Minerva ? decí,	4.0
+so24	¿quén foi Minerva ? decí,	¿porqu’as cencias se puxeron	4.0
+so24	con luminosos refrexos	coma soles esprendentes	3.0
+so24	coma soles esprendentes	os femeniles talentos;	3.0
+so24	¿porqu’as cencias se puxeron	debaixo do seu amparo	2.0
+so24	debaixo do seu amparo	e lle queimaron incenso?	4.0
+so24	¿Quén foron as nov’irmás	que tiveron tantos tempros,	4.0
+so24	e lle queimaron incenso?	¿Quén foron as nov’irmás	5.0
+so24	cicais que fose o disprecio;	¿d’ónde sacaron qu’as almas	4.0
+so24	¿d’ónde sacaron qu’as almas	teñen com’os corpos seuso?	3.0
+so24	intelixencia e talento,	a millor contestaceón	4.0
+so24	a millor contestaceón	cicais que fose o disprecio;	3.0
+so24	teñen com’os corpos seuso?	Porqu’as probes das mulleres	5.0
+so24	Porqu’as probes das mulleres	nunca tiveron enseño	3.0
+so44	Os caixóns, foles, e huchas	Onde gardo as vituallas;	4.0
+so44	Onde gardo as vituallas;	¡Asta os óculos me furtan...	4.0
+so44	Por ver que levas camiño	De chegar logo a ser santa;	2.0
+so44	De chegar logo a ser santa;	Así te quero, Ampariño ;	4.0
+so44	Muitísimo, a Dios gracias,	Por ver que levas camiño	4.0
+so44	Alegreime muito, muito,	Muitísimo, a Dios gracias,	3.0
+so44	Saír da misa o domingo	Con outras dúas rapazas;	3.0
+so44	Con outras dúas rapazas;	Alegreime muito, muito,	4.0
+so44	¡Condenados, si cegaran!...	EOT	5.0
+so44	De saia nova, mui maja,	Saír da misa o domingo	3.0
+so44	E que reces unhas cantas	Salves á Nostra Señora,	2.0
+so44	De librarme destes demos	De ratos, que me esfuracan	3.0
+so44	¡Asta os óculos me furtan...	¡Condenados, si cegaran!...	4.0
+so44	Estas letras mal formadas	Escritas cun garabullo	4.0
+so44	Escritas cun garabullo	Ás túas mansiñas brancas;	3.0
+so44	Ás túas mansiñas brancas;	Van mui mal, tortas e coxas,	5.0
+so44	Van mui mal, tortas e coxas,	Por faltarme as antiparras,	4.0
+so44	Por faltarme as antiparras,	Que mas furtaron os ratos	4.0
+so44	Que mas furtaron os ratos	Da hucha, qu’está furada;	3.0
+so44	Da hucha, qu’está furada;	Pero ti que xa les ben,	4.0
+so44	De ratos, que me esfuracan	Os caixóns, foles, e huchas	3.0
+so44	Como estou coa vendima	Non fun inda á túa casa,	4.0
+so44	E escrebes moi boas pranas,	Con tal que entendas a solfa	4.0
+so44	Pero ti que xa les ben,	E escrebes moi boas pranas,	4.0
+so44	Disimularás as faltas;	Como estou coa vendima	4.0
+so44	Con tal que entendas a solfa	Disimularás as faltas;	4.0
+so44	Pero preguntei por ti	Á filla da tía Pancha ,	3.0
+so44	Á filla da tía Pancha ,	E dixome que te vira	4.0
+so44	E dixome que te vira	De saia nova, mui maja,	3.0
+so44	Folgareime cheguen presto	Estas letras mal formadas	3.0
+so44	Non fun inda á túa casa,	Pero preguntei por ti	4.0
+so44	Así te quero, Ampariño ;	E que reces unhas cantas	5.0
+so44	Para que me faga a gracia	De librarme destes demos	2.0
+so44	Salves á Nostra Señora,	Para que me faga a gracia	4.0
+so45	dónde té-lo pensamento.	EOT	5.0
+so45	en Xallas é maián.	Xacobiño de Fontán ,	5.0
+so45	O cantar bergantiñán,	o cantar de Bergantiños	2.0
+so45	o cantar de Bergantiños	en Xallas é maián.	3.0
+so45	Xacobiño de Fontán ,	quen che cobizá-la morte	5.0
+so45	quen che cobizá-la morte	veñall’a súa, mañán.	4.0
+so45	veñall’a súa, mañán.	Tomasiña do Gamallo ,	5.0
+so45	Tomasiña do Gamallo ,	se non me caso contigo	5.0
+so45	xoguei contigo e perdín:	non quero máis do teu naipe.	4.0
+so45	Adiós, meu diamante,	xoguei contigo e perdín:	5.0
+so45	nunca me verás casado.	Adiós, meu diamante,	5.0
+so45	se non me caso contigo	nunca me verás casado.	4.0
+so45	era do pai do avó.	Manöeliño do vento,	5.0
+so45	sombreiro que o noivo leva	era do pai do avó.	4.0
+so45	Manöeliño do vento,	quen me dera a min saber	5.0
+so45	quen me dera a min saber	dónde té-lo pensamento.	4.0
+so45	Tamén o gardar é bo!	sombreiro que o noivo leva	5.0
+so45	non quero máis do teu naipe.	Tamén o gardar é bo!	5.0
+8	—¡Ay! quen fora riquiño un solo dia!	EOT	5.0
+8	Por eso antre suspiros repitia	—¡Ay! quen fora riquiño un solo dia!	4.0
+8	Naide á festa do porco ó convidaba	Qu' era probe Vidal y era olvidado	4.0
+8	De negra soledade acompañado:	Naide á festa do porco ó convidaba	4.0
+8	Y á presença d' un probe ali estorbaba	Por eso antre suspiros repitia	4.0
+8	Qu' era probe Vidal y era olvidado	Y á presença d' un probe ali estorbaba	4.0
+8	Qu' era todo nubrado e tristesiña.	Nas frias pedras do seu lar sentado	5.0
+8	Nin porco, nin mondongo, nin risiña,	Qu' era todo nubrado e tristesiña.	4.0
+8	Solo na chouza de Vidal n' habia	Nin porco, nin mondongo, nin risiña,	3.0
+8	Mais por que lle sirvise de tormento	Solo na chouza de Vidal n' habia	4.0
+8	Por qu' era á sobriedá santa e saudabe	Segun á xente de poder decia	4.0
+8	Segun á xente de poder decia	Anqu' ela ben folgaba e ben comia.	4.0
+8	Tan vareo movemento contempraba	De negra soledade acompañado:	3.0
+8	Nas frias pedras do seu lar sentado	Tan vareo movemento contempraba	4.0
+8	Y ô compango Vidal nunca probaba	Por qu' era á sobriedá santa e saudabe	4.0
+8	Dos que dín—Nunca dés do que ben sabe.—	Y ô compango Vidal nunca probaba	5.0
+8	E refrans sabios con afan buscaba	Dos que dín—Nunca dés do que ben sabe.—	4.0
+8	Con parsimonia concençuda e grave,	E refrans sabios con afan buscaba	4.0
+8	Olendo á cocho pó los aires iña!	¡Qu' arremangar d'as nenas mondongueiras!	5.0
+8	¡Qu' alegre fumo antr' olmos e figueiras	Olendo á cocho pó los aires iña!	4.0
+8	O despertar da fresca mañanciña !...	¡Qu' alegre fumo antr' olmos e figueiras	5.0
+8	¡Qu' amabre chamuscar nas limpas eiras	O despertar da fresca mañanciña !...	3.0
+8	Sempre por dicha prá Vidal habia	Caldo e mais pan nalgún lariño alleo,	3.0
+8	Comer dempois berciñas e pan duro.	Tal conta á xente corda se botaba	5.0
+8	Traballo lle custara á bon seguro	Comer dempois berciñas e pan duro.	4.0
+8	Que fora un mal matarlle outro deseo.	Que si á cousas mellores s' afacia	5.0
+8	Que si á cousas mellores s' afacia	Y outro vareo comer y outro recreo,	4.0
+8	Y outro vareo comer y outro recreo,	Traballo lle custara á bon seguro	4.0
+8	Anqu' ela ben folgaba e ben comia.	Cando d'os porcos á matanza viña	5.0
+8	Cando d'os porcos á matanza viña	¡Qu' amabre chamuscar nas limpas eiras	4.0
+8	¡Que rica e que ben feita frixolada!	Fígado con cebola ben frixida	5.0
+8	Y aló no lar, ¡que fogo! que larada!	¡Que rica e que ben feita frixolada!	5.0
+8	¡Qu' ir e vir dend' o banco hastr' a cociña!	Y aló no lar, ¡que fogo! que larada!	5.0
+8	¡Qu' arremangar d'as nenas mondongueiras!	¡Qu' ir e vir dend' o banco hastr' a cociña!	5.0
+8	Fígado con cebola ben frixida	Y un-ha folliña de laurel cheirosa,	3.0
+8	Y un-ha folliña de laurel cheirosa,	Qu' inda á un morto ben morto dera vida	4.0
+8	Qu' inda á un morto ben morto dera vida	De tan rica, tan tenra, e tan sabrosa:	3.0
+8	De tan rica, tan tenra, e tan sabrosa:	Raxo en sorsa c' un cheiro que convida,	4.0
+8	A que fagan morcillas convidando.	Cuadro tan agradabr' e farturento	5.0
+8	En fregada caldeira rebotando	A que fagan morcillas convidando.	4.0
+8	Y á sangre d'as morcillas sustanciosa	En fregada caldeira rebotando	3.0
+8	Raxo en sorsa c' un cheiro que convida,	Y á sangre d'as morcillas sustanciosa	4.0
+8	Que suceso tan grande ó requeria.	Mais por que lle sirvise de tormento	5.0
+8	Con garular, e risa, e gran contento,	Que suceso tan grande ó requeria.	4.0
+8	Por tod' á vecindá se repetia	Con garular, e risa, e gran contento,	3.0
+8	Cuadro tan agradabr' e farturento	Por tod' á vecindá se repetia	3.0
+8	En jamás ó infeliz decir poidera	—Esto que teño é meu!—qu' á sorte dura	4.0
+8	—Esto que teño é meu!—qu' á sorte dura	N' inda por conceder lle concedera	3.0
+8	N' inda por conceder lle concedera	Un pouco de querer ou de ternura,	3.0
+8	O que por probe neste mundo pasa.	En jamás ó infeliz decir poidera	5.0
+8	Que dan de porta en porta ô qu' é perdido	Qu' asi lle din con bulra non escasa	4.0
+8	Qu' asi lle din con bulra non escasa	O que por probe neste mundo pasa.	4.0
+8	Tiña ó sustento escaso e mal seguro	Que dan de porta en porta ô qu' é perdido	4.0
+8	Naide na terra se topou tan solo	De canto en polvo terrenal se viste	4.0
+8	De canto en polvo terrenal se viste	Inda correndo un polo y outro polo,	4.0
+8	Inda correndo un polo y outro polo,	Qu' era prob' e dorido antr' os doridos	4.0
+8	Qu' era prob' e dorido antr' os doridos	E afrixido antr' os tristes afrixidos.	4.0
+8	E afrixido antr' os tristes afrixidos.	Tiña por casa un cortelliño escuro	5.0
+8	Tiña por casa un cortelliño escuro	Tiña por leito ó chan humedecido	4.0
+8	Tiña por leito ó chan humedecido	Por cubirtor á neve e vento duro	4.0
+8	Por cubirtor á neve e vento duro	Qu' entraba pó las fendas arresido.	4.0
+8	Qu' entraba pó las fendas arresido.	Tiña ó sustento escaso e mal seguro	5.0
+8	Que se chamou Vidal ó sin ventura.	Orfo ende que nacera, á sorte triste	5.0
+8	C'o á negra soledá, qu' ô probe asiste;	Naide na terra se topou tan solo	4.0
+8	Déralle por herencia ó desconsolo,	C'o á negra soledá, qu' ô probe asiste;	3.0
+8	Orfo ende que nacera, á sorte triste	Déralle por herencia ó desconsolo,	3.0
+8	O seu peito fortísimo oprimindo	Nó mais que á desdichada criatura	4.0
+8	Nó mais que á desdichada criatura	Que se chamou Vidal ó sin ventura.	4.0
+8	Caldo e mais pan nalgún lariño alleo,	Y á mais á caridá non s' estendia	4.0
+8	Tal conta á xente corda se botaba	Con parsimonia concençuda e grave,	3.0
+8	Y á entradiña da porta non traspasan.	Sempre por dicha prá Vidal habia	5.0
+8	Groria, dicha, e querer correndo pasan	Y á entradiña da porta non traspasan.	4.0
+8	Pobreza, e soledad' e desventura,	Groria, dicha, e querer correndo pasan	4.0
+8	Nin un pouco d' amor, que donde houbera	Pobreza, e soledad' e desventura,	3.0
+8	Un pouco de querer ou de ternura,	Nin un pouco d' amor, que donde houbera	3.0
+8	Y á mais á caridá non s' estendia	Que fora un mal matarlle outro deseo.	4.0
+8	No seyo d' as rosiñas se dormia	E cal dempois toliño e rebuldeiro	4.0
+8	E cal dempois toliño e rebuldeiro	Pó lo espaço inmensisimo subia,	3.0
+8	Mentras no lar o pote sarpullente	C' as ricas berzas á cachon fervia.	3.0
+8	D' os campos ás chousiñas se volvia	Mentras no lar o pote sarpullente	4.0
+8	Pasiño á paso á traballada xente	D' os campos ás chousiñas se volvia	3.0
+8	Y aire, rio, e floriñas axitaba:	Pasiño á paso á traballada xente	4.0
+8	Con pasiño lixeiro s' achegaba	Y aire, rio, e floriñas axitaba:	4.0
+8	De arulos misteriosos impregnado	Con pasiño lixeiro s' achegaba	3.0
+8	C' as ricas berzas á cachon fervia.	As fabas y as balocas xuntamente	5.0
+8	As fabas y as balocas xuntamente	Có touciño sabroso nel se via	2.0
+8	Có abó, qu' á longa historia contar sabe.	O rosario da Virxe proveitoso	5.0
+8	O rosario da Virxe proveitoso	Logo rezaban con asento grave	3.0
+8	Có touciño sabroso nel se via	En compañ' amigabre e farturenta	3.0
+8	En compañ' amigabre e farturenta	Qu' alegra, que convida e que sustenta.	4.0
+8	Qu' alegra, que convida e que sustenta.	Dempois da frugal cea, ô cariñoso	5.0
+8	Dempois da frugal cea, ô cariñoso	Resplandor do luar claro e soave	2.0
+8	Resplandor do luar claro e soave	Iban gozar ô enxido de reposo	3.0
+8	Iban gozar ô enxido de reposo	Có abó, qu' á longa historia contar sabe.	3.0
+8	Nin oubo ali á soberba qu' envenena,	Nin vano goce, nin fatal tormento,	4.0
+8	Tod' era craro azul no firmamento,	Nin oubo ali á soberba qu' envenena,	4.0
+8	Tod' era paz e amor, y augua serena,	Tod' era craro azul no firmamento,	4.0
+8	Esperando ó folgor do novo dia.	Tod' era paz e amor, y augua serena,	5.0
+8	Y alma e corpo tranquilo se dormia	Esperando ó folgor do novo dia.	4.0
+8	Logo rezaban con asento grave	Y alma e corpo tranquilo se dormia	4.0
+8	Nin vano goce, nin fatal tormento,	Nin louco rebuldar, nin fonda pena,	4.0
+8	Nin louco rebuldar, nin fonda pena,	Nin baixo aborrecido pensamento	4.0
+8	Y un qu' afroxa de mais y outro qu' estira	Foranse acomodando e repartindo,	4.0
+8	Qu' uns ben y outros non mal foran vivindo,	Y un qu' afroxa de mais y outro qu' estira	4.0
+8	Naide naquel lugar probe se vira	Qu' uns ben y outros non mal foran vivindo,	4.0
+8	Pois doce e mainamente se folgaba.	Naide naquel lugar probe se vira	5.0
+8	Vidiña tan risoña atormentaba,	Pois doce e mainamente se folgaba.	4.0
+8	Nin baixo aborrecido pensamento	Vidiña tan risoña atormentaba,	4.0
+8	Foranse acomodando e repartindo,	Ningun da negra fame á man sentira	4.0
+8	Ningun da negra fame á man sentira	O seu peito fortísimo oprimindo	3.0
+8	Veiga frorida e prado deleitoso	Qu' á os campiños do Eden s' acomparara,	4.0
+8	Qu' á luz do sol na terr' alumeara,	Veiga frorida e prado deleitoso	4.0
+8	Aló no currunchiño mais hermoso	Qu' á luz do sol na terr' alumeara,	4.0
+8	Qu' á os campiños do Eden s' acomparara,	Aló ond' ó Sar soberbo e caudaloso	4.0
+8	Aló ond' ó Sar soberbo e caudaloso	Parece que se dorme e que se para	4.0
+8	Santa paz sin remorso nin saudades.	Horas que van mainiñas camiñando,	5.0
+8	E como da seran ó alento frio	De arulos misteriosos impregnado	2.0
+8	Cal viaxeiro sedento e fatigado,	E como da seran ó alento frio	4.0
+8	Pousaban calorosos e sin brio	Cal viaxeiro sedento e fatigado,	4.0
+8	Brisas, aires, pradiños e arborado	Pousaban calorosos e sin brio	3.0
+8	E como ô mediodia, fast' o rio	Brisas, aires, pradiños e arborado	4.0
+8	Qu' en trubias ondas á subir s' atreve:	E como ô mediodia, fast' o rio	4.0
+8	Nas aliñas levand' ó fumo leve	Qu' en trubias ondas á subir s' atreve:	4.0
+8	Por enriba d' as chouzas rebulia	Nas aliñas levand' ó fumo leve	3.0
+8	E volvendo á baixar murmuradeiro	Por enriba d' as chouzas rebulia	4.0
+8	Pó lo espaço inmensisimo subia,	E volvendo á baixar murmuradeiro	4.0
+8	Nin brillo d' os honores fementido	Foran trubar tan doces soledades,	3.0
+8	Nunca da louca socied' as vaidades	Nin brillo d' os honores fementido	4.0
+8	Nunca ó rumor do mundo corrompido	Nunca da louca socied' as vaidades	4.0
+8	Iban có gando as feitas aldeanas.	Nunca ó rumor do mundo corrompido	5.0
+8	Que frescas, que polidas, que galanas,	Iban có gando as feitas aldeanas.	3.0
+8	Ir e vir dos cabirtos xuntadiños,	Que frescas, que polidas, que galanas,	4.0
+8	Ceo azul, sol d' amor, campo frorido,	Santa paz sin remorso nin saudades.	3.0
+8	Foran trubar tan doces soledades,	Ceo azul, sol d' amor, campo frorido,	3.0
+8	Que libre respirar... que placenteiro.	Ir e vir dos cabirtos xuntadiños,	5.0
+8	Douraba fontes, lagos e campiños.	Que libre respirar... que placenteiro.	5.0
+8	Parece que se dorme e que se para	(Tan maino corr' antre á robreda escura)	4.0
+8	(Tan maino corr' antre á robreda escura)	Ali naceu Vidal ó sin ventura	4.0
+8	Ali naceu Vidal ó sin ventura	Que reposo! que luz!... que garruleiro	4.0
+8	Que reposo! que luz!... que garruleiro	Brando cantar d' os vareos paxariños	2.0
+8	Brando cantar d' os vareos paxariños	Cand' ó salir do sol pó lo quinteiro	4.0
+8	Cand' ó salir do sol pó lo quinteiro	Douraba fontes, lagos e campiños.	4.0
+8	Horas que van mainiñas camiñando,	Tal alí tempo e vida iban pasando.	4.0
+8	Tal alí tempo e vida iban pasando.	Como ó ventiño da mañan pirmeiro	5.0
+8	Como ó ventiño da mañan pirmeiro	No seyo d' as rosiñas se dormia	3.0
+so53	Disnos que dende a Corte de Galicia	iráste pra Bos Aires , Antonciño :	3.0
+so53	puxoseme a chorar com’unha nena.	Eu, anque non chorei, pois nunca tiven	5.0
+so53	e de maneira tal acongoxado,	que por un pouco... ¿e porque non decí-lo?	4.0
+so53	que por un pouco... ¿e porque non decí-lo?	non rompín a chorar esconsolado.	5.0
+so53	sentínme malancónico, intranquilo,	e de maneira tal acongoxado,	3.0
+so53	bagullas que regasen meus delores	pois son daqueles qu’afogando viven	4.0
+so53	pois son daqueles qu’afogando viven	no corazón as saudades mores,	3.0
+so53	no corazón as saudades mores,	sentínme malancónico, intranquilo,	4.0
+so53	coa pena que colleu (que foi boa pena)	o que nunca fixera na súa vida,	4.0
+so53	sabendo que che temos gran cariño.	Tanto nos disgustou, que a Margarida ,	5.0
+so53	non sei como nos dás esta noticia	sabendo que che temos gran cariño.	4.0
+so53	iráste pra Bos Aires , Antonciño :	non sei como nos dás esta noticia	5.0
+so53	Eu, anque non chorei, pois nunca tiven	bagullas que regasen meus delores	3.0
+so53	non rompín a chorar esconsolado.	EOT	5.0
+so53	o que nunca fixera na súa vida,	puxoseme a chorar com’unha nena.	4.0
+so53	Tanto nos disgustou, que a Margarida ,	coa pena que colleu (que foi boa pena)	3.0
+so40	Cal Euro repentino na espesura	Do silvestre arboredo subiando,	2.0
+so40	De tanta nave que sobre el se aferra	E alzando a voz e con falar aceso	4.0
+so40	E alzando a voz e con falar aceso	De tanta ira tremulento berra:	3.0
+so40	De tanta ira tremulento berra:	«─¿De qué mostros estranos son opreso	4.0
+so40	«─¿De qué mostros estranos son opreso	Que con hórrido estrondo en son de guerra	4.0
+so40	E que de gran poder tanto alardeas;	Garda garda que o Xove noso irado	4.0
+so40	Garda garda que o Xove noso irado	Non che teña un castigo reservado!	3.0
+so40	Non che teña un castigo reservado!	EOT	5.0
+so40	¡ Albión Albión a cubizosa	Cántos males a todos acarreas	4.0
+so40	Do silvestre arboredo subiando,	Que todo racha con braveza dura	4.0
+so40	Que todo racha con braveza dura	E o que atopa por diante vai levando,	4.0
+so40	E o que atopa por diante vai levando,	As campinas enchendo de paúra,	4.0
+so40	As campinas enchendo de paúra,	O lago neptunino alborotando;	4.0
+so40	O lago neptunino alborotando;	Así chegaron súpeto os ingleses	4.0
+so40	Así chegaron súpeto os ingleses	Cando menos cuidaban os cruñeses.	4.0
+so40	Cando menos cuidaban os cruñeses.	Xemiu o Orzán co tremebundo peso	5.0
+so40	Xemiu o Orzán co tremebundo peso	De tanta nave que sobre el se aferra	2.0
+so40	Cántos males a todos acarreas	Co esa sede tan vil e vergoñosa!	3.0
+so40	Co esa sede tan vil e vergoñosa!	Ti que en guerras e roubos te recreas	5.0
+so40	Ti que en guerras e roubos te recreas	Os homes revolvendo penzoñosa	4.0
+so40	Os homes revolvendo penzoñosa	E que de gran poder tanto alardeas;	4.0
+so40	Que con hórrido estrondo en son de guerra	De un novo Averno truculentos saen	4.0
+so40	De un novo Averno truculentos saen	E sobre min enfurecidos caen?	4.0
+so40	E sobre min enfurecidos caen?	¡ Albión Albión a cubizosa	5.0

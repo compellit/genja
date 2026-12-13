@@ -1,0 +1,385 @@
+source	line1	line2	value	realisiert	CrossClause	phrasebreak
+0034_BeatoSillon.txt	a marea, de tan alta,	de tan alta, sin vaivén.	3.0	false		
+0034_BeatoSillon.txt	de tan alta, sin vaivén.	EOT	5.0	false		
+0034_BeatoSillon.txt	corrobora su presencia	con la vaga intermitencia	3.0	false		
+0034_BeatoSillon.txt	¡Beato sillón! La casa	corrobora su presencia	3.0	false		
+0034_BeatoSillon.txt	hecho. El instante lo exalta	a marea, de tan alta,	3.0	false		
+0034_BeatoSillon.txt	saben. El mundo está bien	hecho. El instante lo exalta	2.0	false		2_ADJP
+0034_BeatoSillon.txt	de su invocación en masa	a la memoria. No pasa	2.0	true		2_NP
+0034_BeatoSillon.txt	con la vaga intermitencia	de su invocación en masa	2.0	true		2_NP
+0034_BeatoSillon.txt	nada. Los ojos no ven,	saben. El mundo está bien	4.0	false		
+0034_BeatoSillon.txt	a la memoria. No pasa	nada. Los ojos no ven,	3.0	true		
+0056_Nina.txt	un transparente campo de batalla.	Nombras el agua, niña.	5.0	false		
+0056_Nina.txt	y el espacio se vuelve	un transparente campo de batalla.	3.0	false		
+0056_Nina.txt	Y la nubes pelean con el viento	y el espacio se vuelve	4.0	false		
+0056_Nina.txt	Nombras el cielo, niña.	Y la nubes pelean con el viento	5.0	false		
+0056_Nina.txt	Y el árbol crece, lento,	alto deslumbramiento,	3.0	false		
+0056_Nina.txt	Nombras el árbol, niña.	Y el árbol crece, lento,	5.0	false		
+0056_Nina.txt	en los cuatro horizontes nos dispersa	y nos devuelve, intactos,	4.0	false		
+0056_Nina.txt	y nos devuelve, intactos,	en el centro del día, a ser nosotros.	3.0	false		
+0056_Nina.txt	en su cresta nos alza,	en los cuatro horizontes nos dispersa	4.0	false		
+0056_Nina.txt	la marea del sol,	en su cresta nos alza,	3.0	false		
+0056_Nina.txt	Y la ola amarilla;	la marea del sol,	2.0	false		
+0056_Nina.txt	No dices nada, niña.	Y la ola amarilla;	5.0	false		
+0056_Nina.txt	y en húmedos vapores nos convierte.	No dices nada, niña.	5.0	false		
+0056_Nina.txt	brilla en las hojas, habla entre las piedras	y en húmedos vapores nos convierte.	4.0	false		
+0056_Nina.txt	Y el agua brota, no sé dónde,	brilla en las hojas, habla entre las piedras	4.0	false		
+0056_Nina.txt	Nombras el agua, niña.	Y el agua brota, no sé dónde,	5.0	false		
+0056_Nina.txt	hasta volvernos verde la mirada.	Nombras el cielo, niña.	5.0	false		
+0056_Nina.txt	alto deslumbramiento,	hasta volvernos verde la mirada.	4.0	false		
+0056_Nina.txt	en el centro del día, a ser nosotros.	EOT	5.0	false		
+0088_CenicientasLasAguasLosDesnudos.txt	¡Ah, si el invierno triste de la vida,	Como tú de las flores y los céfiros,	4.0	false		
+0088_CenicientasLasAguasLosDesnudos.txt	También precursor fuera de la hermosa	Y eterna primavera de mis sueños!	2.0	true		2_NP
+0088_CenicientasLasAguasLosDesnudos.txt	Del tibio mayo y del abril risueño?	¡Ah, si el invierno triste de la vida,	5.0	false		
+0088_CenicientasLasAguasLosDesnudos.txt	Y eterna primavera de mis sueños!	EOT	5.0	false		
+0088_CenicientasLasAguasLosDesnudos.txt	Mil y mil veces bien venido seas.	Mi sombío y adusto compañero;	5.0	false		
+0088_CenicientasLasAguasLosDesnudos.txt	Seguido del mastín que helado tiembla,	El labrador, cubierto	4.0	false		
+0088_CenicientasLasAguasLosDesnudos.txt	Que parece que llaman por los muertos.	Seguido del mastín que helado tiembla,	5.0	false		
+0088_CenicientasLasAguasLosDesnudos.txt	Tan extraños, tan hondos y dolientes,	Que parece que llaman por los muertos.	4.0	false		
+0088_CenicientasLasAguasLosDesnudos.txt	Silba o finge lamentos	Tan extraños, tan hondos y dolientes,	2.0	true		2_NP
+0088_CenicientasLasAguasLosDesnudos.txt	Al pasar por el bosque	Silba o finge lamentos	3.0	false		
+0088_CenicientasLasAguasLosDesnudos.txt	Rumor suena, y el viento	Al pasar por el bosque	3.0	false		
+0088_CenicientasLasAguasLosDesnudos.txt	De cuando en cuando de la lluvia el sordo	Rumor suena, y el viento	2.0	true		2_ADJP
+0088_CenicientasLasAguasLosDesnudos.txt	¡El color de los viejos!	De cuando en cuando de la lluvia el sordo	5.0	false		
+0088_CenicientasLasAguasLosDesnudos.txt	Triste, en la tierra, el color gris domina,	¡El color de los viejos!	4.0	false		
+0088_CenicientasLasAguasLosDesnudos.txt	Las nubes que atraviesan por el cielo;	Triste, en la tierra, el color gris domina,	4.0	false		
+0088_CenicientasLasAguasLosDesnudos.txt	Parda la bruma que los vela y pardas	Las nubes que atraviesan por el cielo;	2.0	true		2_NP
+0088_CenicientasLasAguasLosDesnudos.txt	Arboles y los montes, cenicientos;	Parda la bruma que los vela y pardas	4.0	false		
+0088_CenicientasLasAguasLosDesnudos.txt	Cenicientas las aguas; los desnudos	Arboles y los montes, cenicientos;	2.0	false		2_NP
+0088_CenicientasLasAguasLosDesnudos.txt	¿No eres acaso el precursor dichoso	Del tibio mayo y del abril risueño?	2.0	true		2_NP
+0088_CenicientasLasAguasLosDesnudos.txt	Mi sombío y adusto compañero;	¿No eres acaso el precursor dichoso	3.0	false		
+0088_CenicientasLasAguasLosDesnudos.txt	Posa el vuelo la blanca gaviota,	Mientras graznan los cuervos.	4.0	false		
+0088_CenicientasLasAguasLosDesnudos.txt	¡Oh mi amigo el invierno!	Mil y mil veces bien venido seas.	5.0	false		
+0088_CenicientasLasAguasLosDesnudos.txt	Simpático a mi alma...	¡Oh mi amigo el invierno!	5.0	false		
+0088_CenicientasLasAguasLosDesnudos.txt	El discorde concierto	Simpático a mi alma...	2.0	true		2_NP
+0088_CenicientasLasAguasLosDesnudos.txt	Regocijada y pensativa escucho	El discorde concierto	3.0	false		
+0088_CenicientasLasAguasLosDesnudos.txt	Que azotan los airados elementos,	Regocijada y pensativa escucho	4.0	false		
+0088_CenicientasLasAguasLosDesnudos.txt	Yo, desde mi ventana,	Que azotan los airados elementos,	4.0	false	4_CC	
+0088_CenicientasLasAguasLosDesnudos.txt	Mientras graznan los cuervos.	Yo, desde mi ventana,	5.0	false		
+0088_CenicientasLasAguasLosDesnudos.txt	Con su capa de juncos, cruza el monte;	El campo está desierto,	4.0	false		
+0088_CenicientasLasAguasLosDesnudos.txt	Del ancho prado entre el verdor intenso	Posa el vuelo la blanca gaviota,	3.0	false		
+0088_CenicientasLasAguasLosDesnudos.txt	Y tan sólo en los charcos que negrean	Del ancho prado entre el verdor intenso	3.0	false		
+0088_CenicientasLasAguasLosDesnudos.txt	El campo está desierto,	Y tan sólo en los charcos que negrean	4.0	false		
+0088_CenicientasLasAguasLosDesnudos.txt	Como tú de las flores y los céfiros,	También precursor fuera de la hermosa	3.0	false		
+0088_CenicientasLasAguasLosDesnudos.txt	El labrador, cubierto	Con su capa de juncos, cruza el monte;	2.0	true		2_ADJP
+0037_Adelfos.txt	en que era muy hermoso no pensar ni querer...	Mi ideal es tenderme, sin ilusión ninguna...	5.0	false		
+0037_Adelfos.txt	¡Que todo como un aura se venga para mí!	¡Que las olas me traigan y las olas me lleven,	5.0	false		
+0037_Adelfos.txt	¡Ambición! No la tengo. ¡Amor! No lo he sentido.	No ardí nunca en un fuego de fe ni gratitud.	5.0	false		
+0037_Adelfos.txt	De cuando en cuando, un beso y un nombre de mujer.	En mi alma hermana de la tarde, no hay contornos...;	5.0	false		
+0037_Adelfos.txt	Mi ideal es tenderme, sin ilusión ninguna...	De cuando en cuando, un beso y un nombre de mujer.	4.0	false		
+0037_Adelfos.txt	Tengo el alma de nardo del árabe español.	Mi voluntad se ha muerto una noche de luna	5.0	false		
+0037_Adelfos.txt	Besos ¡pero no darlos! Gloria... ¡la que me deben!	¡Que todo como un aura se venga para mí!	5.0	false		
+0037_Adelfos.txt	y que no tiene aroma, ni forma, ni color.	Besos ¡pero no darlos! Gloria... ¡la que me deben!	5.0	false		
+0037_Adelfos.txt	es una flor que nace en tierras ignoradas	y que no tiene aroma, ni forma, ni color.	4.0	false		
+0037_Adelfos.txt	que todo lo ganaron y todo lo perdieron.	Tengo el alma de nardo del árabe español.	5.0	false		
+0037_Adelfos.txt	Mi voluntad se ha muerto una noche de luna	en que era muy hermoso no pensar ni querer...	4.0	false	5_CC	
+0037_Adelfos.txt	Yo soy como las gentes que a mi tierra vinieron	— soy de la raza mora, vieja amiga del Sol —,	4.0	false		
+0037_Adelfos.txt	— soy de la raza mora, vieja amiga del Sol —,	que todo lo ganaron y todo lo perdieron.	4.0	false		
+0037_Adelfos.txt	¡Que las olas me traigan y las olas me lleven,	y que jamás me obliguen el camino a elegir!	4.0	false		
+0037_Adelfos.txt	y que jamás me obliguen el camino a elegir!	¡Ambición! No la tengo. ¡Amor! No lo he sentido.	5.0	false		
+0037_Adelfos.txt	En mi alma hermana de la tarde, no hay contornos...;	y la rosa simbólica de mi única pasión	4.0	false		
+0037_Adelfos.txt	y la rosa simbólica de mi única pasión	es una flor que nace en tierras ignoradas	3.0	false		
+0037_Adelfos.txt	No ardí nunca en un fuego de fe ni gratitud.	Un vago afán de arte tuve... Ya lo he perdido.	5.0	false		
+0037_Adelfos.txt	Nada os pido. Ni os amo ni os odio. Con dejarme,	lo que hago por vosotros, hacer podéis por mí...	4.0	false		
+0037_Adelfos.txt	Un vago afán de arte tuve... Ya lo he perdido.	Ni el vicio me seduce ni adoro la virtud.	5.0	false		
+0037_Adelfos.txt	Ni el vicio me seduce ni adoro la virtud.	De mi alta aristocracia dudar jamás se pudo,	5.0	false		
+0037_Adelfos.txt	Pero el lema de casa, el mote del escudo,	es una nube vaga que eclipsa un vano sol.	3.0	false		
+0037_Adelfos.txt	es una nube vaga que eclipsa un vano sol.	Nada os pido. Ni os amo ni os odio. Con dejarme,	5.0	false		
+0037_Adelfos.txt	De mi alta aristocracia dudar jamás se pudo,	no se ganan, se heredan, elegancia y blasón...	4.0	false		
+0037_Adelfos.txt	no se ganan, se heredan, elegancia y blasón...	Pero el lema de casa, el mote del escudo,	4.0	false		
+0037_Adelfos.txt	lo que hago por vosotros, hacer podéis por mí...	¡Que la vida se tome la pena de matarme,	5.0	false		
+0037_Adelfos.txt	Mi voluntad se ha muerto una noche de luna	en que era muy hermoso no pensar ni querer...	4.0	false	5_CC	
+0037_Adelfos.txt	¡Que la vida se tome la pena de matarme,	ya que yo no me tomo la pena de vivir!...	4.0	false		
+0037_Adelfos.txt	ya que yo no me tomo la pena de vivir!...	Mi voluntad se ha muerto una noche de luna	5.0	false		
+0037_Adelfos.txt	en que era muy hermoso no pensar ni querer...	De cuando en cuando un beso, sin ilusión ninguna.	4.0	false		
+0037_Adelfos.txt	De cuando en cuando un beso, sin ilusión ninguna.	¡El beso generoso que no he de devolver!	5.0	false		
+0037_Adelfos.txt	¡El beso generoso que no he de devolver!	EOT	5.0	false		
+0006_ElContemplado.txt	¡Si tú has sido para mí,	desde el día	3.0	false		
+0006_ElContemplado.txt	despacio,	del caracol al celaje,	3.0	false		
+0006_ElContemplado.txt	del caracol al celaje,	brillo a brillo, pasmo a pasmo,	3.0	false		
+0006_ElContemplado.txt	en el silencio tan claro!	¡Si tú has sido para mí,	5.0	false		
+0006_ElContemplado.txt	¡Si antes de la voz, ya estaba	en el silencio tan claro!	3.0	false		
+0006_ElContemplado.txt	desde el día	que mis ojos te estrenaron,	4.0	false	4_CC	
+0006_ElContemplado.txt	Contemplado!	EOT	5.0	false		
+0006_ElContemplado.txt	el contemplado, el constante	Contemplado!	2.0	false		2_NP
+0006_ElContemplado.txt	que mis ojos te estrenaron,	el contemplado, el constante	4.0	false		
+0006_ElContemplado.txt	de lo tarde que lo dicen.	¡Si era fatal el llamártelo!	5.0	false		
+0006_ElContemplado.txt	¡Si era fatal el llamártelo!	¡Si antes de la voz, ya estaba	5.0	false		
+0006_ElContemplado.txt	de horizonte a la arena,	despacio,	3.0	false		
+0006_ElContemplado.txt	De mirarte tanto y tanto,	de horizonte a la arena,	3.0	false		
+0006_ElContemplado.txt	brillo a brillo, pasmo a pasmo,	te he dado nombre; los ojos	4.0	false		
+0006_ElContemplado.txt	te he dado nombre; los ojos	te lo encontraron, mirándote.	3.0	false		
+0006_ElContemplado.txt	que hoy me descendió a los labios.	Y lo dicen asombrados	5.0	false		
+0006_ElContemplado.txt	Y lo dicen asombrados	de lo tarde que lo dicen.	2.0	false		2_ADJP
+0006_ElContemplado.txt	maduró, sin yo saberlo,	este nombre tan redondo	4.0	false		
+0006_ElContemplado.txt	este nombre tan redondo	que hoy me descendió a los labios.	4.0	false	5_CC	
+0006_ElContemplado.txt	te lo encontraron, mirándote.	Por las noches,	5.0	false		
+0006_ElContemplado.txt	Por las noches,	soñando que te miraba,	3.0	false		
+0006_ElContemplado.txt	soñando que te miraba,	al abrigo de los párpados	4.0	false		
+0006_ElContemplado.txt	al abrigo de los párpados	maduró, sin yo saberlo,	3.0	false		
+0098_NoMeMiresAsiALosOjosHijoMio.txt	No me mires así a los ojos, hijo mío,	no quiero que me arranques mi secreto,	4.0	false		
+0098_NoMeMiresAsiALosOjosHijoMio.txt	y cuando yo te falte	sea el veneno de tu pobre vida.	4.0	false		
+0098_NoMeMiresAsiALosOjosHijoMio.txt	De imbécil, Dios te libre,	y de santo... ¡no sé lo qué decirte!	4.0	false		
+0098_NoMeMiresAsiALosOjosHijoMio.txt	y de santo... ¡no sé lo qué decirte!	EOT	5.0	false		
+0098_NoMeMiresAsiALosOjosHijoMio.txt	te vele el sol de la alegría dulce.	¿Alegría te dije?	5.0	false		
+0098_NoMeMiresAsiALosOjosHijoMio.txt	¿Alegría te dije?	no, no te quiero alegre,	5.0	false		
+0098_NoMeMiresAsiALosOjosHijoMio.txt	no, no te quiero alegre,	pues en la tierra	4.0	false		
+0098_NoMeMiresAsiALosOjosHijoMio.txt	pues en la tierra	para vivir alegre	3.0	false		
+0098_NoMeMiresAsiALosOjosHijoMio.txt	para vivir alegre	menester es ser santo o ser imbécil.	4.0	false		
+0098_NoMeMiresAsiALosOjosHijoMio.txt	no quiero que me arranques mi secreto,	y cuando yo te falte	4.0	false		
+0098_NoMeMiresAsiALosOjosHijoMio.txt	menester es ser santo o ser imbécil.	De imbécil, Dios te libre,	5.0	false		
+0098_NoMeMiresAsiALosOjosHijoMio.txt	sea el veneno de tu pobre vida.	Nunca, nunca, la sombra de tu padre	5.0	false		
+0098_NoMeMiresAsiALosOjosHijoMio.txt	Nunca, nunca, la sombra de tu padre	te vele el sol de la alegría dulce.	3.0	false		
+0008_AparenteQuietudAnteTusOjos.txt	Esta herida es testigo: nadie ha muerto.	EOT	5.0	false		
+0008_AparenteQuietudAnteTusOjos.txt	Tira tu daga. Tira tus sentidos.	Dentro de ti te engendra lo que has dado,	5.0	false		
+0008_AparenteQuietudAnteTusOjos.txt	Dentro de ti te engendra lo que has dado,	fue tuyo y siempre es acción continua.	4.0	false		
+0008_AparenteQuietudAnteTusOjos.txt	fue tuyo y siempre es acción continua.	Esta herida es testigo: nadie ha muerto.	5.0	false		
+0008_AparenteQuietudAnteTusOjos.txt	Aparente quietud ante tus ojos,	aquí, esta herida — no hay ajenos límites —,	3.0	false		
+0008_AparenteQuietudAnteTusOjos.txt	aquí, esta herida — no hay ajenos límites —,	hoy es el fiel de tu equilibrio estable.	4.0	false		
+0008_AparenteQuietudAnteTusOjos.txt	hoy es el fiel de tu equilibrio estable.	La herida es tuya, el cuerpo en que está abierta	5.0	false		
+0008_AparenteQuietudAnteTusOjos.txt	La herida es tuya, el cuerpo en que está abierta	es tuyo, aun yerto y lívido. Ven, toca,	4.0	false		
+0008_AparenteQuietudAnteTusOjos.txt	es tuyo, aun yerto y lívido. Ven, toca,	baja, más cerca. ¿Acaso ves tu origen	4.0	false		
+0008_AparenteQuietudAnteTusOjos.txt	baja, más cerca. ¿Acaso ves tu origen	entrando por tus ojos a esta parte	3.0	false		
+0008_AparenteQuietudAnteTusOjos.txt	entrando por tus ojos a esta parte	contraria de la vida? ¿Qué has hallado?	2.0	true		2_ADJP
+0008_AparenteQuietudAnteTusOjos.txt	contraria de la vida? ¿Qué has hallado?	¿Algo que no sea tuyo en permanencia?	5.0	false		
+0008_AparenteQuietudAnteTusOjos.txt	¿Algo que no sea tuyo en permanencia?	Tira tu daga. Tira tus sentidos.	5.0	false		
+0070_LeerLeerLeerVivirLaVida.txt	Leer, leer, leer, el alma olvida	las cosas que pasaron.	3.0	false		
+0070_LeerLeerLeerVivirLaVida.txt	que otros soñaron.	Leer, leer, leer, el alma olvida	5.0	false		
+0070_LeerLeerLeerVivirLaVida.txt	el poso de la espuma.	Leer, leer, leer; ¿seré lectura	5.0	false		
+0070_LeerLeerLeerVivirLaVida.txt	seré lo que pasó?	EOT	5.0	false		
+0070_LeerLeerLeerVivirLaVida.txt	¿Seré mi creador, mi criatura,	seré lo que pasó?	4.0	false		
+0070_LeerLeerLeerVivirLaVida.txt	mañana también yo?	¿Seré mi creador, mi criatura,	5.0	false		
+0070_LeerLeerLeerVivirLaVida.txt	Leer, leer, leer; ¿seré lectura	mañana también yo?	3.0	false		
+0070_LeerLeerLeerVivirLaVida.txt	las cosas que pasaron.	Se quedan las que quedan, las ficciones,	5.0	false		
+0070_LeerLeerLeerVivirLaVida.txt	Se quedan las que quedan, las ficciones,	las flores de la pluma,	3.0	false		
+0070_LeerLeerLeerVivirLaVida.txt	Leer, leer, leer, vivir la vida	que otros soñaron.	4.0	false	5_CC	
+0070_LeerLeerLeerVivirLaVida.txt	las solas, las humanas creaciones,	el poso de la espuma.	3.0	false		
+0070_LeerLeerLeerVivirLaVida.txt	las flores de la pluma,	las solas, las humanas creaciones,	3.0	false		
+0018_YoVoySonandoCaminos.txt	las polvorientas encinas!...	¿Adónde el camino irá?	5.0	false		
+0018_YoVoySonandoCaminos.txt	doradas, los verdes pinos,	las polvorientas encinas!...	3.0	false		
+0018_YoVoySonandoCaminos.txt	de la tarde. ¡Las colinas	doradas, los verdes pinos,	2.0	true		2_ADJP
+0018_YoVoySonandoCaminos.txt	¿Adónde el camino irá?	Yo voy cantando, viajero,	5.0	false		
+0018_YoVoySonandoCaminos.txt	ya no siento el corazón.	Y todo el campo un momento	5.0	false		
+0018_YoVoySonandoCaminos.txt	logré arrancármela un día;	ya no siento el corazón.	4.0	false		
+0018_YoVoySonandoCaminos.txt	la espina de una pasión;	logré arrancármela un día;	4.0	false		
+0018_YoVoySonandoCaminos.txt	En el corazón tenía	la espina de una pasión;	3.0	false		
+0018_YoVoySonandoCaminos.txt	— La tarde cayendo está —.	En el corazón tenía	5.0	false		
+0018_YoVoySonandoCaminos.txt	a lo largo del sendero...	— La tarde cayendo está —.	4.0	false		
+0018_YoVoySonandoCaminos.txt	Yo voy cantando, viajero,	a lo largo del sendero...	3.0	false		
+0018_YoVoySonandoCaminos.txt	Mi cantar vuelve a plañir:	Aguda espina dorada,	4.0	false		
+0018_YoVoySonandoCaminos.txt	se enturbia y desaparece.	Mi cantar vuelve a plañir:	5.0	false		
+0018_YoVoySonandoCaminos.txt	y débilmente blanquea,	se enturbia y desaparece.	4.0	false		
+0018_YoVoySonandoCaminos.txt	y el camino se serpea	y débilmente blanquea,	4.0	false		
+0018_YoVoySonandoCaminos.txt	Yo voy soñando caminos	de la tarde. ¡Las colinas	2.0	true		2_NP
+0018_YoVoySonandoCaminos.txt	Y todo el campo un momento	se queda, mudo y sombrío,	3.0	false		
+0018_YoVoySonandoCaminos.txt	se queda, mudo y sombrío,	meditando. Suena el viento	3.0	false		
+0018_YoVoySonandoCaminos.txt	meditando. Suena el viento	en los álamos del río.	3.0	true		
+0018_YoVoySonandoCaminos.txt	en los álamos del río.	La tarde más se oscurece;	5.0	false		
+0018_YoVoySonandoCaminos.txt	en el corazón clavada.	EOT	5.0	false		
+0018_YoVoySonandoCaminos.txt	quién te volviera a sentir	en el corazón clavada.	3.0	false		
+0018_YoVoySonandoCaminos.txt	Aguda espina dorada,	quién te volviera a sentir	5.0	false		
+0018_YoVoySonandoCaminos.txt	La tarde más se oscurece;	y el camino se serpea	4.0	false		
+0023_cualEsLaNina.txt	Cogía la niña	la rosa florida.	3.0	false		
+0023_cualEsLaNina.txt	si no tiene amores?	Cogía la niña	5.0	false		
+0023_cualEsLaNina.txt	que coge las flores	si no tiene amores?	4.0	false		
+0023_cualEsLaNina.txt	si no tiene amores.	EOT	5.0	false		
+0023_cualEsLaNina.txt	la rosa florida.	El hortelanico	5.0	false		
+0023_cualEsLaNina.txt	El hortelanico	prendas le pedía,	3.0	false		
+0023_cualEsLaNina.txt	prendas le pedía,	si no tiene amores.	4.0	false		
+0023_cualEsLaNina.txt	¿Cuál es la niña	que coge las flores	4.0	false	4_CC	
+0094_ElGalanYLaDama.txt	del petimetre en todo primoroso!»	Y ahora digo yo: «Llene un volumen	5.0	false		
+0094_ElGalanYLaDama.txt	lo seguro que estaba de su fama.	«¡Bella plata! ¡Qué brillo tan hermoso!»,	5.0	false		
+0094_ElGalanYLaDama.txt	dijo la dama, «¡viva el gusto y numen	del petimetre en todo primoroso!»	2.0	true		2_NP
+0094_ElGalanYLaDama.txt	Cierto galán a quien París aclama,	petimetre del gusto más extraño,	4.0	false		
+0094_ElGalanYLaDama.txt	celebrando los días de su dama,	unas hebillas estrenó de estaño,	4.0	false		
+0094_ElGalanYLaDama.txt	y el oro y plata sin temor derrama,	celebrando los días de su dama,	4.0	false		
+0094_ElGalanYLaDama.txt	unas hebillas estrenó de estaño,	sólo para probar con este engaño	4.0	false		
+0094_ElGalanYLaDama.txt	sólo para probar con este engaño	lo seguro que estaba de su fama.	3.0	false		
+0094_ElGalanYLaDama.txt	«¡Bella plata! ¡Qué brillo tan hermoso!»,	dijo la dama, «¡viva el gusto y numen	5.0	false		
+0094_ElGalanYLaDama.txt	que cuarenta vestidos muda al año	y el oro y plata sin temor derrama,	4.0	false		
+0094_ElGalanYLaDama.txt	petimetre del gusto más extraño,	que cuarenta vestidos muda al año	4.0	false	5_CC	
+0094_ElGalanYLaDama.txt	Y ahora digo yo: «Llene un volumen	de disparates un autor famoso,	2.0	true		2_NP
+0094_ElGalanYLaDama.txt	y si no le alabaren, que me emplumen».	EOT	5.0	false		
+0094_ElGalanYLaDama.txt	de disparates un autor famoso,	y si no le alabaren, que me emplumen».	4.0	false		
+0084_SoyElDestino.txt	cerrar los ojos a lo oscuro presente	para abrirlos a los radiantes límites de un cuerpo?	4.0	false		
+0084_SoyElDestino.txt	si se sabe que amar es sólo olvidar la vida,	cerrar los ojos a lo oscuro presente	4.0	false		
+0084_SoyElDestino.txt	¿Por qué besar tus labios, si se sabe que la muerte está próxima,	si se sabe que amar es sólo olvidar la vida,	4.0	false		
+0084_SoyElDestino.txt	Sí, te he querido como nunca.	¿Por qué besar tus labios, si se sabe que la muerte está próxima,	5.0	false		
+0084_SoyElDestino.txt	como el futuro de un niño que todavía no nace,	como el contacto de los amantes cuando la luna los ignora.	4.0	false		
+0084_SoyElDestino.txt	como el cierzo o la nieve, como el carbón vigilante,	como el futuro de un niño que todavía no nace,	4.0	false		
+0084_SoyElDestino.txt	Quiero vivir, vivir como la yerba dura,	como el cierzo o la nieve, como el carbón vigilante,	3.0	false		
+0084_SoyElDestino.txt	tras los que nadie escucha el rumor de la vida.	Quiero vivir, vivir como la yerba dura,	5.0	false		
+0084_SoyElDestino.txt	que quiebra los cristales de esos inmensos cielos	tras los que nadie escucha el rumor de la vida.	4.0	false	5_CC	
+0084_SoyElDestino.txt	proyectarla como esa piedra que se estrella en la frente,	que quiebra los cristales de esos inmensos cielos	4.0	false	5_CC	
+0084_SoyElDestino.txt	No quiero, no, clamar, alzar la lengua,	proyectarla como esa piedra que se estrella en la frente,	4.0	false		
+0084_SoyElDestino.txt	ruedan como ese signo que el celeste ojo no entiende.	No quiero, no, clamar, alzar la lengua,	5.0	false		
+0084_SoyElDestino.txt	cuando comprende que el mundo y este cuerpo	ruedan como ese signo que el celeste ojo no entiende.	3.0	false		
+0084_SoyElDestino.txt	esa seguridad de vivir con que la carne comulga	cuando comprende que el mundo y este cuerpo	4.0	false		
+0084_SoyElDestino.txt	dolorosa, esa arena mordida,	esa seguridad de vivir con que la carne comulga	3.0	false		
+0084_SoyElDestino.txt	No quiero, no; renuncio a tragar ese polvo, esa tierra	dolorosa, esa arena mordida,	2.0	true		2_NP
+0084_SoyElDestino.txt	signos que no comprendo echado entre los juncos.	No quiero, no; renuncio a tragar ese polvo, esa tierra	5.0	false		
+0084_SoyElDestino.txt	ríos de los que unas voces inefables se alzan,	signos que no comprendo echado entre los juncos.	4.0	false		
+0084_SoyElDestino.txt	embisten a las orillas límites de su anhelo,	ríos de los que unas voces inefables se alzan,	4.0	false		
+0084_SoyElDestino.txt	No quiero asomarme a los ríos donde los peces colorados con el rubor de vivir,	embisten a las orillas límites de su anhelo,	3.0	false		
+0084_SoyElDestino.txt	del que en pie en medio de las flechas gritadas,	muestra su pecho transparente que no impide mirar,	3.0	false		
+0084_SoyElDestino.txt	Nadie puede ignorar la presencia del que vive,	del que en pie en medio de las flechas gritadas,	4.0	false		
+0084_SoyElDestino.txt	el diminuto escarabajo que también brilla en el día.	Nadie puede ignorar la presencia del que vive,	5.0	false		
+0084_SoyElDestino.txt	el avasallador tigre que despuebla la selva,	el diminuto escarabajo que también brilla en el día.	4.0	false		
+0084_SoyElDestino.txt	la gacela que teme al río indiferente,	el avasallador tigre que despuebla la selva,	4.0	false		
+0084_SoyElDestino.txt	soy el león torturado por su propia melena,	la gacela que teme al río indiferente,	4.0	false		
+0084_SoyElDestino.txt	Soy el caballo que enciende su crin contra el pelado viento,	soy el león torturado por su propia melena,	4.0	false		
+0084_SoyElDestino.txt	va a morir en un pecho oprimido.	Soy el destino que convoca a todos los que aman,	5.0	false		
+0084_SoyElDestino.txt	que gira como la rosa rumorosa y total.	Soy el caballo que enciende su crin contra el pelado viento,	5.0	false		
+0084_SoyElDestino.txt	Soy el destino que convoca a todos los que aman,	mar único al que vendrán todos los radios amantes	4.0	false		
+0084_SoyElDestino.txt	mar único al que vendrán todos los radios amantes	que buscan su centro, rizados por el círculo	4.0	false	5_CC	
+0084_SoyElDestino.txt	que buscan su centro, rizados por el círculo	que gira como la rosa rumorosa y total.	4.0	false	4_CC	
+0084_SoyElDestino.txt	cruzada por unos pájaros cuyo sentido ignoro.	No quiero asomarme a los ríos donde los peces colorados con el rubor de vivir,	5.0	false		
+0084_SoyElDestino.txt	renuncio a ese espejo que dondequiera las montañas ofrecen,	pelada roca donde se refleja mi frente	4.0	false		
+0084_SoyElDestino.txt	Yo no quiero leer en los libros una verdad que poco a poco sube como un agua,	renuncio a ese espejo que dondequiera las montañas ofrecen,	4.0	false		
+0084_SoyElDestino.txt	pelada roca donde se refleja mi frente	cruzada por unos pájaros cuyo sentido ignoro.	2.0	false		2_NP
+0084_SoyElDestino.txt	para abrirlos a los radiantes límites de un cuerpo?	Yo no quiero leer en los libros una verdad que poco a poco sube como un agua,	5.0	false		
+0084_SoyElDestino.txt	Soy la música que bajo tantos cabellos	hace el mundo en su vuelo misterioso,	3.0	false		
+0084_SoyElDestino.txt	hace el mundo en su vuelo misterioso,	pájaro de inocencia que con sangre en las alas	4.0	false		
+0084_SoyElDestino.txt	pájaro de inocencia que con sangre en las alas	va a morir en un pecho oprimido.	3.0	false		
+0084_SoyElDestino.txt	como el contacto de los amantes cuando la luna los ignora.	Soy la música que bajo tantos cabellos	5.0	false		
+0084_SoyElDestino.txt	muestra su pecho transparente que no impide mirar,	que nunca será cristal a pesar de su claridad,	4.0	false		
+0084_SoyElDestino.txt	que nunca será cristal a pesar de su claridad,	por que si acercáis vuestras manos, podréis sentir la sangre.	4.0	false		
+0084_SoyElDestino.txt	por que si acercáis vuestras manos, podréis sentir la sangre.	EOT	5.0	false		
+0058_MiPaseoSolitarioDePrimavera.txt	obedecer las inmutables leyes.	¡Ay triste! que a la luz cerró los ojos,	5.0	false		
+0058_MiPaseoSolitarioDePrimavera.txt	ídolos nuevos se forjó, que impío	adora humilde, y su tormento adora.	3.0	false		
+0058_MiPaseoSolitarioDePrimavera.txt	Nublada su razón, murió en su pecho	su corazón: en su obcecada mente	3.0	false		
+0058_MiPaseoSolitarioDePrimavera.txt	su corazón: en su obcecada mente	ídolos nuevos se forjó, que impío	3.0	false		
+0058_MiPaseoSolitarioDePrimavera.txt	Vosotras sois, pasiones infelices,	los dioses del mortal, que eternamente	3.0	false		
+0058_MiPaseoSolitarioDePrimavera.txt	a tu nombre retiembla y brota sangre.	Vosotras sois, pasiones infelices,	5.0	false		
+0058_MiPaseoSolitarioDePrimavera.txt	son tus clarines; la anchurosa tierra	a tu nombre retiembla y brota sangre.	3.0	false		
+0058_MiPaseoSolitarioDePrimavera.txt	sed de la fama; el hierro y la impostura	son tus clarines; la anchurosa tierra	3.0	false		
+0058_MiPaseoSolitarioDePrimavera.txt	indolente placer, y a ti, oh terrible	sed de la fama; el hierro y la impostura	2.0	true		2_NP
+0058_MiPaseoSolitarioDePrimavera.txt	a la inicua ambición, al letargoso	indolente placer, y a ti, oh terrible	2.0	true		2_ADJP
+0058_MiPaseoSolitarioDePrimavera.txt	al mortífero honor, al oro infame,	a la inicua ambición, al letargoso	3.0	false		
+0058_MiPaseoSolitarioDePrimavera.txt	sino a los monstruos que crió su idea;	al mortífero honor, al oro infame,	4.0	false		
+0058_MiPaseoSolitarioDePrimavera.txt	Amó el hombre, sí, amó; mas no a su hermano,	sino a los monstruos que crió su idea;	4.0	false		
+0058_MiPaseoSolitarioDePrimavera.txt	que le arrastrara, y en silencio humilde	obedecer las inmutables leyes.	3.0	false		
+0058_MiPaseoSolitarioDePrimavera.txt	debió dejar al general impulso	que le arrastrara, y en silencio humilde	4.0	false	5_CC	
+0058_MiPaseoSolitarioDePrimavera.txt	y en abismos de mal cae despeñado.	Nublada su razón, murió en su pecho	4.0	false		
+0058_MiPaseoSolitarioDePrimavera.txt	de sus acentos apartó el oído,	y en abismos de mal cae despeñado.	4.0	false		
+0058_MiPaseoSolitarioDePrimavera.txt	con penetrante voz quiso atraerle;	de sus acentos apartó el oído,	4.0	false		
+0058_MiPaseoSolitarioDePrimavera.txt	y en vano, en vano por doquier natura	con penetrante voz quiso atraerle;	3.0	false		
+0058_MiPaseoSolitarioDePrimavera.txt	¡Ay triste! que a la luz cerró los ojos,	y en vano, en vano por doquier natura	4.0	false		
+0058_MiPaseoSolitarioDePrimavera.txt	por nueva senda nuestro bien busquemos,	por virtud, por amor. Ciegos humanos,	3.0	false		
+0058_MiPaseoSolitarioDePrimavera.txt	por virtud, por amor. Ciegos humanos,	sed felices, amad; que el orbe entero,	3.0	false		
+0058_MiPaseoSolitarioDePrimavera.txt	sed felices, amad; que el orbe entero,	morada hermosa de hermanal familia,	3.0	false		
+0058_MiPaseoSolitarioDePrimavera.txt	morada hermosa de hermanal familia,	sobre el amor levante a las virtudes	3.0	false		
+0058_MiPaseoSolitarioDePrimavera.txt	sobre el amor levante a las virtudes	un delicioso altar, augusto trono	3.0	false		
+0058_MiPaseoSolitarioDePrimavera.txt	un delicioso altar, augusto trono	de la felicidad de los mortales.	2.0	false		2_NP
+0058_MiPaseoSolitarioDePrimavera.txt	de la felicidad de los mortales.	Lejos, lejos, honor, torpe codicia,	5.0	false		
+0058_MiPaseoSolitarioDePrimavera.txt	Lejos, lejos, honor, torpe codicia,	insaciable ambición; huid, pasiones	3.0	false		
+0058_MiPaseoSolitarioDePrimavera.txt	insaciable ambición; huid, pasiones	que regasteis con lágrimas la tierra;	4.0	true	4_CC	
+0058_MiPaseoSolitarioDePrimavera.txt	que regasteis con lágrimas la tierra;	vuestro reino expiró. La alma inocencia,	4.0	false		
+0058_MiPaseoSolitarioDePrimavera.txt	vuestro reino expiró. La alma inocencia,	la activa compasión, la deliciosa	3.0	false		
+0058_MiPaseoSolitarioDePrimavera.txt	la activa compasión, la deliciosa	beneficencia y el deseo noble	2.0	true		2_NP
+0058_MiPaseoSolitarioDePrimavera.txt	beneficencia y el deseo noble	de ser feliz en la ventura ajena,	2.0	false		2_NP
+0058_MiPaseoSolitarioDePrimavera.txt	de ser feliz en la ventura ajena,	han quebrantado vuestro duro pecho.	3.0	false		
+0058_MiPaseoSolitarioDePrimavera.txt	han quebrantado vuestro duro pecho.	¡Salve, tierra de amor! ¡Mil veces salve,	5.0	false		
+0058_MiPaseoSolitarioDePrimavera.txt	¡Salve, tierra de amor! ¡Mil veces salve,	madre de la virtud! Al fin mis ansias	3.0	false		
+0058_MiPaseoSolitarioDePrimavera.txt	los dioses del mortal, que eternamente	vuestra falsa ilusión sigue anhelante.	3.0	false		
+0058_MiPaseoSolitarioDePrimavera.txt	vuestra falsa ilusión sigue anhelante.	Busca, siempre infeliz, una ventura	5.0	false		
+0058_MiPaseoSolitarioDePrimavera.txt	Busca, siempre infeliz, una ventura	que huye delante de él, hasta el sepulcro,	4.0	false	4_CC	
+0058_MiPaseoSolitarioDePrimavera.txt	que huye delante de él, hasta el sepulcro,	donde el remordimiento doloroso	4.0	false	5_CC	
+0058_MiPaseoSolitarioDePrimavera.txt	donde el remordimiento doloroso	de lo pasado levantando el velo,	2.0	true		2_NP
+0058_MiPaseoSolitarioDePrimavera.txt	de lo pasado levantando el velo,	tanto mísero error al fin encierra.	4.0	false		
+0058_MiPaseoSolitarioDePrimavera.txt	tanto mísero error al fin encierra.	¿Dó en eterna inquietud vagáis perdidos,	5.0	false		
+0058_MiPaseoSolitarioDePrimavera.txt	¿Dó en eterna inquietud vagáis perdidos,	hijos del hombre, por la senda oscura	3.0	false		
+0058_MiPaseoSolitarioDePrimavera.txt	hijos del hombre, por la senda oscura	do vuestros padres sin ventura erraron?	4.0	false	4_CC	2_NP
+0058_MiPaseoSolitarioDePrimavera.txt	do vuestros padres sin ventura erraron?	Desde sus tumbas, do en silencio vuelan	5.0	false		
+0058_MiPaseoSolitarioDePrimavera.txt	Desde sus tumbas, do en silencio vuelan	injusticias y crímenes comprados	3.0	true		
+0058_MiPaseoSolitarioDePrimavera.txt	injusticias y crímenes comprados	con un siglo de afán y de amargura,	2.0	true		2_ADJP
+0058_MiPaseoSolitarioDePrimavera.txt	con un siglo de afán y de amargura,	nos clama el desengaño arrepentido.	4.0	false		
+0058_MiPaseoSolitarioDePrimavera.txt	nos clama el desengaño arrepentido.	Escuchemos su voz y amaestrados	5.0	false		
+0058_MiPaseoSolitarioDePrimavera.txt	Escuchemos su voz y amaestrados	en la escuela fatal de su desgracia,	2.0	true		2_ADJP
+0058_MiPaseoSolitarioDePrimavera.txt	en la escuela fatal de su desgracia,	por nueva senda nuestro bien busquemos,	4.0	false		
+0058_MiPaseoSolitarioDePrimavera.txt	adora humilde, y su tormento adora.	En lugar del amor, que hermana al hombre	5.0	false		
+0058_MiPaseoSolitarioDePrimavera.txt	En lugar del amor, que hermana al hombre	con sus iguales, engranando a aquéstos	3.0	false		
+0058_MiPaseoSolitarioDePrimavera.txt	con sus iguales, engranando a aquéstos	con los seres sin fin, rindió sus cultos	3.0	false		
+0058_MiPaseoSolitarioDePrimavera.txt	con los seres sin fin, rindió sus cultos	a la dominación que injusta rompe	3.0	false		
+0058_MiPaseoSolitarioDePrimavera.txt	a la dominación que injusta rompe	la trabazón del universo entero,	3.0	false		
+0058_MiPaseoSolitarioDePrimavera.txt	en tus amores hallará reposo.	El vivir será amar, y donde quiera	5.0	false		
+0058_MiPaseoSolitarioDePrimavera.txt	madre de la virtud! Al fin mis ansias	en ti se saciarán, y el pecho mío	3.0	false		
+0058_MiPaseoSolitarioDePrimavera.txt	en ti se saciarán, y el pecho mío	en tus amores hallará reposo.	3.0	false		
+0058_MiPaseoSolitarioDePrimavera.txt	del primer ruiseñor el nuevo canto.	¡Oh mil veces feliz, pájaro amante,	5.0	false		
+0058_MiPaseoSolitarioDePrimavera.txt	y allá sobre un amor lejos oyendo	del primer ruiseñor el nuevo canto.	3.0	false		
+0058_MiPaseoSolitarioDePrimavera.txt	su encendido color blanquea en torno...	Tente, tente, ilusión... Cayó la venda	5.0	false		
+0058_MiPaseoSolitarioDePrimavera.txt	el hombre solo, en su razón perdido,	olvida tu dulzor, y es infelice.	3.0	false		
+0058_MiPaseoSolitarioDePrimavera.txt	¡Vivificante ley!, el hombre insano,	el hombre solo, en su razón perdido,	3.0	false		
+0058_MiPaseoSolitarioDePrimavera.txt	¡Oh mil veces feliz, pájaro amante,	que naces, amas, y en amando mueres!	4.0	false	5_CC	
+0058_MiPaseoSolitarioDePrimavera.txt	Tente, tente, ilusión... Cayó la venda	que me hacía feliz; un cefirillo	4.0	false	5_CC	
+0058_MiPaseoSolitarioDePrimavera.txt	que me hacía feliz; un cefirillo	de repente voló, y al son del ala	3.0	false		
+0058_MiPaseoSolitarioDePrimavera.txt	El vivir será amar, y donde quiera	Clarisa me dará tu amable suelo.	4.0	false		
+0058_MiPaseoSolitarioDePrimavera.txt	dictó a los seres maternal natura.	¡Vivificante ley!, el hombre insano,	5.0	false		
+0058_MiPaseoSolitarioDePrimavera.txt	Clarisa me dará tu amable suelo.	EOT	5.0	false		
+0058_MiPaseoSolitarioDePrimavera.txt	entre las flores que el Abril despliega,	y allá sobre un amor lejos oyendo	4.0	false		
+0058_MiPaseoSolitarioDePrimavera.txt	llena el alma de amor y desamado	entre las flores que el Abril despliega,	3.0	false		
+0058_MiPaseoSolitarioDePrimavera.txt	Torno ¡mísero! en mí, y hállome solo,	llena el alma de amor y desamado	4.0	false		
+0058_MiPaseoSolitarioDePrimavera.txt	que naces, amas, y en amando mueres!	Esta es la ley que para ser dichosos	5.0	false		
+0058_MiPaseoSolitarioDePrimavera.txt	Esta es la ley que para ser dichosos	dictó a los seres maternal natura.	4.0	false		
+0058_MiPaseoSolitarioDePrimavera.txt	voló también mi error idolatrado.	Torno ¡mísero! en mí, y hállome solo,	5.0	false		
+0058_MiPaseoSolitarioDePrimavera.txt	y al hombre aisla y a la especie humana.	Amó el hombre, sí, amó; mas no a su hermano,	5.0	false		
+0058_MiPaseoSolitarioDePrimavera.txt	la trabazón del universo entero,	y al hombre aisla y a la especie humana.	4.0	false		
+0058_MiPaseoSolitarioDePrimavera.txt	polvo invisible en el inmenso todo,	debió dejar al general impulso	3.0	false		
+0058_MiPaseoSolitarioDePrimavera.txt	y acomodarse a sí. Soberbio reptil,	polvo invisible en el inmenso todo,	3.0	false		
+0058_MiPaseoSolitarioDePrimavera.txt	quiso regir el universo entero	y acomodarse a sí. Soberbio reptil,	4.0	false		
+0058_MiPaseoSolitarioDePrimavera.txt	El ignorante en su orgullosa mente	quiso regir el universo entero	3.0	false		
+0058_MiPaseoSolitarioDePrimavera.txt	olvida tu dulzor, y es infelice.	El ignorante en su orgullosa mente	5.0	false		
+0058_MiPaseoSolitarioDePrimavera.txt	Tendido allí sobre la verde alfombra	de grama y trébol, a la sombra dulce	2.0	true		2_NP
+0058_MiPaseoSolitarioDePrimavera.txt	sin esperanza mi dolor exhalo.	Tendido allí sobre la verde alfombra	5.0	false		
+0058_MiPaseoSolitarioDePrimavera.txt	busco la soledad, y en su silencio	sin esperanza mi dolor exhalo.	2.0	true		2_NP
+0058_MiPaseoSolitarioDePrimavera.txt	yo, siempre herido de amorosa llama,	busco la soledad, y en su silencio	4.0	false		
+0058_MiPaseoSolitarioDePrimavera.txt	del cortesano mar siempre agitado,	yo, siempre herido de amorosa llama,	4.0	false		
+0058_MiPaseoSolitarioDePrimavera.txt	vagas errante entre el insano estruendo	del cortesano mar siempre agitado,	2.0	true		2_NP
+0058_MiPaseoSolitarioDePrimavera.txt	de repente voló, y al son del ala	voló también mi error idolatrado.	3.0	false		
+0058_MiPaseoSolitarioDePrimavera.txt	el labio imprimo, y donde toca ardiente,	su encendido color blanquea en torno...	3.0	false		
+0058_MiPaseoSolitarioDePrimavera.txt	y llora y lloro, y en su faz hermosa	el labio imprimo, y donde toca ardiente,	3.0	false		
+0058_MiPaseoSolitarioDePrimavera.txt	jura en su corazón mi amor eterno:	y llora y lloro, y en su faz hermosa	4.0	false		
+0058_MiPaseoSolitarioDePrimavera.txt	Ella suspira, y con silencio amante	jura en su corazón mi amor eterno:	3.0	false		
+0058_MiPaseoSolitarioDePrimavera.txt	y con el llanto mi pasión descubro.	Ella suspira, y con silencio amante	5.0	false		
+0058_MiPaseoSolitarioDePrimavera.txt	el labio hablarla; ante sus pies me postro,	y con el llanto mi pasión descubro.	4.0	false		
+0058_MiPaseoSolitarioDePrimavera.txt	a su presencia; tímido no puede	el labio hablarla; ante sus pies me postro,	3.0	false		
+0058_MiPaseoSolitarioDePrimavera.txt	está Clarisa; el corazón palpita	a su presencia; tímido no puede	3.0	false		
+0058_MiPaseoSolitarioDePrimavera.txt	de una hermosa virtud: ante mis ojos	está Clarisa; el corazón palpita	3.0	false		
+0058_MiPaseoSolitarioDePrimavera.txt	Ya me finge la mente enamorado	de una hermosa virtud: ante mis ojos	2.0	true		2_NP
+0058_MiPaseoSolitarioDePrimavera.txt	toda su variedad y sentimientos.	Ya me finge la mente enamorado	5.0	false		
+0058_MiPaseoSolitarioDePrimavera.txt	en cuantas formas al amor recibe,	toda su variedad y sentimientos.	4.0	false		
+0058_MiPaseoSolitarioDePrimavera.txt	mi ardiente corazón, hasta que prueba,	en cuantas formas al amor recibe,	4.0	false		
+0058_MiPaseoSolitarioDePrimavera.txt	de amores en amores va arrastrando	mi ardiente corazón, hasta que prueba,	3.0	false		
+0058_MiPaseoSolitarioDePrimavera.txt	de la imaginación, que en un momento	de amores en amores va arrastrando	2.0	false		2_NP
+0058_MiPaseoSolitarioDePrimavera.txt	puede enfrenar la rápida carrera	de la imaginación, que en un momento	2.0	false		2_NP
+0058_MiPaseoSolitarioDePrimavera.txt	ni siento sino a mí, ni ya la mente	puede enfrenar la rápida carrera	3.0	false		
+0058_MiPaseoSolitarioDePrimavera.txt	Todo despareció: ya nada veo	ni siento sino a mí, ni ya la mente	4.0	false		
+0058_MiPaseoSolitarioDePrimavera.txt	el fuego abrasador que me devora.	Todo despareció: ya nada veo	5.0	false		
+0058_MiPaseoSolitarioDePrimavera.txt	y por mis ojos violento rompe	el fuego abrasador que me devora.	3.0	false		
+0058_MiPaseoSolitarioDePrimavera.txt	en el pecho mi lánguida cabeza,	y por mis ojos violento rompe	4.0	false		
+0058_MiPaseoSolitarioDePrimavera.txt	late mi corazón, cae, y se clava	en el pecho mi lánguida cabeza,	3.0	true		
+0058_MiPaseoSolitarioDePrimavera.txt	con menudo llover regando el suelo,	late mi corazón, cae, y se clava	4.0	false		
+0058_MiPaseoSolitarioDePrimavera.txt	de una nube feliz, que marcha lenta,	con menudo llover regando el suelo,	4.0	false		
+0058_MiPaseoSolitarioDePrimavera.txt	de grama y trébol, a la sombra dulce	de una nube feliz, que marcha lenta,	2.0	true		2_NP
+0058_MiPaseoSolitarioDePrimavera.txt	a la voz maternal de primavera,	vagas errante entre el insano estruendo	4.0	false		
+0058_MiPaseoSolitarioDePrimavera.txt	Dulce Ramón, en tanto que dormido	a la voz maternal de primavera,	2.0	false		2_ADJP
+0041_queTengoYoQueMiAmistadProcuras.txt	pues no te abrí! ¡Qué extraño desvarío,	si de mi ingratitud el hielo frío	4.0	false		
+0041_queTengoYoQueMiAmistadProcuras.txt	¡Oh cuánto fueron mis entrañas duras,	pues no te abrí! ¡Qué extraño desvarío,	4.0	false		
+0041_queTengoYoQueMiAmistadProcuras.txt	¿Qué interés se te sigue, Jesús mío,	que a mi puerta cubierto de rocío	4.0	false		
+0041_queTengoYoQueMiAmistadProcuras.txt	¿Qué tengo yo que mi amistad procuras?	¿Qué interés se te sigue, Jesús mío,	5.0	false		
+0041_queTengoYoQueMiAmistadProcuras.txt	pasas las noches del invierno escuras?	¡Oh cuánto fueron mis entrañas duras,	5.0	false		
+0041_queTengoYoQueMiAmistadProcuras.txt	que a mi puerta cubierto de rocío	pasas las noches del invierno escuras?	3.0	false		
+0041_queTengoYoQueMiAmistadProcuras.txt	para lo mismo responder mañana!	EOT	5.0	false		
+0041_queTengoYoQueMiAmistadProcuras.txt	«Mañana le abriremos», respondía,	para lo mismo responder mañana!	4.0	false		
+0041_queTengoYoQueMiAmistadProcuras.txt	¡Y cuántas, hermosura soberana,	«Mañana le abriremos», respondía,	5.0	false		
+0041_queTengoYoQueMiAmistadProcuras.txt	verás con cuánto amor llamar porfía»!	¡Y cuántas, hermosura soberana,	5.0	false		
+0041_queTengoYoQueMiAmistadProcuras.txt	«Alma, asómate agora a la ventana,	verás con cuánto amor llamar porfía»!	4.0	false		
+0041_queTengoYoQueMiAmistadProcuras.txt	¡Cuántas veces el Ángel me decía:	«Alma, asómate agora a la ventana,	4.0	false		
+0041_queTengoYoQueMiAmistadProcuras.txt	secó las llagas de tus plantas puras!	¡Cuántas veces el Ángel me decía:	5.0	false		
+0041_queTengoYoQueMiAmistadProcuras.txt	si de mi ingratitud el hielo frío	secó las llagas de tus plantas puras!	3.0	false		
+0067_DeLosAlamosVengoMadre.txt	De los álamos vengo, madre,	de ver cómo los menea el aire.	5.0	false		
+0067_DeLosAlamosVengoMadre.txt	de ver cómo los menea el aire.	De los álamos de Sevilla	5.0	false		
+0067_DeLosAlamosVengoMadre.txt	De los álamos de Sevilla	de ver a mi linda amiga.	3.0	false		
+0067_DeLosAlamosVengoMadre.txt	de ver a mi linda amiga.	De los álamos vengo, madre,	5.0	false		
+0067_DeLosAlamosVengoMadre.txt	de ver cómo los menea el aire.	EOT	5.0	false		
+0067_DeLosAlamosVengoMadre.txt	De los álamos vengo, madre,	de ver cómo los menea el aire.	5.0	false		

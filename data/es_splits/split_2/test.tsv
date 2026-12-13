@@ -1,0 +1,435 @@
+source	line1	line2	value	realisiert	CrossClause	phrasebreak
+0013_UnderwoodGirls.txt	Quietas, dormidas están,	las treinta, redondas, blancas.	3.0	false		
+0013_UnderwoodGirls.txt	las treinta, redondas, blancas.	Entre todas	5.0	false		
+0013_UnderwoodGirls.txt	todas iguales, distintas	como las olas del mar	3.0	false		
+0013_UnderwoodGirls.txt	como las olas del mar	y una gran alma secreta.	3.0	false		
+0013_UnderwoodGirls.txt	y una gran alma secreta.	Que se crean que es la carta,	5.0	false		
+0013_UnderwoodGirls.txt	Que se crean que es la carta,	la fórmula, como siempre.	3.0	false		
+0013_UnderwoodGirls.txt	la fórmula, como siempre.	Tú alócate	5.0	false		
+0013_UnderwoodGirls.txt	Tú alócate	bien los dedos, y las	3.0	true		
+0013_UnderwoodGirls.txt	bien los dedos, y las	raptas y las lanzas,	3.0	true		
+0013_UnderwoodGirls.txt	raptas y las lanzas,	a las treinta, eternas ninfas	3.0	false		
+0013_UnderwoodGirls.txt	a las treinta, eternas ninfas	contra el gran mundo vacío,	3.0	false		
+0013_UnderwoodGirls.txt	contra el gran mundo vacío,	blanco a blanco.	3.0	false		
+0013_UnderwoodGirls.txt	blanco a blanco.	Por fin a la hazaña pura,	5.0	false		
+0013_UnderwoodGirls.txt	Por fin a la hazaña pura,	sin palabras, sin sentido,	3.0	false		
+0013_UnderwoodGirls.txt	sin palabras, sin sentido,	ese, zeda, jota, i...	3.0	false		
+0013_UnderwoodGirls.txt	ese, zeda, jota, i...	EOT	5.0	false		
+0013_UnderwoodGirls.txt	destinos de trueno y rayo,	destinos de lluvia lenta,	3.0	false		
+0013_UnderwoodGirls.txt	destinos de lluvia lenta,	de nieve, de viento, signos.	2.0	false		
+0013_UnderwoodGirls.txt	de nieve, de viento, signos.	Despiértalas,	5.0	false		
+0013_UnderwoodGirls.txt	Despiértalas,	con contactos saltarines	3.0	false		
+0013_UnderwoodGirls.txt	con contactos saltarines	de dedos rápidos, leves,	2.0	true		2_NP
+0013_UnderwoodGirls.txt	de dedos rápidos, leves,	como a músicas antiguas.	3.0	false		
+0013_UnderwoodGirls.txt	como a músicas antiguas.	Ellas suenan otra música:	5.0	false		
+0013_UnderwoodGirls.txt	Ellas suenan otra música:	fantasías de metal	3.0	false		
+0013_UnderwoodGirls.txt	fantasías de metal	valses duros, al dictado.	3.0	false		
+0013_UnderwoodGirls.txt	valses duros, al dictado.	Que se alcen desde siglos	5.0	false		
+0013_UnderwoodGirls.txt	Que se alcen desde siglos	todas iguales, distintas	3.0	false		
+0013_UnderwoodGirls.txt	Entre todas	sostienen el mundo.	3.0	false		
+0013_UnderwoodGirls.txt	redondas, blancas, y dentro	destinos de trueno y rayo,	3.0	false		
+0013_UnderwoodGirls.txt	como nubes,	redondas, blancas, y dentro	2.0	false		
+0013_UnderwoodGirls.txt	Míralas, aquí en su sueño,	como nubes,	3.0	false		
+0013_UnderwoodGirls.txt	sostienen el mundo.	Míralas, aquí en su sueño,	5.0	false		
+0067_DeLosAlamosVengoMadre.txt	De los álamos vengo, madre,	de ver cómo los menea el aire.	5.0	false		
+0067_DeLosAlamosVengoMadre.txt	de ver cómo los menea el aire.	De los álamos de Sevilla	5.0	false		
+0067_DeLosAlamosVengoMadre.txt	De los álamos vengo, madre,	de ver cómo los menea el aire.	5.0	false		
+0067_DeLosAlamosVengoMadre.txt	de ver cómo los menea el aire.	EOT	5.0	false		
+0067_DeLosAlamosVengoMadre.txt	de ver a mi linda amiga.	De los álamos vengo, madre,	5.0	false		
+0067_DeLosAlamosVengoMadre.txt	De los álamos de Sevilla	de ver a mi linda amiga.	3.0	false		
+0016_Insomnio.txt	Madrid es una ciudad de más de un millón de cadáveres (según las últimas estadísticas).	A veces en la noche yo me revuelvo y me incorporo en este nicho en el que hace 45 años que me pudro,	5.0	false		
+0016_Insomnio.txt	Y paso largas horas gimiendo como el huracán, ladrando como un perro enfurecido, fluyendo como la leche de la ubre caliente de una gran vaca amarilla.	Y paso largas horas preguntándole a Dios, preguntándole por qué se pudre lentamente mi alma,	4.0	false		
+0016_Insomnio.txt	Y paso largas horas preguntándole a Dios, preguntándole por qué se pudre lentamente mi alma,	por qué se pudren más de un millón de cadáveres en esta ciudad de Madrid,	4.0	false		
+0016_Insomnio.txt	Dime, ¿qué huerto quieres abonar con nuestra podredumbre?	¿Temes que se te sequen los grandes rosales del día, las tristes azucenas letales de tus noches?	5.0	false		
+0016_Insomnio.txt	y paso largas horas oyendo gemir al huracán, o ladrar los perros, o fluir blandamente la luz de la luna.	Y paso largas horas gimiendo como el huracán, ladrando como un perro enfurecido, fluyendo como la leche de la ubre caliente de una gran vaca amarilla.	5.0	false		
+0016_Insomnio.txt	A veces en la noche yo me revuelvo y me incorporo en este nicho en el que hace 45 años que me pudro,	y paso largas horas oyendo gemir al huracán, o ladrar los perros, o fluir blandamente la luz de la luna.	4.0	false		
+0016_Insomnio.txt	¿Temes que se te sequen los grandes rosales del día, las tristes azucenas letales de tus noches?	EOT	5.0	false		
+0016_Insomnio.txt	por qué se pudren más de un millón de cadáveres en esta ciudad de Madrid,	por qué mil millones de cadáveres se pudren lentamente en el mundo.	4.0	false		
+0016_Insomnio.txt	por qué mil millones de cadáveres se pudren lentamente en el mundo.	Dime, ¿qué huerto quieres abonar con nuestra podredumbre?	5.0	false		
+0084_SoyElDestino.txt	soy el león torturado por su propia melena,	la gacela que teme al río indiferente,	4.0	false		
+0084_SoyElDestino.txt	como el contacto de los amantes cuando la luna los ignora.	Soy la música que bajo tantos cabellos	5.0	false		
+0084_SoyElDestino.txt	como el futuro de un niño que todavía no nace,	como el contacto de los amantes cuando la luna los ignora.	4.0	false		
+0084_SoyElDestino.txt	como el cierzo o la nieve, como el carbón vigilante,	como el futuro de un niño que todavía no nace,	4.0	false		
+0084_SoyElDestino.txt	Quiero vivir, vivir como la yerba dura,	como el cierzo o la nieve, como el carbón vigilante,	3.0	false		
+0084_SoyElDestino.txt	tras los que nadie escucha el rumor de la vida.	Quiero vivir, vivir como la yerba dura,	5.0	false		
+0084_SoyElDestino.txt	Soy la música que bajo tantos cabellos	hace el mundo en su vuelo misterioso,	3.0	false		
+0084_SoyElDestino.txt	pájaro de inocencia que con sangre en las alas	va a morir en un pecho oprimido.	3.0	false		
+0084_SoyElDestino.txt	hace el mundo en su vuelo misterioso,	pájaro de inocencia que con sangre en las alas	4.0	false		
+0084_SoyElDestino.txt	que gira como la rosa rumorosa y total.	Soy el caballo que enciende su crin contra el pelado viento,	5.0	false		
+0084_SoyElDestino.txt	que buscan su centro, rizados por el círculo	que gira como la rosa rumorosa y total.	4.0	false	4_CC	
+0084_SoyElDestino.txt	mar único al que vendrán todos los radios amantes	que buscan su centro, rizados por el círculo	4.0	false	5_CC	
+0084_SoyElDestino.txt	Soy el destino que convoca a todos los que aman,	mar único al que vendrán todos los radios amantes	4.0	false		
+0084_SoyElDestino.txt	va a morir en un pecho oprimido.	Soy el destino que convoca a todos los que aman,	5.0	false		
+0084_SoyElDestino.txt	la gacela que teme al río indiferente,	el avasallador tigre que despuebla la selva,	4.0	false		
+0084_SoyElDestino.txt	Soy el caballo que enciende su crin contra el pelado viento,	soy el león torturado por su propia melena,	4.0	false		
+0084_SoyElDestino.txt	por que si acercáis vuestras manos, podréis sentir la sangre.	EOT	5.0	false		
+0084_SoyElDestino.txt	que quiebra los cristales de esos inmensos cielos	tras los que nadie escucha el rumor de la vida.	4.0	false	5_CC	
+0084_SoyElDestino.txt	proyectarla como esa piedra que se estrella en la frente,	que quiebra los cristales de esos inmensos cielos	4.0	false	5_CC	
+0084_SoyElDestino.txt	No quiero, no, clamar, alzar la lengua,	proyectarla como esa piedra que se estrella en la frente,	4.0	false		
+0084_SoyElDestino.txt	ruedan como ese signo que el celeste ojo no entiende.	No quiero, no, clamar, alzar la lengua,	5.0	false		
+0084_SoyElDestino.txt	cuando comprende que el mundo y este cuerpo	ruedan como ese signo que el celeste ojo no entiende.	3.0	false		
+0084_SoyElDestino.txt	esa seguridad de vivir con que la carne comulga	cuando comprende que el mundo y este cuerpo	4.0	false		
+0084_SoyElDestino.txt	cerrar los ojos a lo oscuro presente	para abrirlos a los radiantes límites de un cuerpo?	4.0	false		
+0084_SoyElDestino.txt	Sí, te he querido como nunca.	¿Por qué besar tus labios, si se sabe que la muerte está próxima,	5.0	false		
+0084_SoyElDestino.txt	para abrirlos a los radiantes límites de un cuerpo?	Yo no quiero leer en los libros una verdad que poco a poco sube como un agua,	5.0	false		
+0084_SoyElDestino.txt	¿Por qué besar tus labios, si se sabe que la muerte está próxima,	si se sabe que amar es sólo olvidar la vida,	4.0	false		
+0084_SoyElDestino.txt	si se sabe que amar es sólo olvidar la vida,	cerrar los ojos a lo oscuro presente	4.0	false		
+0084_SoyElDestino.txt	que nunca será cristal a pesar de su claridad,	por que si acercáis vuestras manos, podréis sentir la sangre.	4.0	false		
+0084_SoyElDestino.txt	del que en pie en medio de las flechas gritadas,	muestra su pecho transparente que no impide mirar,	3.0	false		
+0084_SoyElDestino.txt	el avasallador tigre que despuebla la selva,	el diminuto escarabajo que también brilla en el día.	4.0	false		
+0084_SoyElDestino.txt	Nadie puede ignorar la presencia del que vive,	del que en pie en medio de las flechas gritadas,	4.0	false		
+0084_SoyElDestino.txt	el diminuto escarabajo que también brilla en el día.	Nadie puede ignorar la presencia del que vive,	5.0	false		
+0084_SoyElDestino.txt	Yo no quiero leer en los libros una verdad que poco a poco sube como un agua,	renuncio a ese espejo que dondequiera las montañas ofrecen,	4.0	false		
+0084_SoyElDestino.txt	renuncio a ese espejo que dondequiera las montañas ofrecen,	pelada roca donde se refleja mi frente	4.0	false		
+0084_SoyElDestino.txt	pelada roca donde se refleja mi frente	cruzada por unos pájaros cuyo sentido ignoro.	2.0	false		2_NP
+0084_SoyElDestino.txt	cruzada por unos pájaros cuyo sentido ignoro.	No quiero asomarme a los ríos donde los peces colorados con el rubor de vivir,	5.0	false		
+0084_SoyElDestino.txt	No quiero asomarme a los ríos donde los peces colorados con el rubor de vivir,	embisten a las orillas límites de su anhelo,	3.0	false		
+0084_SoyElDestino.txt	embisten a las orillas límites de su anhelo,	ríos de los que unas voces inefables se alzan,	4.0	false		
+0084_SoyElDestino.txt	ríos de los que unas voces inefables se alzan,	signos que no comprendo echado entre los juncos.	4.0	false		
+0084_SoyElDestino.txt	signos que no comprendo echado entre los juncos.	No quiero, no; renuncio a tragar ese polvo, esa tierra	5.0	false		
+0084_SoyElDestino.txt	No quiero, no; renuncio a tragar ese polvo, esa tierra	dolorosa, esa arena mordida,	2.0	true		2_NP
+0084_SoyElDestino.txt	dolorosa, esa arena mordida,	esa seguridad de vivir con que la carne comulga	3.0	false		
+0084_SoyElDestino.txt	muestra su pecho transparente que no impide mirar,	que nunca será cristal a pesar de su claridad,	4.0	false		
+0054_AUnRioLeLlamabanCarlos.txt	Ha debido pasar el tiempo lento, lento, minutos, siglos, eras.	Ha debido pasar toda la pena del mundo, como un tiempo lentísimo.	5.0	false		
+0054_AUnRioLeLlamabanCarlos.txt	Ha debido pasar toda la pena del mundo, como un tiempo lentísimo.	Han debido pasar todas las lágrimas del mundo, como un río indiferente.	5.0	false		
+0054_AUnRioLeLlamabanCarlos.txt	Han debido pasar todas las lágrimas del mundo, como un río indiferente.	Ha debido pasar mucho tiempo, amigos míos, mucho tiempo	5.0	false		
+0054_AUnRioLeLlamabanCarlos.txt	Ha debido pasar mucho tiempo, amigos míos, mucho tiempo	desde que yo me senté aquí en la orilla, a orillas	4.0	false		
+0054_AUnRioLeLlamabanCarlos.txt	desde que yo me senté aquí en la orilla, a orillas	de esta tristeza, de este	2.0	false		2_NP
+0054_AUnRioLeLlamabanCarlos.txt	Y el sol se pone.	Ha debido pasar mucho tiempo.	5.0	false		
+0054_AUnRioLeLlamabanCarlos.txt	Ha debido pasar mucho tiempo.	Ha debido pasar el tiempo lento, lento, minutos, siglos, eras.	5.0	false		
+0054_AUnRioLeLlamabanCarlos.txt	y no escuchabas a tu amante extático,	que te miraba preguntándote,	4.0	false	5_CC	
+0054_AUnRioLeLlamabanCarlos.txt	que te miraba preguntándote,	como miramos a nuestra primera enamorada para saber si le fluye un alma por los ojos,	4.0	false		
+0054_AUnRioLeLlamabanCarlos.txt	como miramos a nuestra primera enamorada para saber si le fluye un alma por los ojos,	y si en su sima el mundo será todo luz blanca,	4.0	false		
+0054_AUnRioLeLlamabanCarlos.txt	y si en su sima el mundo será todo luz blanca,	O si acaso su sonreír es sólo eso: una boca amarga que besa.	4.0	false		
+0054_AUnRioLeLlamabanCarlos.txt	O si acaso su sonreír es sólo eso: una boca amarga que besa.	Así te preguntaba: como le preguntamos a Dios en la sombra de los quince años,	5.0	false		
+0054_AUnRioLeLlamabanCarlos.txt	Así te preguntaba: como le preguntamos a Dios en la sombra de los quince años,	entre fiebres oscuras y los días — qué verano — tan lentos.	4.0	false		
+0054_AUnRioLeLlamabanCarlos.txt	entre fiebres oscuras y los días — qué verano — tan lentos.	Yo quería que me revelaras el secreto de la vida	5.0	false		
+0054_AUnRioLeLlamabanCarlos.txt	Yo quería que me revelaras el secreto de la vida	y de tu vida, y por qué te llamaban Carlos.	4.0	false		
+0054_AUnRioLeLlamabanCarlos.txt	y de tu vida, y por qué te llamaban Carlos.	Yo no sé por qué me he puesto tan triste, contemplando el fluir de este río.	4.0	false		
+0054_AUnRioLeLlamabanCarlos.txt	Yo no sé por qué me he puesto tan triste, contemplando el fluir de este río.	Un río es agua, lágrimas: mas no sé quién las llora.	5.0	false		
+0054_AUnRioLeLlamabanCarlos.txt	Un río es agua, lágrimas: mas no sé quién las llora.	El río Carlos es una tristeza gris, mas no sé quién la llora.	5.0	false		
+0054_AUnRioLeLlamabanCarlos.txt	El río Carlos es una tristeza gris, mas no sé quién la llora.	Pero sé que la tristeza es gris y fluye.	5.0	false		
+0054_AUnRioLeLlamabanCarlos.txt	Pero sé que la tristeza es gris y fluye.	Porque sólo fluye en el mundo la tristeza.	5.0	false		
+0054_AUnRioLeLlamabanCarlos.txt	Porque sólo fluye en el mundo la tristeza.	Todo lo que fluye es lágrimas.	5.0	false		
+0054_AUnRioLeLlamabanCarlos.txt	de esta tristeza, de este	río al que llamaban Dámaso, digo, Carlos.	2.0	false		2_NP
+0054_AUnRioLeLlamabanCarlos.txt	río al que llamaban Dámaso, digo, Carlos.	EOT	5.0	false		
+0054_AUnRioLeLlamabanCarlos.txt	Como yo no sé quién te llora, río Carlos,	como yo no sé por qué eres una tristeza	5.0	false		
+0054_AUnRioLeLlamabanCarlos.txt	como yo no sé por qué eres una tristeza	ni por qué te llaman Carlos.	4.0	false		
+0054_AUnRioLeLlamabanCarlos.txt	ni por qué te llaman Carlos.	Era bien de mañana cuando yo me he sentado a contemplar el misterio fluyente de este río,	5.0	false		
+0054_AUnRioLeLlamabanCarlos.txt	Era bien de mañana cuando yo me he sentado a contemplar el misterio fluyente de este río,	y he pasado muchas horas preguntándome, preguntándote.	4.0	false		
+0054_AUnRioLeLlamabanCarlos.txt	y he pasado muchas horas preguntándome, preguntándote.	Preguntando a este río, gris lo mismo que un dios;	5.0	false		
+0054_AUnRioLeLlamabanCarlos.txt	Preguntando a este río, gris lo mismo que un dios;	preguntándome, como se le pregunta a un dios triste:	5.0	false		
+0054_AUnRioLeLlamabanCarlos.txt	preguntándome, como se le pregunta a un dios triste:	¿qué buscan los ríos?, ¿qué es un río?	4.0	false		
+0054_AUnRioLeLlamabanCarlos.txt	¿qué buscan los ríos?, ¿qué es un río?	Dime, dime qué eres, qué buscas	5.0	false		
+0054_AUnRioLeLlamabanCarlos.txt	Dime, dime qué eres, qué buscas	río, y por qué te llaman Carlos.	5.0	false		
+0054_AUnRioLeLlamabanCarlos.txt	río, y por qué te llaman Carlos.	Y ahora me fluye dentro una tristeza,	5.0	false		
+0054_AUnRioLeLlamabanCarlos.txt	Y ahora me fluye dentro una tristeza,	un río de tristeza gris,	4.0	false		
+0054_AUnRioLeLlamabanCarlos.txt	un río de tristeza gris,	con lentos puentes grises, como estructuras funerales grises.	4.0	false		
+0054_AUnRioLeLlamabanCarlos.txt	con lentos puentes grises, como estructuras funerales grises.	Tengo frío en el alma y en los pies.	5.0	false		
+0054_AUnRioLeLlamabanCarlos.txt	Tengo frío en el alma y en los pies.	Y el sol se pone.	5.0	false		
+0054_AUnRioLeLlamabanCarlos.txt	siempre anhelan futuro, como tú lento y gris.	Y para preguntarte por qué te llaman Carlos.	5.0	false		
+0054_AUnRioLeLlamabanCarlos.txt	Yo me he sentado allí, sobre la hierba quemada del invierno, para pensar por qué los ríos	siempre anhelan futuro, como tú lento y gris.	3.0	false		
+0054_AUnRioLeLlamabanCarlos.txt	de hierba se distiende, pegada a la ribera.	Yo me he sentado allí, sobre la hierba quemada del invierno, para pensar por qué los ríos	5.0	false		
+0054_AUnRioLeLlamabanCarlos.txt	A veces, suburbana, verde, una sonrisilla	de hierba se distiende, pegada a la ribera.	2.0	false		2_NP
+0054_AUnRioLeLlamabanCarlos.txt	Y el río fluye y fluye, indiferente.	A veces, suburbana, verde, una sonrisilla	5.0	false		
+0054_AUnRioLeLlamabanCarlos.txt	y entre hangares que anuncios y consignas coronan.	Y el río fluye y fluye, indiferente.	5.0	false		
+0054_AUnRioLeLlamabanCarlos.txt	entre edificios nobles, a Minerva sagrados,	y entre hangares que anuncios y consignas coronan.	4.0	false		
+0054_AUnRioLeLlamabanCarlos.txt	Carlos es una tristeza, muy mansa y gris, que fluye	entre edificios nobles, a Minerva sagrados,	3.0	false		
+0054_AUnRioLeLlamabanCarlos.txt	tu unicidad, esa alma de agua única,	por la que te conocen por Carlos.	3.0	false		
+0054_AUnRioLeLlamabanCarlos.txt	yo quería indagar el último recinto de tu vida:	tu unicidad, esa alma de agua única,	4.0	false		
+0054_AUnRioLeLlamabanCarlos.txt	cuál de tus mil reflejos, tu reflejo absoluto;	yo quería indagar el último recinto de tu vida:	4.0	false		
+0054_AUnRioLeLlamabanCarlos.txt	qué instante era tu instante;	cuál de tus mil reflejos, tu reflejo absoluto;	4.0	false		
+0054_AUnRioLeLlamabanCarlos.txt	y qué eran, qué significaban «fluir», «fluido», «fluente»;	qué instante era tu instante;	4.0	false		
+0054_AUnRioLeLlamabanCarlos.txt	(género, especie)	y qué eran, qué significaban «fluir», «fluido», «fluente»;	4.0	false		
+0054_AUnRioLeLlamabanCarlos.txt	Todo lo que fluye es tristeza, y no sabemos de dónde viene la tristeza.	Como yo no sé quién te llora, río Carlos,	5.0	false		
+0054_AUnRioLeLlamabanCarlos.txt	Todo lo que fluye es lágrimas.	Todo lo que fluye es tristeza, y no sabemos de dónde viene la tristeza.	5.0	false		
+0054_AUnRioLeLlamabanCarlos.txt	y dime, di, por qué te llaman Carlos.	Ah, loco, yo, loco, quería saber qué eras, quién eras	5.0	false		
+0054_AUnRioLeLlamabanCarlos.txt	Dímelo, río,	y dime, di, por qué te llaman Carlos.	5.0	false		
+0054_AUnRioLeLlamabanCarlos.txt	Ah, loco, yo, loco, quería saber qué eras, quién eras	(género, especie)	3.0	false		
+0054_AUnRioLeLlamabanCarlos.txt	quería preguntarte, preguntarme tu secreto;	convencerme de que los ríos resbalan hacia un anhelo y viven;	4.0	false		
+0054_AUnRioLeLlamabanCarlos.txt	convencerme de que los ríos resbalan hacia un anhelo y viven;	y que cada uno nace y muere distinto (lo mismo que a ti te llaman Carlos).	4.0	false		
+0054_AUnRioLeLlamabanCarlos.txt	y que cada uno nace y muere distinto (lo mismo que a ti te llaman Carlos).	Quería preguntarte, mi alma quería preguntarte	5.0	false		
+0054_AUnRioLeLlamabanCarlos.txt	Quería preguntarte, mi alma quería preguntarte	por qué anhelas, hacia qué resbalas, para qué vives.	4.0	false		
+0054_AUnRioLeLlamabanCarlos.txt	por qué anhelas, hacia qué resbalas, para qué vives.	Dímelo, río,	5.0	false		
+0054_AUnRioLeLlamabanCarlos.txt	Y tú fluías, fluías, sin cesar, indiferente,	y no escuchabas a tu amante extático,	4.0	false		
+0054_AUnRioLeLlamabanCarlos.txt	Yo me senté en la orilla:	quería preguntarte, preguntarme tu secreto;	4.0	false		
+0054_AUnRioLeLlamabanCarlos.txt	Y para preguntarte por qué te llaman Carlos.	Y tú fluías, fluías, sin cesar, indiferente,	5.0	false		
+0024_nanasDeLaCebolla.txt	No sepas lo que pasa	ni lo que ocurre.	4.0	false		
+0024_nanasDeLaCebolla.txt	ni lo que ocurre.	EOT	5.0	false		
+0024_nanasDeLaCebolla.txt	como cinco jazmines	adolescentes.	2.0	true		2_NP
+0024_nanasDeLaCebolla.txt	adolescentes.	Frontera de los besos	5.0	false		
+0024_nanasDeLaCebolla.txt	Frontera de los besos	serán mañana,	3.0	false		
+0024_nanasDeLaCebolla.txt	serán mañana,	cuando en la dentadura	4.0	false		
+0024_nanasDeLaCebolla.txt	cuando en la dentadura	sientas un arma.	3.0	false		
+0024_nanasDeLaCebolla.txt	sientas un arma.	Sientas un fuego	5.0	false		
+0024_nanasDeLaCebolla.txt	Sientas un fuego	correr dientes abajo	4.0	false		
+0024_nanasDeLaCebolla.txt	correr dientes abajo	buscando el centro.	3.0	false		
+0024_nanasDeLaCebolla.txt	buscando el centro.	Vuela niño en la doble	5.0	false		
+0024_nanasDeLaCebolla.txt	Vuela niño en la doble	luna del pecho.	2.0	false		2_NP
+0024_nanasDeLaCebolla.txt	luna del pecho.	Él, triste de cebolla.	5.0	false		
+0024_nanasDeLaCebolla.txt	Él, triste de cebolla.	Tú, satisfecho.	5.0	false		
+0024_nanasDeLaCebolla.txt	Tú, satisfecho.	No te derrumbes.	5.0	false		
+0024_nanasDeLaCebolla.txt	No te derrumbes.	No sepas lo que pasa	5.0	false		
+0024_nanasDeLaCebolla.txt	Con cinco dientes	como cinco jazmines	3.0	false		
+0024_nanasDeLaCebolla.txt	ferocidades.	Con cinco dientes	5.0	false		
+0024_nanasDeLaCebolla.txt	Ríete siempre.	Siempre en la cuna,	5.0	false		
+0024_nanasDeLaCebolla.txt	Siempre en la cuna,	defendiendo la risa	3.0	false		
+0024_nanasDeLaCebolla.txt	defendiendo la risa	pluma por pluma.	3.0	false		
+0024_nanasDeLaCebolla.txt	pluma por pluma.	Ser de vuelo tan alto,	5.0	false		
+0024_nanasDeLaCebolla.txt	Ser de vuelo tan alto,	tan extendido,	3.0	false		
+0024_nanasDeLaCebolla.txt	tan extendido,	que tu carne parece	4.0	false		
+0024_nanasDeLaCebolla.txt	que tu carne parece	cielo cernido.	3.0	false		
+0024_nanasDeLaCebolla.txt	cielo cernido.	¡Si yo pudiera	5.0	false		
+0024_nanasDeLaCebolla.txt	¡Si yo pudiera	remontarme al origen	2.0	false		2_VP
+0024_nanasDeLaCebolla.txt	remontarme al origen	de tu carrera!	2.0	true		2_NP
+0024_nanasDeLaCebolla.txt	de tu carrera!	Al octavo mes ríes	5.0	false		
+0024_nanasDeLaCebolla.txt	Al octavo mes ríes	con cinco azahares.	3.0	false		
+0024_nanasDeLaCebolla.txt	con cinco azahares.	Con cinco diminutas	5.0	false		
+0024_nanasDeLaCebolla.txt	Con cinco diminutas	ferocidades.	2.0	true		2_ADJP
+0024_nanasDeLaCebolla.txt	Desperté de ser niño.	Nunca despiertes.	5.0	false		
+0024_nanasDeLaCebolla.txt	desde tu cuerpo!	Desperté de ser niño.	5.0	false		
+0024_nanasDeLaCebolla.txt	se remonta, aletea,	desde tu cuerpo!	3.0	false		
+0024_nanasDeLaCebolla.txt	¡Cuánto jilguero	se remonta, aletea,	3.0	false		
+0024_nanasDeLaCebolla.txt	coloreado.	¡Cuánto jilguero	5.0	false		
+0024_nanasDeLaCebolla.txt	el vivir como nunca	coloreado.	3.0	false		
+0024_nanasDeLaCebolla.txt	súbito el párpado,	el vivir como nunca	3.0	false		
+0024_nanasDeLaCebolla.txt	Nunca despiertes.	Triste llevo la boca.	5.0	false		
+0024_nanasDeLaCebolla.txt	Triste llevo la boca.	Ríete siempre.	5.0	false		
+0024_nanasDeLaCebolla.txt	Es tu risa la espada	más victoriosa.	2.0	false		2_NP
+0024_nanasDeLaCebolla.txt	más victoriosa.	Vencedor de las flores	5.0	false		
+0024_nanasDeLaCebolla.txt	Vencedor de las flores	y las alondras.	2.0	false		2_PP
+0024_nanasDeLaCebolla.txt	y las alondras.	Rival del sol.	5.0	false		
+0024_nanasDeLaCebolla.txt	Rival del sol.	Porvenir de mis huesos	5.0	false		
+0024_nanasDeLaCebolla.txt	Porvenir de mis huesos	y de mi amor.	2.0	true		2_PP
+0024_nanasDeLaCebolla.txt	La carne aleteante,	súbito el párpado,	3.0	false		
+0024_nanasDeLaCebolla.txt	que en el alma al oírte,	bata el espacio.	4.0	false		
+0024_nanasDeLaCebolla.txt	bata el espacio.	Tu risa me hace libre,	5.0	false		
+0024_nanasDeLaCebolla.txt	Tu risa me hace libre,	me pone alas.	4.0	false		
+0024_nanasDeLaCebolla.txt	me pone alas.	Soledades me quita,	5.0	false		
+0024_nanasDeLaCebolla.txt	Soledades me quita,	cárcel me arranca.	4.0	false		
+0024_nanasDeLaCebolla.txt	cárcel me arranca.	Boca que vuela,	5.0	false		
+0024_nanasDeLaCebolla.txt	Boca que vuela,	corazón que en tus labios	4.0	false		
+0024_nanasDeLaCebolla.txt	corazón que en tus labios	relampaguea.	3.0	false		
+0024_nanasDeLaCebolla.txt	relampaguea.	Es tu risa la espada	5.0	false		
+0024_nanasDeLaCebolla.txt	y de mi amor.	La carne aleteante,	5.0	false		
+0024_nanasDeLaCebolla.txt	resuelta en luna,	se derrama hilo a hilo	4.0	false		
+0024_nanasDeLaCebolla.txt	Una mujer morena,	resuelta en luna,	3.0	false		
+0024_nanasDeLaCebolla.txt	Pero tu sangre,	escarchada de azúcar,	2.0	false		
+0024_nanasDeLaCebolla.txt	escarchada de azúcar,	cebolla y hambre.	4.0	false		2_PP
+0024_nanasDeLaCebolla.txt	se amamantaba.	Pero tu sangre,	5.0	false		
+0024_nanasDeLaCebolla.txt	Ríete tanto	que en el alma al oírte,	4.0	false		
+0024_nanasDeLaCebolla.txt	la luz del mundo.	Ríete tanto	3.0	false		
+0024_nanasDeLaCebolla.txt	Es tu risa en los ojos	la luz del mundo.	3.0	false		
+0024_nanasDeLaCebolla.txt	ríete mucho.	Es tu risa en los ojos	5.0	false		
+0024_nanasDeLaCebolla.txt	Alondra de mi casa,	ríete mucho.	3.0	false		
+0024_nanasDeLaCebolla.txt	que te tragas la luna	cuando es preciso.	4.0	false		
+0024_nanasDeLaCebolla.txt	cuando es preciso.	Alondra de mi casa,	5.0	false		
+0024_nanasDeLaCebolla.txt	Con sangre de cebolla	se amamantaba.	3.0	false		
+0024_nanasDeLaCebolla.txt	mi niño estaba.	Con sangre de cebolla	5.0	false		
+0024_nanasDeLaCebolla.txt	cerrada y pobre:	escarcha de tus días	4.0	false		
+0024_nanasDeLaCebolla.txt	La cebolla es escarcha	cerrada y pobre:	2.0	true		2_NP
+0024_nanasDeLaCebolla.txt	En la cuna del hambre	mi niño estaba.	3.0	false		
+0024_nanasDeLaCebolla.txt	grande y redonda.	En la cuna del hambre	5.0	false		
+0024_nanasDeLaCebolla.txt	hielo negro y escarcha	grande y redonda.	2.0	true		2_NP
+0024_nanasDeLaCebolla.txt	Hambre y cebolla:	hielo negro y escarcha	3.0	false		
+0024_nanasDeLaCebolla.txt	y de mis noches.	Hambre y cebolla:	5.0	false		
+0024_nanasDeLaCebolla.txt	escarcha de tus días	y de mis noches.	2.0	true		2_PP
+0024_nanasDeLaCebolla.txt	cebolla y hambre.	Una mujer morena,	5.0	false		
+0024_nanasDeLaCebolla.txt	se derrama hilo a hilo	sobre la cuna.	3.0	false		
+0024_nanasDeLaCebolla.txt	Ríete, niño,	que te tragas la luna	4.0	false		
+0024_nanasDeLaCebolla.txt	sobre la cuna.	Ríete, niño,	5.0	false		
+0014_SueltaMiMansoMayoralExtrano.txt	pardo, encrespado, y los ojuelos tiene	como durmiendo en regalado sueño.	4.0	false		
+0014_SueltaMiMansoMayoralExtrano.txt	Si pides señas, tiene el vellocino	pardo, encrespado, y los ojuelos tiene	2.0	true		2_NP
+0014_SueltaMiMansoMayoralExtrano.txt	que aun tienen sal las manos de su dueño.	EOT	5.0	false		
+0014_SueltaMiMansoMayoralExtrano.txt	suelta, y verásle si a mi choza viene,	que aun tienen sal las manos de su dueño.	4.0	false		
+0014_SueltaMiMansoMayoralExtrano.txt	Si piensas que no soy su dueño, Alcino,	suelta, y verásle si a mi choza viene,	4.0	false		
+0014_SueltaMiMansoMayoralExtrano.txt	como durmiendo en regalado sueño.	Si piensas que no soy su dueño, Alcino,	5.0	false		
+0014_SueltaMiMansoMayoralExtrano.txt	deja la prenda que en el alma adoro,	perdida por tu bien y por mi daño.	4.0	false		
+0014_SueltaMiMansoMayoralExtrano.txt	perdida por tu bien y por mi daño.	Ponle su esquila de labrado estaño,	5.0	false		
+0014_SueltaMiMansoMayoralExtrano.txt	Ponle su esquila de labrado estaño,	y no le engañen tus collares de oro,	4.0	false		
+0014_SueltaMiMansoMayoralExtrano.txt	y no le engañen tus collares de oro,	toma en albricias este blanco toro,	4.0	false		
+0014_SueltaMiMansoMayoralExtrano.txt	toma en albricias este blanco toro,	que a las primeras hierbas cumple un año.	4.0	false	5_CC	
+0014_SueltaMiMansoMayoralExtrano.txt	que a las primeras hierbas cumple un año.	Si pides señas, tiene el vellocino	5.0	false		
+0014_SueltaMiMansoMayoralExtrano.txt	Suelta mi manso, mayoral extraño,	pues otro tienes de tu igual decoro,	4.0	false		
+0014_SueltaMiMansoMayoralExtrano.txt	pues otro tienes de tu igual decoro,	deja la prenda que en el alma adoro,	4.0	false		
+0047_IntelijenciaDame.txt	y suyo, y mío, de las cosas!	EOT	5.0	false		
+0047_IntelijenciaDame.txt	el nombre esacto, y tuyo,	y suyo, y mío, de las cosas!	3.0	false		
+0047_IntelijenciaDame.txt	los que ya las olvidan, a las cosas;	que por mí vayan todos	4.0	false		
+0047_IntelijenciaDame.txt	que por mí vayan todos	los que ya las olvidan, a las cosas;	4.0	false	4_CC	
+0047_IntelijenciaDame.txt	¡Intelijencia, dame	el nombre esacto, y tuyo,	3.0	false		
+0047_IntelijenciaDame.txt	los mismos que las aman, a las cosas...	¡Intelijencia, dame	5.0	false		
+0047_IntelijenciaDame.txt	el nombre esacto de las cosas!	Que mi palabra sea	5.0	false		
+0047_IntelijenciaDame.txt	que por mí vayan todos	los mismos que las aman, a las cosas...	4.0	false	4_CC	
+0047_IntelijenciaDame.txt	creada por mi alma nuevamente.	Que por mí vayan todos	5.0	false		
+0047_IntelijenciaDame.txt	Que por mí vayan todos	los que no las conocen, a las cosas;	4.0	false	4_CC	
+0047_IntelijenciaDame.txt	la cosa misma,	creada por mi alma nuevamente.	4.0	false		
+0047_IntelijenciaDame.txt	Que mi palabra sea	la cosa misma,	3.0	false		
+0047_IntelijenciaDame.txt	los que no las conocen, a las cosas;	que por mí vayan todos	4.0	false		
+0047_IntelijenciaDame.txt	Intelijencia, dame	el nombre esacto de las cosas!	3.0	false		
+0108_NoTeTardesQueMeMuero.txt	sin te vencer me venciste;	suéltame, pues me prendiste.	4.0	false		
+0108_NoTeTardesQueMeMuero.txt	carcelero,	no te tardes que me muero.	4.0	false		
+0108_NoTeTardesQueMeMuero.txt	ven y cumple mi esperança,	carcelero,	3.0	false		
+0108_NoTeTardesQueMeMuero.txt	no te tardes que me muero.	EOT	5.0	false		
+0108_NoTeTardesQueMeMuero.txt	no te tardes que me muero.	La llave para soltarme	4.0	false		
+0108_NoTeTardesQueMeMuero.txt	La llave para soltarme	ha de ser galardonarme,	3.0	false		
+0108_NoTeTardesQueMeMuero.txt	Carcelero,	no te tardes que me muero.	3.0	false		
+0108_NoTeTardesQueMeMuero.txt	Carcelero,	no te tardes que me muero.	3.0	false		
+0108_NoTeTardesQueMeMuero.txt	proponiendo no olvidarme.	Carcelero,	5.0	false		
+0108_NoTeTardesQueMeMuero.txt	ha de ser galardonarme,	proponiendo no olvidarme.	4.0	false		
+0108_NoTeTardesQueMeMuero.txt	no te tardes que me muero.	Sácame desta cadena,	5.0	false		
+0108_NoTeTardesQueMeMuero.txt	Carcelero,	no te tardes que me muero.	3.0	false		
+0108_NoTeTardesQueMeMuero.txt	pues tu tardar me condena.	Carcelero,	5.0	false		
+0108_NoTeTardesQueMeMuero.txt	no te tardes que me muero.	La primer vez que me viste	5.0	false		
+0108_NoTeTardesQueMeMuero.txt	que recibo muy gran pena,	pues tu tardar me condena.	4.0	false		
+0108_NoTeTardesQueMeMuero.txt	suéltame, pues me prendiste.	Carcelero,	5.0	false		
+0108_NoTeTardesQueMeMuero.txt	La primer vez que me viste	sin te vencer me venciste;	4.0	false		
+0108_NoTeTardesQueMeMuero.txt	carcelero,	no te tardes que me muero.	4.0	false		
+0108_NoTeTardesQueMeMuero.txt	no te tardes que me muero.	Bien sabes que la tardança	5.0	false		
+0108_NoTeTardesQueMeMuero.txt	Bien sabes que la tardança	trae gran desconfiança;	4.0	false		
+0108_NoTeTardesQueMeMuero.txt	trae gran desconfiança;	ven y cumple mi esperança,	4.0	false		
+0108_NoTeTardesQueMeMuero.txt	no te tardes que me muero.	Apresura tu venida	5.0	false		
+0108_NoTeTardesQueMeMuero.txt	Sácame desta cadena,	que recibo muy gran pena,	4.0	false	5_CC	
+0108_NoTeTardesQueMeMuero.txt	No te tardes que me muero,	carcelero,	3.0	false		
+0108_NoTeTardesQueMeMuero.txt	que la fe no está perdida,	carcelero,	3.0	false		
+0108_NoTeTardesQueMeMuero.txt	porque no pierda la vida,	que la fe no está perdida,	4.0	false		
+0108_NoTeTardesQueMeMuero.txt	Apresura tu venida	porque no pierda la vida,	4.0	false		
+0095_DelMarAzulLasTransparentesOlas.txt	me abandonó inconstante la fortuna.	EOT	5.0	false		
+0095_DelMarAzulLasTransparentesOlas.txt	Y huyen abandonándome en la playa	a la terrena, inacabable lucha,	3.0	false		
+0095_DelMarAzulLasTransparentesOlas.txt	Inquietas lamen de mi planta el borde,	lánzanme airosas su nevada espuma,	4.0	false		
+0095_DelMarAzulLasTransparentesOlas.txt	y ellas de mí se burlan.	Y huyen abandonándome en la playa	5.0	false		
+0095_DelMarAzulLasTransparentesOlas.txt	a la terrena, inacabable lucha,	como en las tristes playas de la vida	5.0	false		
+0095_DelMarAzulLasTransparentesOlas.txt	seguirlas por la líquida llanura,	se hunde mi pie en la linfa transparente	4.0	false		
+0095_DelMarAzulLasTransparentesOlas.txt	Mas cuando ansiosa quiero	seguirlas por la líquida llanura,	4.0	false		
+0095_DelMarAzulLasTransparentesOlas.txt	como en las tristes playas de la vida	me abandonó inconstante la fortuna.	3.0	false		
+0095_DelMarAzulLasTransparentesOlas.txt	se hunde mi pie en la linfa transparente	y ellas de mí se burlan.	4.0	false		
+0095_DelMarAzulLasTransparentesOlas.txt	tentadoras me besan y me buscan.	Inquietas lamen de mi planta el borde,	5.0	false		
+0095_DelMarAzulLasTransparentesOlas.txt	Del mar azul las transparentes olas	mientras blandas murmuran	3.0	false		
+0095_DelMarAzulLasTransparentesOlas.txt	lánzanme airosas su nevada espuma,	y pienso que me llaman, que me atraen	4.0	false		
+0095_DelMarAzulLasTransparentesOlas.txt	y pienso que me llaman, que me atraen	hacia sus salas húmedas.	3.0	false		
+0095_DelMarAzulLasTransparentesOlas.txt	hacia sus salas húmedas.	Mas cuando ansiosa quiero	5.0	false		
+0095_DelMarAzulLasTransparentesOlas.txt	sobre la arena, hasta mis pies rodando,	tentadoras me besan y me buscan.	4.0	false		
+0095_DelMarAzulLasTransparentesOlas.txt	mientras blandas murmuran	sobre la arena, hasta mis pies rodando,	3.0	true		
+0104_OtroTiempoVendraDistintoAEste.txt	insomne, fatigado, velando	mis armas derrotadas,	3.0	false		
+0104_OtroTiempoVendraDistintoAEste.txt	estoy aquí,	insomne, fatigado, velando	3.0	false		
+0104_OtroTiempoVendraDistintoAEste.txt	y canto	todo lo que perdí: por lo que muero.	3.0	false		
+0104_OtroTiempoVendraDistintoAEste.txt	como la espuma sucia	de un día anticipadamente inútil,	2.0	false		2_NP
+0104_OtroTiempoVendraDistintoAEste.txt	de un día anticipadamente inútil,	estoy aquí,	4.0	false		
+0104_OtroTiempoVendraDistintoAEste.txt	violines estirándose indolentes	en una noche densa de perfumes,	3.0	false		
+0104_OtroTiempoVendraDistintoAEste.txt	otras historias:	violines estirándose indolentes	4.0	false		
+0104_OtroTiempoVendraDistintoAEste.txt	Otro tiempo vendrá distinto a éste.	Y alguien dirá:	5.0	false		
+0104_OtroTiempoVendraDistintoAEste.txt	bellas palabras calificativas	para expresar amor ilimitado,	3.0	false		
+0104_OtroTiempoVendraDistintoAEste.txt	cuando es la luz del alba	como la espuma sucia	3.0	false		
+0104_OtroTiempoVendraDistintoAEste.txt	Y alguien dirá:	«Hablaste mal. Debiste haber contado	4.0	false		
+0104_OtroTiempoVendraDistintoAEste.txt	mis armas derrotadas,	y canto	4.0	false		
+0104_OtroTiempoVendraDistintoAEste.txt	todo lo que perdí: por lo que muero.	EOT	5.0	false		
+0104_OtroTiempoVendraDistintoAEste.txt	«Hablaste mal. Debiste haber contado	otras historias:	3.0	false		
+0104_OtroTiempoVendraDistintoAEste.txt	amor al fin sobre las cosas	todas».	2.0	true		2_NP
+0104_OtroTiempoVendraDistintoAEste.txt	Pero hoy,	cuando es la luz del alba	3.0	false		
+0104_OtroTiempoVendraDistintoAEste.txt	en una noche densa de perfumes,	bellas palabras calificativas	4.0	false		
+0104_OtroTiempoVendraDistintoAEste.txt	todas».	Pero hoy,	5.0	false		
+0104_OtroTiempoVendraDistintoAEste.txt	para expresar amor ilimitado,	amor al fin sobre las cosas	4.0	false		
+0060_RomanceDeLaConquistaDeAlhama.txt	Las cartas echó en el fuego,	y al mensajero matara;	4.0	false		
+0060_RomanceDeLaConquistaDeAlhama.txt	Paseábase el rey moro	por la ciudad de Granada,	3.0	false		
+0060_RomanceDeLaConquistaDeAlhama.txt	— ¿Para qué nos llamas, rey,	a qué fué vuestra llamada?	4.0	false		
+0060_RomanceDeLaConquistaDeAlhama.txt	¡Ay de mi Alhama!	Las cartas echó en el fuego,	5.0	false		
+0060_RomanceDeLaConquistaDeAlhama.txt	cómo Alhama era ganada.	¡Ay de mi Alhama!	5.0	false		
+0060_RomanceDeLaConquistaDeAlhama.txt	Cartas le fueron venidas	cómo Alhama era ganada.	4.0	false		
+0060_RomanceDeLaConquistaDeAlhama.txt	hasta la de Vivarrambla.	Cartas le fueron venidas	5.0	false		
+0060_RomanceDeLaConquistaDeAlhama.txt	desde la puerta de Elvira	hasta la de Vivarrambla.	3.0	false		
+0060_RomanceDeLaConquistaDeAlhama.txt	por la ciudad de Granada,	desde la puerta de Elvira	3.0	false		
+0060_RomanceDeLaConquistaDeAlhama.txt	y al mensajero matara;	echó mano a sus cabellos	4.0	false		
+0060_RomanceDeLaConquistaDeAlhama.txt	que eran la flor de Granada;	cogiste los tornadizos	4.0	false		
+0060_RomanceDeLaConquistaDeAlhama.txt	mataste los bencerrajes,	que eran la flor de Granada;	4.0	false	5_CC	
+0060_RomanceDeLaConquistaDeAlhama.txt	— Bien se te emplea, buen rey,	buen rey, bien se te empleara;	4.0	false		
+0060_RomanceDeLaConquistaDeAlhama.txt	buen rey, bien se te empleara;	mataste los bencerrajes,	4.0	false		
+0060_RomanceDeLaConquistaDeAlhama.txt	¡Ay de mi Alhama!	— Bien se te emplea, buen rey,	5.0	false		
+0060_RomanceDeLaConquistaDeAlhama.txt	la gran pérdida de Alhama.	¡Ay de mi Alhama!	5.0	false		
+0060_RomanceDeLaConquistaDeAlhama.txt	— Para que sepáis, amigos,	la gran pérdida de Alhama.	3.0	false		
+0060_RomanceDeLaConquistaDeAlhama.txt	a qué fué vuestra llamada?	— Para que sepáis, amigos,	5.0	false		
+0060_RomanceDeLaConquistaDeAlhama.txt	echó mano a sus cabellos	y las sus barbas mesaba.	4.0	false		
+0060_RomanceDeLaConquistaDeAlhama.txt	¡Ay de mi Alhama!	EOT	5.0	false		
+0060_RomanceDeLaConquistaDeAlhama.txt	Allí habló un viejo alfaquí,	la barba bellida y cana:	3.0	false		
+0060_RomanceDeLaConquistaDeAlhama.txt	la barba bellida y cana:	— ¿Para qué nos llamas, rey,	4.0	false		
+0060_RomanceDeLaConquistaDeAlhama.txt	Cuatro a cuatro, cinco a cinco,	juntado se ha gran campaña.	3.0	false		
+0060_RomanceDeLaConquistaDeAlhama.txt	¡Ay de mi Alhama!	Cuatro a cuatro, cinco a cinco,	5.0	false		
+0060_RomanceDeLaConquistaDeAlhama.txt	que andaban por el arada.	¡Ay de mi Alhama!	5.0	false		
+0060_RomanceDeLaConquistaDeAlhama.txt	juntado se ha gran campaña.	Allí habló un viejo alfaquí,	5.0	false		
+0060_RomanceDeLaConquistaDeAlhama.txt	sus añafiles de plata,	porque lo oyesen los moros	4.0	false		
+0060_RomanceDeLaConquistaDeAlhama.txt	mandó tocar sus trompetas,	sus añafiles de plata,	4.0	false		
+0060_RomanceDeLaConquistaDeAlhama.txt	subido había a la Alhambra;	mandó tocar sus trompetas,	5.0	false		
+0060_RomanceDeLaConquistaDeAlhama.txt	por el Zacatín arriba	subido había a la Alhambra;	3.0	false		
+0060_RomanceDeLaConquistaDeAlhama.txt	y en un caballo cabalga;	por el Zacatín arriba	4.0	false		
+0060_RomanceDeLaConquistaDeAlhama.txt	Apeóse de la mula	y en un caballo cabalga;	4.0	false		
+0060_RomanceDeLaConquistaDeAlhama.txt	y las sus barbas mesaba.	Apeóse de la mula	5.0	false		
+0060_RomanceDeLaConquistaDeAlhama.txt	porque lo oyesen los moros	que andaban por el arada.	4.0	false	4_CC	
+0060_RomanceDeLaConquistaDeAlhama.txt	Por eso mereces, rey,	una pena muy doblada,	3.0	false		
+0060_RomanceDeLaConquistaDeAlhama.txt	de Córdoba la nombrada.	Por eso mereces, rey,	5.0	false		
+0060_RomanceDeLaConquistaDeAlhama.txt	que te pierdas tú y el reino	y que se acabe Granada.	4.0	false		
+0060_RomanceDeLaConquistaDeAlhama.txt	y que se acabe Granada.	¡Ay de mi Alhama!	5.0	false		
+0060_RomanceDeLaConquistaDeAlhama.txt	cogiste los tornadizos	de Córdoba la nombrada.	2.0	false		2_NP
+0060_RomanceDeLaConquistaDeAlhama.txt	una pena muy doblada,	que te pierdas tú y el reino	4.0	false		
+0098_NoMeMiresAsiALosOjosHijoMio.txt	y de santo... ¡no sé lo qué decirte!	EOT	5.0	false		
+0098_NoMeMiresAsiALosOjosHijoMio.txt	De imbécil, Dios te libre,	y de santo... ¡no sé lo qué decirte!	4.0	false		
+0098_NoMeMiresAsiALosOjosHijoMio.txt	pues en la tierra	para vivir alegre	3.0	false		
+0098_NoMeMiresAsiALosOjosHijoMio.txt	y cuando yo te falte	sea el veneno de tu pobre vida.	4.0	false		
+0098_NoMeMiresAsiALosOjosHijoMio.txt	no, no te quiero alegre,	pues en la tierra	4.0	false		
+0098_NoMeMiresAsiALosOjosHijoMio.txt	¿Alegría te dije?	no, no te quiero alegre,	5.0	false		
+0098_NoMeMiresAsiALosOjosHijoMio.txt	te vele el sol de la alegría dulce.	¿Alegría te dije?	5.0	false		
+0098_NoMeMiresAsiALosOjosHijoMio.txt	Nunca, nunca, la sombra de tu padre	te vele el sol de la alegría dulce.	3.0	false		
+0098_NoMeMiresAsiALosOjosHijoMio.txt	sea el veneno de tu pobre vida.	Nunca, nunca, la sombra de tu padre	5.0	false		
+0098_NoMeMiresAsiALosOjosHijoMio.txt	No me mires así a los ojos, hijo mío,	no quiero que me arranques mi secreto,	4.0	false		
+0098_NoMeMiresAsiALosOjosHijoMio.txt	menester es ser santo o ser imbécil.	De imbécil, Dios te libre,	5.0	false		
+0098_NoMeMiresAsiALosOjosHijoMio.txt	no quiero que me arranques mi secreto,	y cuando yo te falte	4.0	false		
+0098_NoMeMiresAsiALosOjosHijoMio.txt	para vivir alegre	menester es ser santo o ser imbécil.	4.0	false		
+0071_Eucaristia.txt	comer tu corazón, y que su pulpa	como maná celeste se derrita	3.0	false		
+0071_Eucaristia.txt	como maná celeste se derrita	sobre el ardor de nuestra seca lengua:	3.0	false		
+0071_Eucaristia.txt	que no se sacia con abrazos, besos,	ni con enlace conyugal alguno.	2.0	false		2_PP
+0071_Eucaristia.txt	que se hizo carne; fiero amor de vida	que no se sacia con abrazos, besos,	4.0	false	5_CC	
+0071_Eucaristia.txt	hambre de la palabra creadora	que se hizo carne; fiero amor de vida	4.0	false	5_CC	
+0071_Eucaristia.txt	amor que es hambre, amor de las entrañas;	hambre de la palabra creadora	3.0	false		
+0071_Eucaristia.txt	Amor de Ti nos quema, blanco cuerpo;	amor que es hambre, amor de las entrañas;	4.0	false		
+0071_Eucaristia.txt	nuestra divina hambre carnal de Ti.	EOT	5.0	false		
+0071_Eucaristia.txt	Carne de Dios, Verbo encarnado, encarna	nuestra divina hambre carnal de Ti.	3.0	false		
+0071_Eucaristia.txt	«¡Venid, comed, tomad: éste es mi cuerpo!»	Carne de Dios, Verbo encarnado, encarna	5.0	false		
+0071_Eucaristia.txt	de entregarte amoroso nos repites:	«¡Venid, comed, tomad: éste es mi cuerpo!»	4.0	false		
+0071_Eucaristia.txt	Y tus brazos abriendo como en muestra	de entregarte amoroso nos repites:	2.0	true		2_NP
+0071_Eucaristia.txt	quiere saber sabor de tus redaños,	comer tu corazón, y que su pulpa	4.0	false		
+0071_Eucaristia.txt	¡oh Cordero de Dios! manjar te quiere;	quiere saber sabor de tus redaños,	4.0	false		
+0071_Eucaristia.txt	Nuestro amor entrañado, amor hecho hambre,	¡oh Cordero de Dios! manjar te quiere;	3.0	false		
+0071_Eucaristia.txt	pan de inmortalidad, carne divina.	Nuestro amor entrañado, amor hecho hambre,	5.0	false		
+0071_Eucaristia.txt	Sólo comerte nos apaga el ansia,	pan de inmortalidad, carne divina.	4.0	false		
+0071_Eucaristia.txt	ni con enlace conyugal alguno.	Sólo comerte nos apaga el ansia,	5.0	false		
+0071_Eucaristia.txt	que no es gozar en Ti: es hacerte nuestro,	carne de nuestra carne, y tus dolores	3.0	false		
+0071_Eucaristia.txt	sobre el ardor de nuestra seca lengua:	que no es gozar en Ti: es hacerte nuestro,	4.0	false		
+0071_Eucaristia.txt	pasar para vivir muerte de vida.	Y tus brazos abriendo como en muestra	5.0	false		
+0071_Eucaristia.txt	carne de nuestra carne, y tus dolores	pasar para vivir muerte de vida.	3.0	false		
+0089_ArboleArbole.txt	con largas capas oscuras.	«Vente a Córdoba, muchacha.»	5.0	false		
+0089_ArboleArbole.txt	«Vente a Córdoba, muchacha.»	La niña no los escucha.	5.0	false		
+0089_ArboleArbole.txt	La niña no los escucha.	Cuando la tarde se puso	5.0	false		
+0089_ArboleArbole.txt	Cuando la tarde se puso	morada, con luz difusa,	3.0	true		
+0089_ArboleArbole.txt	morada, con luz difusa,	pasó un joven que llevaba	3.0	false		
+0089_ArboleArbole.txt	pasó un joven que llevaba	rosas y mirtos de luna.	3.0	false		
+0089_ArboleArbole.txt	delgaditos de cintura,	con trajes color naranja	3.0	false		
+0089_ArboleArbole.txt	con trajes color naranja	y espadas de plata antigua.	3.0	false		
+0089_ArboleArbole.txt	La niña no los escucha.	Pasaron tres torerillos	5.0	false		
+0089_ArboleArbole.txt	Pasaron tres torerillos	delgaditos de cintura,	2.0	false		2_NP
+0089_ArboleArbole.txt	sobre jacas andaluzas	con trajes de azul y verde,	3.0	false		
+0089_ArboleArbole.txt	con trajes de azul y verde,	con largas capas oscuras.	3.0	false		
+0089_ArboleArbole.txt	la prende por la cintura.	Pasaron cuatro jinetes,	5.0	false		
+0089_ArboleArbole.txt	Pasaron cuatro jinetes,	sobre jacas andaluzas	3.0	false		
+0089_ArboleArbole.txt	El viento, galán de torres,	la prende por la cintura.	3.0	false		
+0089_ArboleArbole.txt	está cogiendo aceituna.	El viento, galán de torres,	5.0	false		
+0089_ArboleArbole.txt	seco y verdé.	La niña del bello rostro	5.0	false		
+0089_ArboleArbole.txt	La niña del bello rostro	está cogiendo aceituna.	3.0	false		
+0089_ArboleArbole.txt	Y la niña no lo escucha.	La niña del bello rostro	5.0	false		
+0089_ArboleArbole.txt	seco y verdé.	EOT	5.0	false		
+0089_ArboleArbole.txt	Arbolé, arbolé	seco y verdé.	3.0	false		
+0089_ArboleArbole.txt	La niña del bello rostro	sigue cogiendo aceituna,	3.0	false		
+0089_ArboleArbole.txt	Arbolé, arbolé	seco y verdé.	3.0	false		
+0089_ArboleArbole.txt	ceñido por la cintura.	Arbolé, arbolé	5.0	false		
+0089_ArboleArbole.txt	sigue cogiendo aceituna,	con el brazo gris del viento	3.0	false		
+0089_ArboleArbole.txt	con el brazo gris del viento	ceñido por la cintura.	3.0	false		
+0089_ArboleArbole.txt	«Vente a Sevilla, muchacha.»	La niña no los escucha.	5.0	false		
+0089_ArboleArbole.txt	y espadas de plata antigua.	«Vente a Sevilla, muchacha.»	5.0	false		
+0089_ArboleArbole.txt	«Vente a Granada, muchacha.»	Y la niña no lo escucha.	5.0	false		
+0089_ArboleArbole.txt	rosas y mirtos de luna.	«Vente a Granada, muchacha.»	5.0	false		

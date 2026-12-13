@@ -1,0 +1,385 @@
+source	line1	line2	value	realisiert	CrossClause	phrasebreak
+0067_DeLosAlamosVengoMadre.txt	de ver cómo los menea el aire.	EOT	5.0	false		
+0067_DeLosAlamosVengoMadre.txt	De los álamos vengo, madre,	de ver cómo los menea el aire.	5.0	false		
+0067_DeLosAlamosVengoMadre.txt	de ver a mi linda amiga.	De los álamos vengo, madre,	5.0	false		
+0067_DeLosAlamosVengoMadre.txt	De los álamos vengo, madre,	de ver cómo los menea el aire.	5.0	false		
+0067_DeLosAlamosVengoMadre.txt	de ver cómo los menea el aire.	De los álamos de Sevilla	5.0	false		
+0067_DeLosAlamosVengoMadre.txt	De los álamos de Sevilla	de ver a mi linda amiga.	3.0	false		
+0036_AlbaRapida.txt	¡Ay, banderas de mi frente!	¡Qué galopar en mis ojos!	5.0	false		
+0036_AlbaRapida.txt	¡Qué galopar en mis ojos!	Ligero, el mundo amanece...	5.0	false		
+0036_AlbaRapida.txt	¡Qué remolino en mis ojos!	¡Qué galopar en mi frente!	5.0	false		
+0036_AlbaRapida.txt	¡Qué galopar en mi frente!	¡Qué caballos de blancura	5.0	false		
+0036_AlbaRapida.txt	¡Qué caballos de blancura	mi sangre en el cielo vierte!	3.0	false		
+0036_AlbaRapida.txt	¡Que se derrumban mis sienes!	¡Qué remolino en mis ojos!	5.0	false		
+0036_AlbaRapida.txt	¡Qué silencios tumba el alma!	¡Qué puertas cruza la Muerte!	5.0	false		
+0036_AlbaRapida.txt	sobre las aguas...	Ya vuelven	5.0	false		
+0036_AlbaRapida.txt	mi sangre en el cielo vierte!	Ya van por el viento, suben,	5.0	false		
+0036_AlbaRapida.txt	Ya vuelven	redondos, limpios, desnudos...	3.0	false		
+0036_AlbaRapida.txt	¡qué ramas al cielo tienden!	¡Qué silencios tumba el alma!	5.0	false		
+0036_AlbaRapida.txt	¡Pronto, que el reino se escapa!	¡Que se derrumban mis sienes!	5.0	false		
+0036_AlbaRapida.txt	Ligero, el mundo amanece...	EOT	5.0	false		
+0036_AlbaRapida.txt	su reino entre mis caballos!	¡que lo arrastran!, ¡que lo hieren!	5.0	false		
+0036_AlbaRapida.txt	¡que se me va!, ¡que se pierde	su reino entre mis caballos!	5.0	false		
+0036_AlbaRapida.txt	¡Ay, limpias yeguas del aire!	¡Ay, banderas de mi frente!	5.0	false		
+0036_AlbaRapida.txt	¡Ya se le tronchan las fuentes!	¡Ay, limpias yeguas del aire!	5.0	false		
+0036_AlbaRapida.txt	¡Pronto, que el reino se acaba!	¡Ya se le tronchan las fuentes!	5.0	false		
+0036_AlbaRapida.txt	bajo sus cascos celestes!	¡Pronto, que el reino se acaba!	5.0	false		
+0036_AlbaRapida.txt	¡que lo hacen pedazos, vivo,	bajo sus cascos celestes!	3.0	false		
+0036_AlbaRapida.txt	¡que lo arrastran!, ¡que lo hieren!	¡que lo hacen pedazos, vivo,	5.0	false		
+0036_AlbaRapida.txt	Ya van por el viento, suben,	saltan por la luz, se pierden	4.0	false		
+0036_AlbaRapida.txt	saltan por la luz, se pierden	sobre las aguas...	3.0	false		
+0036_AlbaRapida.txt	¡Qué puertas cruza la Muerte!	¡Pronto, que el reino se escapa!	5.0	false		
+0036_AlbaRapida.txt	¡Qué primavera de nieve!	Sujetadme el cuerpo, ¡pronto!	5.0	false		
+0036_AlbaRapida.txt	redondos, limpios, desnudos...	¡Qué primavera de nieve!	5.0	false		
+0036_AlbaRapida.txt	¡Qué luces, qué cuchilladas	sobre sus torres enciende!	3.0	false		
+0036_AlbaRapida.txt	sobre sus torres enciende!	Los brazos de mi corona,	5.0	false		
+0036_AlbaRapida.txt	¡Pronto, de prisa, mi reino,	que se me escapa, que huye,	5.0	false		
+0036_AlbaRapida.txt	que se me va por las fuentes!	¡Qué luces, qué cuchilladas	5.0	false		
+0036_AlbaRapida.txt	que se me escapa, que huye,	que se me va por las fuentes!	4.0	false		
+0036_AlbaRapida.txt	Sujetadme el cuerpo, ¡pronto!	¡que se me va!, ¡que se pierde	5.0	false		
+0036_AlbaRapida.txt	Los brazos de mi corona,	¡qué ramas al cielo tienden!	3.0	false		
+0034_BeatoSillon.txt	a la memoria. No pasa	nada. Los ojos no ven,	3.0	true		
+0034_BeatoSillon.txt	¡Beato sillón! La casa	corrobora su presencia	3.0	false		
+0034_BeatoSillon.txt	corrobora su presencia	con la vaga intermitencia	3.0	false		
+0034_BeatoSillon.txt	de su invocación en masa	a la memoria. No pasa	2.0	true		2_NP
+0034_BeatoSillon.txt	a marea, de tan alta,	de tan alta, sin vaivén.	3.0	false		
+0034_BeatoSillon.txt	nada. Los ojos no ven,	saben. El mundo está bien	4.0	false		
+0034_BeatoSillon.txt	con la vaga intermitencia	de su invocación en masa	2.0	true		2_NP
+0034_BeatoSillon.txt	saben. El mundo está bien	hecho. El instante lo exalta	2.0	false		2_ADJP
+0034_BeatoSillon.txt	de tan alta, sin vaivén.	EOT	5.0	false		
+0034_BeatoSillon.txt	hecho. El instante lo exalta	a marea, de tan alta,	3.0	false		
+0093_DicenQueNoHablanLasPlantas.txt	y ve temblando, aterida, que cubre la escarcha el prado.	Hay canas en mi cabeza; hay en los prados escarcha;	5.0	false		
+0093_DicenQueNoHablanLasPlantas.txt	con la eterna primavera de la vida y de los campos,	y ya bien pronto, bien pronto, tendrá los cabellos canos	4.0	false		
+0093_DicenQueNoHablanLasPlantas.txt	Dicen que no hablan las plantas, ni las fuentes, ni los pájaros,	ni el onda, con sus rumores, ni con su brillo los astros.	4.0	false		
+0093_DicenQueNoHablanLasPlantas.txt	— Ahí va la loca, soñando	con la eterna primavera de la vida y de los campos,	3.0	false		
+0093_DicenQueNoHablanLasPlantas.txt	y ya bien pronto, bien pronto, tendrá los cabellos canos	y ve temblando, aterida, que cubre la escarcha el prado.	4.0	false		
+0093_DicenQueNoHablanLasPlantas.txt	Lo dicen; pero no es cierto, pues siempre cuando yo paso	de mí murmuran y exclaman:	3.0	false		
+0093_DicenQueNoHablanLasPlantas.txt	de mí murmuran y exclaman:	— Ahí va la loca, soñando	3.0	false		
+0093_DicenQueNoHablanLasPlantas.txt	¡Astros y fuentes y flores!, no murmuréis de mis sueños;	sin ellos, ¿cómo admiraros, ni cómo vivir sin ellos?	4.0	false		
+0093_DicenQueNoHablanLasPlantas.txt	aunque los unos se agostan y aunque las otras se abrasan.	¡Astros y fuentes y flores!, no murmuréis de mis sueños;	5.0	false		
+0093_DicenQueNoHablanLasPlantas.txt	y la perenne frescura de los campos y las almas,	aunque los unos se agostan y aunque las otras se abrasan.	4.0	false		
+0093_DicenQueNoHablanLasPlantas.txt	Hay canas en mi cabeza; hay en los prados escarcha;	mas yo prosigo soñando, pobre, incurable sonámbula,	4.0	false		
+0093_DicenQueNoHablanLasPlantas.txt	mas yo prosigo soñando, pobre, incurable sonámbula,	con la eterna primavera de la vida que se apaga	3.0	false		
+0093_DicenQueNoHablanLasPlantas.txt	ni el onda, con sus rumores, ni con su brillo los astros.	Lo dicen; pero no es cierto, pues siempre cuando yo paso	5.0	false		
+0093_DicenQueNoHablanLasPlantas.txt	sin ellos, ¿cómo admiraros, ni cómo vivir sin ellos?	EOT	5.0	false		
+0093_DicenQueNoHablanLasPlantas.txt	con la eterna primavera de la vida que se apaga	y la perenne frescura de los campos y las almas,	4.0	false		
+0046_ElEgoista.txt	Era dueño de sí, dueño de nada.	EOT	5.0	false		
+0046_ElEgoista.txt	verdores consintió de una alegría,	ni los negros plumajes angustiosos.	4.0	false		
+0046_ElEgoista.txt	ni los negros plumajes angustiosos.	Era dueño de sí, dueño de nada.	5.0	false		
+0046_ElEgoista.txt	nunca jinete fue de la blancura,	ni nadador ni águila.	4.0	false		
+0046_ElEgoista.txt	Era dueño de sí, dueño de nada.	Como no era de Dios ni de los hombres,	5.0	false		
+0046_ElEgoista.txt	Su tierra estéril nunca los frondosos	verdores consintió de una alegría,	2.0	false		2_NP
+0046_ElEgoista.txt	ni nadador ni águila.	Su tierra estéril nunca los frondosos	5.0	false		
+0046_ElEgoista.txt	Como no era de Dios ni de los hombres,	nunca jinete fue de la blancura,	4.0	false		
+0108_NoTeTardesQueMeMuero.txt	que la fe no está perdida,	carcelero,	3.0	false		
+0108_NoTeTardesQueMeMuero.txt	carcelero,	no te tardes que me muero.	4.0	false		
+0108_NoTeTardesQueMeMuero.txt	porque no pierda la vida,	que la fe no está perdida,	4.0	false		
+0108_NoTeTardesQueMeMuero.txt	Bien sabes que la tardança	trae gran desconfiança;	4.0	false		
+0108_NoTeTardesQueMeMuero.txt	no te tardes que me muero.	Bien sabes que la tardança	5.0	false		
+0108_NoTeTardesQueMeMuero.txt	carcelero,	no te tardes que me muero.	4.0	false		
+0108_NoTeTardesQueMeMuero.txt	trae gran desconfiança;	ven y cumple mi esperança,	4.0	false		
+0108_NoTeTardesQueMeMuero.txt	ven y cumple mi esperança,	carcelero,	3.0	false		
+0108_NoTeTardesQueMeMuero.txt	Apresura tu venida	porque no pierda la vida,	4.0	false		
+0108_NoTeTardesQueMeMuero.txt	no te tardes que me muero.	Apresura tu venida	5.0	false		
+0108_NoTeTardesQueMeMuero.txt	No te tardes que me muero,	carcelero,	3.0	false		
+0108_NoTeTardesQueMeMuero.txt	no te tardes que me muero.	Sácame desta cadena,	5.0	false		
+0108_NoTeTardesQueMeMuero.txt	Sácame desta cadena,	que recibo muy gran pena,	4.0	false	5_CC	
+0108_NoTeTardesQueMeMuero.txt	que recibo muy gran pena,	pues tu tardar me condena.	4.0	false		
+0108_NoTeTardesQueMeMuero.txt	pues tu tardar me condena.	Carcelero,	5.0	false		
+0108_NoTeTardesQueMeMuero.txt	Carcelero,	no te tardes que me muero.	3.0	false		
+0108_NoTeTardesQueMeMuero.txt	no te tardes que me muero.	La primer vez que me viste	5.0	false		
+0108_NoTeTardesQueMeMuero.txt	La primer vez que me viste	sin te vencer me venciste;	4.0	false		
+0108_NoTeTardesQueMeMuero.txt	sin te vencer me venciste;	suéltame, pues me prendiste.	4.0	false		
+0108_NoTeTardesQueMeMuero.txt	suéltame, pues me prendiste.	Carcelero,	5.0	false		
+0108_NoTeTardesQueMeMuero.txt	Carcelero,	no te tardes que me muero.	3.0	false		
+0108_NoTeTardesQueMeMuero.txt	no te tardes que me muero.	La llave para soltarme	4.0	false		
+0108_NoTeTardesQueMeMuero.txt	La llave para soltarme	ha de ser galardonarme,	3.0	false		
+0108_NoTeTardesQueMeMuero.txt	ha de ser galardonarme,	proponiendo no olvidarme.	4.0	false		
+0108_NoTeTardesQueMeMuero.txt	proponiendo no olvidarme.	Carcelero,	5.0	false		
+0108_NoTeTardesQueMeMuero.txt	Carcelero,	no te tardes que me muero.	3.0	false		
+0108_NoTeTardesQueMeMuero.txt	no te tardes que me muero.	EOT	5.0	false		
+0024_nanasDeLaCebolla.txt	Triste llevo la boca.	Ríete siempre.	5.0	false		
+0024_nanasDeLaCebolla.txt	Nunca despiertes.	Triste llevo la boca.	5.0	false		
+0024_nanasDeLaCebolla.txt	Desperté de ser niño.	Nunca despiertes.	5.0	false		
+0024_nanasDeLaCebolla.txt	desde tu cuerpo!	Desperté de ser niño.	5.0	false		
+0024_nanasDeLaCebolla.txt	se remonta, aletea,	desde tu cuerpo!	3.0	false		
+0024_nanasDeLaCebolla.txt	¡Cuánto jilguero	se remonta, aletea,	3.0	false		
+0024_nanasDeLaCebolla.txt	coloreado.	¡Cuánto jilguero	5.0	false		
+0024_nanasDeLaCebolla.txt	el vivir como nunca	coloreado.	3.0	false		
+0024_nanasDeLaCebolla.txt	súbito el párpado,	el vivir como nunca	3.0	false		
+0024_nanasDeLaCebolla.txt	La carne aleteante,	súbito el párpado,	3.0	false		
+0024_nanasDeLaCebolla.txt	y de mi amor.	La carne aleteante,	5.0	false		
+0024_nanasDeLaCebolla.txt	Porvenir de mis huesos	y de mi amor.	2.0	true		2_PP
+0024_nanasDeLaCebolla.txt	Rival del sol.	Porvenir de mis huesos	5.0	false		
+0024_nanasDeLaCebolla.txt	y las alondras.	Rival del sol.	5.0	false		
+0024_nanasDeLaCebolla.txt	Vencedor de las flores	y las alondras.	2.0	false		2_PP
+0024_nanasDeLaCebolla.txt	más victoriosa.	Vencedor de las flores	5.0	false		
+0024_nanasDeLaCebolla.txt	Con cinco dientes	como cinco jazmines	3.0	false		
+0024_nanasDeLaCebolla.txt	ferocidades.	Con cinco dientes	5.0	false		
+0024_nanasDeLaCebolla.txt	Con cinco diminutas	ferocidades.	2.0	true		2_ADJP
+0024_nanasDeLaCebolla.txt	con cinco azahares.	Con cinco diminutas	5.0	false		
+0024_nanasDeLaCebolla.txt	Al octavo mes ríes	con cinco azahares.	3.0	false		
+0024_nanasDeLaCebolla.txt	de tu carrera!	Al octavo mes ríes	5.0	false		
+0024_nanasDeLaCebolla.txt	remontarme al origen	de tu carrera!	2.0	true		2_NP
+0024_nanasDeLaCebolla.txt	¡Si yo pudiera	remontarme al origen	2.0	false		2_VP
+0024_nanasDeLaCebolla.txt	cielo cernido.	¡Si yo pudiera	5.0	false		
+0024_nanasDeLaCebolla.txt	que tu carne parece	cielo cernido.	3.0	false		
+0024_nanasDeLaCebolla.txt	tan extendido,	que tu carne parece	4.0	false		
+0024_nanasDeLaCebolla.txt	Ser de vuelo tan alto,	tan extendido,	3.0	false		
+0024_nanasDeLaCebolla.txt	pluma por pluma.	Ser de vuelo tan alto,	5.0	false		
+0024_nanasDeLaCebolla.txt	defendiendo la risa	pluma por pluma.	3.0	false		
+0024_nanasDeLaCebolla.txt	Siempre en la cuna,	defendiendo la risa	3.0	false		
+0024_nanasDeLaCebolla.txt	Ríete siempre.	Siempre en la cuna,	5.0	false		
+0024_nanasDeLaCebolla.txt	ni lo que ocurre.	EOT	5.0	false		
+0024_nanasDeLaCebolla.txt	No sepas lo que pasa	ni lo que ocurre.	4.0	false		
+0024_nanasDeLaCebolla.txt	No te derrumbes.	No sepas lo que pasa	5.0	false		
+0024_nanasDeLaCebolla.txt	Tú, satisfecho.	No te derrumbes.	5.0	false		
+0024_nanasDeLaCebolla.txt	Él, triste de cebolla.	Tú, satisfecho.	5.0	false		
+0024_nanasDeLaCebolla.txt	luna del pecho.	Él, triste de cebolla.	5.0	false		
+0024_nanasDeLaCebolla.txt	Vuela niño en la doble	luna del pecho.	2.0	false		2_NP
+0024_nanasDeLaCebolla.txt	buscando el centro.	Vuela niño en la doble	5.0	false		
+0024_nanasDeLaCebolla.txt	correr dientes abajo	buscando el centro.	3.0	false		
+0024_nanasDeLaCebolla.txt	Sientas un fuego	correr dientes abajo	4.0	false		
+0024_nanasDeLaCebolla.txt	sientas un arma.	Sientas un fuego	5.0	false		
+0024_nanasDeLaCebolla.txt	cuando en la dentadura	sientas un arma.	3.0	false		
+0024_nanasDeLaCebolla.txt	serán mañana,	cuando en la dentadura	4.0	false		
+0024_nanasDeLaCebolla.txt	Frontera de los besos	serán mañana,	3.0	false		
+0024_nanasDeLaCebolla.txt	adolescentes.	Frontera de los besos	5.0	false		
+0024_nanasDeLaCebolla.txt	como cinco jazmines	adolescentes.	2.0	true		2_NP
+0024_nanasDeLaCebolla.txt	Es tu risa la espada	más victoriosa.	2.0	false		2_NP
+0024_nanasDeLaCebolla.txt	relampaguea.	Es tu risa la espada	5.0	false		
+0024_nanasDeLaCebolla.txt	corazón que en tus labios	relampaguea.	3.0	false		
+0024_nanasDeLaCebolla.txt	Boca que vuela,	corazón que en tus labios	4.0	false		
+0024_nanasDeLaCebolla.txt	cárcel me arranca.	Boca que vuela,	5.0	false		
+0024_nanasDeLaCebolla.txt	Soledades me quita,	cárcel me arranca.	4.0	false		
+0024_nanasDeLaCebolla.txt	me pone alas.	Soledades me quita,	5.0	false		
+0024_nanasDeLaCebolla.txt	Tu risa me hace libre,	me pone alas.	4.0	false		
+0024_nanasDeLaCebolla.txt	bata el espacio.	Tu risa me hace libre,	5.0	false		
+0024_nanasDeLaCebolla.txt	que en el alma al oírte,	bata el espacio.	4.0	false		
+0024_nanasDeLaCebolla.txt	Ríete tanto	que en el alma al oírte,	4.0	false		
+0024_nanasDeLaCebolla.txt	la luz del mundo.	Ríete tanto	3.0	false		
+0024_nanasDeLaCebolla.txt	Es tu risa en los ojos	la luz del mundo.	3.0	false		
+0024_nanasDeLaCebolla.txt	ríete mucho.	Es tu risa en los ojos	5.0	false		
+0024_nanasDeLaCebolla.txt	Alondra de mi casa,	ríete mucho.	3.0	false		
+0024_nanasDeLaCebolla.txt	cuando es preciso.	Alondra de mi casa,	5.0	false		
+0024_nanasDeLaCebolla.txt	que te tragas la luna	cuando es preciso.	4.0	false		
+0024_nanasDeLaCebolla.txt	Ríete, niño,	que te tragas la luna	4.0	false		
+0024_nanasDeLaCebolla.txt	sobre la cuna.	Ríete, niño,	5.0	false		
+0024_nanasDeLaCebolla.txt	se derrama hilo a hilo	sobre la cuna.	3.0	false		
+0024_nanasDeLaCebolla.txt	resuelta en luna,	se derrama hilo a hilo	4.0	false		
+0024_nanasDeLaCebolla.txt	Una mujer morena,	resuelta en luna,	3.0	false		
+0024_nanasDeLaCebolla.txt	cebolla y hambre.	Una mujer morena,	5.0	false		
+0024_nanasDeLaCebolla.txt	escarchada de azúcar,	cebolla y hambre.	4.0	false		2_PP
+0024_nanasDeLaCebolla.txt	Pero tu sangre,	escarchada de azúcar,	2.0	false		
+0024_nanasDeLaCebolla.txt	se amamantaba.	Pero tu sangre,	5.0	false		
+0024_nanasDeLaCebolla.txt	Con sangre de cebolla	se amamantaba.	3.0	false		
+0024_nanasDeLaCebolla.txt	mi niño estaba.	Con sangre de cebolla	5.0	false		
+0024_nanasDeLaCebolla.txt	En la cuna del hambre	mi niño estaba.	3.0	false		
+0024_nanasDeLaCebolla.txt	grande y redonda.	En la cuna del hambre	5.0	false		
+0024_nanasDeLaCebolla.txt	hielo negro y escarcha	grande y redonda.	2.0	true		2_NP
+0024_nanasDeLaCebolla.txt	Hambre y cebolla:	hielo negro y escarcha	3.0	false		
+0024_nanasDeLaCebolla.txt	y de mis noches.	Hambre y cebolla:	5.0	false		
+0024_nanasDeLaCebolla.txt	escarcha de tus días	y de mis noches.	2.0	true		2_PP
+0024_nanasDeLaCebolla.txt	cerrada y pobre:	escarcha de tus días	4.0	false		
+0024_nanasDeLaCebolla.txt	La cebolla es escarcha	cerrada y pobre:	2.0	true		2_NP
+0088_CenicientasLasAguasLosDesnudos.txt	Que parece que llaman por los muertos.	Seguido del mastín que helado tiembla,	5.0	false		
+0088_CenicientasLasAguasLosDesnudos.txt	Seguido del mastín que helado tiembla,	El labrador, cubierto	4.0	false		
+0088_CenicientasLasAguasLosDesnudos.txt	Tan extraños, tan hondos y dolientes,	Que parece que llaman por los muertos.	4.0	false		
+0088_CenicientasLasAguasLosDesnudos.txt	El labrador, cubierto	Con su capa de juncos, cruza el monte;	2.0	true		2_ADJP
+0088_CenicientasLasAguasLosDesnudos.txt	Y tan sólo en los charcos que negrean	Del ancho prado entre el verdor intenso	3.0	false		
+0088_CenicientasLasAguasLosDesnudos.txt	Mil y mil veces bien venido seas.	Mi sombío y adusto compañero;	5.0	false		
+0088_CenicientasLasAguasLosDesnudos.txt	¿No eres acaso el precursor dichoso	Del tibio mayo y del abril risueño?	2.0	true		2_NP
+0088_CenicientasLasAguasLosDesnudos.txt	Mi sombío y adusto compañero;	¿No eres acaso el precursor dichoso	3.0	false		
+0088_CenicientasLasAguasLosDesnudos.txt	Del tibio mayo y del abril risueño?	¡Ah, si el invierno triste de la vida,	5.0	false		
+0088_CenicientasLasAguasLosDesnudos.txt	¡Ah, si el invierno triste de la vida,	Como tú de las flores y los céfiros,	4.0	false		
+0088_CenicientasLasAguasLosDesnudos.txt	Como tú de las flores y los céfiros,	También precursor fuera de la hermosa	3.0	false		
+0088_CenicientasLasAguasLosDesnudos.txt	También precursor fuera de la hermosa	Y eterna primavera de mis sueños!	2.0	true		2_NP
+0088_CenicientasLasAguasLosDesnudos.txt	El campo está desierto,	Y tan sólo en los charcos que negrean	4.0	false		
+0088_CenicientasLasAguasLosDesnudos.txt	Con su capa de juncos, cruza el monte;	El campo está desierto,	4.0	false		
+0088_CenicientasLasAguasLosDesnudos.txt	Rumor suena, y el viento	Al pasar por el bosque	3.0	false		
+0088_CenicientasLasAguasLosDesnudos.txt	Al pasar por el bosque	Silba o finge lamentos	3.0	false		
+0088_CenicientasLasAguasLosDesnudos.txt	Silba o finge lamentos	Tan extraños, tan hondos y dolientes,	2.0	true		2_NP
+0088_CenicientasLasAguasLosDesnudos.txt	Del ancho prado entre el verdor intenso	Posa el vuelo la blanca gaviota,	3.0	false		
+0088_CenicientasLasAguasLosDesnudos.txt	Posa el vuelo la blanca gaviota,	Mientras graznan los cuervos.	4.0	false		
+0088_CenicientasLasAguasLosDesnudos.txt	Mientras graznan los cuervos.	Yo, desde mi ventana,	5.0	false		
+0088_CenicientasLasAguasLosDesnudos.txt	Yo, desde mi ventana,	Que azotan los airados elementos,	4.0	false	4_CC	
+0088_CenicientasLasAguasLosDesnudos.txt	Que azotan los airados elementos,	Regocijada y pensativa escucho	4.0	false		
+0088_CenicientasLasAguasLosDesnudos.txt	Regocijada y pensativa escucho	El discorde concierto	3.0	false		
+0088_CenicientasLasAguasLosDesnudos.txt	El discorde concierto	Simpático a mi alma...	2.0	true		2_NP
+0088_CenicientasLasAguasLosDesnudos.txt	Arboles y los montes, cenicientos;	Parda la bruma que los vela y pardas	4.0	false		
+0088_CenicientasLasAguasLosDesnudos.txt	Parda la bruma que los vela y pardas	Las nubes que atraviesan por el cielo;	2.0	true		2_NP
+0088_CenicientasLasAguasLosDesnudos.txt	Las nubes que atraviesan por el cielo;	Triste, en la tierra, el color gris domina,	4.0	false		
+0088_CenicientasLasAguasLosDesnudos.txt	Triste, en la tierra, el color gris domina,	¡El color de los viejos!	4.0	false		
+0088_CenicientasLasAguasLosDesnudos.txt	¡El color de los viejos!	De cuando en cuando de la lluvia el sordo	5.0	false		
+0088_CenicientasLasAguasLosDesnudos.txt	De cuando en cuando de la lluvia el sordo	Rumor suena, y el viento	2.0	true		2_ADJP
+0088_CenicientasLasAguasLosDesnudos.txt	Cenicientas las aguas; los desnudos	Arboles y los montes, cenicientos;	2.0	false		2_NP
+0088_CenicientasLasAguasLosDesnudos.txt	Y eterna primavera de mis sueños!	EOT	5.0	false		
+0088_CenicientasLasAguasLosDesnudos.txt	Simpático a mi alma...	¡Oh mi amigo el invierno!	5.0	false		
+0088_CenicientasLasAguasLosDesnudos.txt	¡Oh mi amigo el invierno!	Mil y mil veces bien venido seas.	5.0	false		
+0089_ArboleArbole.txt	ceñido por la cintura.	Arbolé, arbolé	5.0	false		
+0089_ArboleArbole.txt	Arbolé, arbolé	seco y verdé.	3.0	false		
+0089_ArboleArbole.txt	La niña no los escucha.	Pasaron tres torerillos	5.0	false		
+0089_ArboleArbole.txt	Pasaron tres torerillos	delgaditos de cintura,	2.0	false		2_NP
+0089_ArboleArbole.txt	delgaditos de cintura,	con trajes color naranja	3.0	false		
+0089_ArboleArbole.txt	con trajes color naranja	y espadas de plata antigua.	3.0	false		
+0089_ArboleArbole.txt	sigue cogiendo aceituna,	con el brazo gris del viento	3.0	false		
+0089_ArboleArbole.txt	con el brazo gris del viento	ceñido por la cintura.	3.0	false		
+0089_ArboleArbole.txt	con largas capas oscuras.	«Vente a Córdoba, muchacha.»	5.0	false		
+0089_ArboleArbole.txt	«Vente a Córdoba, muchacha.»	La niña no los escucha.	5.0	false		
+0089_ArboleArbole.txt	Arbolé, arbolé	seco y verdé.	3.0	false		
+0089_ArboleArbole.txt	seco y verdé.	La niña del bello rostro	5.0	false		
+0089_ArboleArbole.txt	La niña del bello rostro	está cogiendo aceituna.	3.0	false		
+0089_ArboleArbole.txt	está cogiendo aceituna.	El viento, galán de torres,	5.0	false		
+0089_ArboleArbole.txt	El viento, galán de torres,	la prende por la cintura.	3.0	false		
+0089_ArboleArbole.txt	la prende por la cintura.	Pasaron cuatro jinetes,	5.0	false		
+0089_ArboleArbole.txt	Pasaron cuatro jinetes,	sobre jacas andaluzas	3.0	false		
+0089_ArboleArbole.txt	sobre jacas andaluzas	con trajes de azul y verde,	3.0	false		
+0089_ArboleArbole.txt	y espadas de plata antigua.	«Vente a Sevilla, muchacha.»	5.0	false		
+0089_ArboleArbole.txt	«Vente a Granada, muchacha.»	Y la niña no lo escucha.	5.0	false		
+0089_ArboleArbole.txt	rosas y mirtos de luna.	«Vente a Granada, muchacha.»	5.0	false		
+0089_ArboleArbole.txt	pasó un joven que llevaba	rosas y mirtos de luna.	3.0	false		
+0089_ArboleArbole.txt	morada, con luz difusa,	pasó un joven que llevaba	3.0	false		
+0089_ArboleArbole.txt	Cuando la tarde se puso	morada, con luz difusa,	3.0	true		
+0089_ArboleArbole.txt	La niña no los escucha.	Cuando la tarde se puso	5.0	false		
+0089_ArboleArbole.txt	«Vente a Sevilla, muchacha.»	La niña no los escucha.	5.0	false		
+0089_ArboleArbole.txt	La niña del bello rostro	sigue cogiendo aceituna,	3.0	false		
+0089_ArboleArbole.txt	Y la niña no lo escucha.	La niña del bello rostro	5.0	false		
+0089_ArboleArbole.txt	con trajes de azul y verde,	con largas capas oscuras.	3.0	false		
+0089_ArboleArbole.txt	seco y verdé.	EOT	5.0	false		
+0068_LasCampanas.txt	¡qué extrañeza entre los muertos!	EOT	5.0	false		
+0068_LasCampanas.txt	¡qué tristeza en aire y en cielo!,	¡qué silencio en las iglesias!,	5.0	false		
+0068_LasCampanas.txt	¡qué silencio en las iglesias!,	¡qué extrañeza entre los muertos!	5.0	false		
+0068_LasCampanas.txt	Si por siempre enmudecieran,	¡qué tristeza en aire y en cielo!,	4.0	false		
+0068_LasCampanas.txt	hay algo de candoroso,	de apacible y de halagüeño.	2.0	false		
+0068_LasCampanas.txt	de apacible y de halagüeño.	Si por siempre enmudecieran,	5.0	false		
+0068_LasCampanas.txt	por los llanos y los cerros,	hay algo de candoroso,	4.0	false		
+0068_LasCampanas.txt	Y en sus notas, que van prolongándose	por los llanos y los cerros,	3.0	false		
+0068_LasCampanas.txt	el murmurar de la fuente	o el balido del cordero.	3.0	false		
+0068_LasCampanas.txt	o el balido del cordero.	Como los pájaros, ellas,	5.0	false		
+0068_LasCampanas.txt	Como los pájaros, ellas,	tan pronto asoma en los cielos	3.0	false		
+0068_LasCampanas.txt	tan pronto asoma en los cielos	el primer rayo del alba,	3.0	true		
+0068_LasCampanas.txt	el primer rayo del alba,	le saludan con sus ecos.	4.0	false		
+0068_LasCampanas.txt	le saludan con sus ecos.	Y en sus notas, que van prolongándose	5.0	false		
+0068_LasCampanas.txt	cual oigo el rumor del viento,	el murmurar de la fuente	3.0	false		
+0068_LasCampanas.txt	Yo las amo, yo las oigo	cual oigo el rumor del viento,	4.0	false		
+0062_AlAlbaVenidBuenAmigo.txt	al alba venid.	Amigo el que yo más quería,	5.0	false		
+0062_AlAlbaVenidBuenAmigo.txt	Amigo el que yo más quería,	venid al alba del día.	4.0	false		
+0062_AlAlbaVenidBuenAmigo.txt	Al alba venid, buen amigo,	al alba venid.	4.0	false		
+0062_AlAlbaVenidBuenAmigo.txt	non traigáis gran compaña.	EOT	5.0	false		
+0062_AlAlbaVenidBuenAmigo.txt	Venid a la luz del alba,	non traigáis gran compaña.	4.0	false		
+0062_AlAlbaVenidBuenAmigo.txt	non trayáis compañía.	Venid a la luz del alba,	5.0	false		
+0062_AlAlbaVenidBuenAmigo.txt	Venid a la luz del día,	non trayáis compañía.	4.0	false		
+0062_AlAlbaVenidBuenAmigo.txt	venid a la luz del alba.	Venid a la luz del día,	5.0	false		
+0062_AlAlbaVenidBuenAmigo.txt	Amigo el que yo más amaba,	venid a la luz del alba.	4.0	false		
+0062_AlAlbaVenidBuenAmigo.txt	venid al alba del día.	Amigo el que yo más amaba,	5.0	false		
+0017_Elegia.txt	En mis manos levanto una tormenta	de piedras, rayos y hachas estridentes	2.0	true		2_NP
+0017_Elegia.txt	y sin calor de nadie y sin consuelo	voy de mi corazón a mis asuntos.	3.0	false		
+0017_Elegia.txt	temprano estás rodando por el suelo.	No perdono a la muerte enamorada,	5.0	false		
+0017_Elegia.txt	voy de mi corazón a mis asuntos.	Temprano levantó la muerte el vuelo,	5.0	false		
+0017_Elegia.txt	Temprano levantó la muerte el vuelo,	temprano madrugó la madrugada,	4.0	false		
+0017_Elegia.txt	temprano madrugó la madrugada,	temprano estás rodando por el suelo.	4.0	false		
+0017_Elegia.txt	de los enamorados labradores.	Alegrarás la sombra de mis cejas,	5.0	false		
+0017_Elegia.txt	Alegrarás la sombra de mis cejas,	y tu sangre se irán a cada lado	4.0	false		
+0017_Elegia.txt	y tu sangre se irán a cada lado	disputando tu novia y las abejas.	3.0	false		
+0017_Elegia.txt	disputando tu novia y las abejas.	Tu corazón, ya terciopelo ajado,	5.0	false		
+0017_Elegia.txt	Tu corazón, ya terciopelo ajado,	llama a un campo de almendras espumosas	3.0	false		
+0017_Elegia.txt	llama a un campo de almendras espumosas	mi avariciosa voz de enamorado.	3.0	false		
+0017_Elegia.txt	Volverás al arrullo de las rejas	de los enamorados labradores.	2.0	true		2_NP
+0017_Elegia.txt	de angelicales ceras y labores.	Volverás al arrullo de las rejas	5.0	false		
+0017_Elegia.txt	pajareará tu alma colmenera	de angelicales ceras y labores.	2.0	false		2_NP
+0017_Elegia.txt	de piedras, rayos y hachas estridentes	sedienta de catástrofes y hambrienta.	2.0	false		2_NP
+0017_Elegia.txt	sedienta de catástrofes y hambrienta.	Quiero escarbar la tierra con los dientes,	5.0	false		
+0017_Elegia.txt	Quiero escarbar la tierra con los dientes,	quiero apartar la tierra parte a parte	4.0	false		
+0017_Elegia.txt	quiero apartar la tierra parte a parte	a dentelladas secas y calientes.	3.0	false		
+0017_Elegia.txt	No perdono a la muerte enamorada,	no perdono a la vida desatenta,	4.0	false		
+0017_Elegia.txt	no perdono a la vida desatenta,	no perdono a la tierra ni a la nada.	4.0	false		
+0017_Elegia.txt	no perdono a la tierra ni a la nada.	En mis manos levanto una tormenta	5.0	false		
+0017_Elegia.txt	Ando sobre rastrojos de difuntos,	y sin calor de nadie y sin consuelo	4.0	false		
+0017_Elegia.txt	Yo quiero ser llorando el hortelano	de la tierra que ocupas y estercolas,	2.0	false		2_NP
+0017_Elegia.txt	de la tierra que ocupas y estercolas,	compañero del alma, tan temprano.	3.0	false		
+0017_Elegia.txt	y besarte la noble calavera	y desamordazarte y regresarte.	4.0	false		
+0017_Elegia.txt	Quiero minar la tierra hasta encontrarte	y besarte la noble calavera	4.0	false		
+0017_Elegia.txt	a dentelladas secas y calientes.	Quiero minar la tierra hasta encontrarte	5.0	false		
+0017_Elegia.txt	que tenemos que hablar de muchas cosas,	compañero del alma, compañero.	3.0	false		
+0017_Elegia.txt	del almendro de nata te requiero,	que tenemos que hablar de muchas cosas,	4.0	false		
+0017_Elegia.txt	A las aladas almas de las rosas	del almendro de nata te requiero,	2.0	true		2_NP
+0017_Elegia.txt	mi avariciosa voz de enamorado.	A las aladas almas de las rosas	5.0	false		
+0017_Elegia.txt	Volverás a mi huerto y a mi higuera:	por los altos andamios de las flores	4.0	false		
+0017_Elegia.txt	por los altos andamios de las flores	pajareará tu alma colmenera	3.0	false		
+0017_Elegia.txt	y desamordazarte y regresarte.	Volverás a mi huerto y a mi higuera:	5.0	false		
+0017_Elegia.txt	compañero del alma, compañero.	EOT	5.0	false		
+0017_Elegia.txt	un empujón brutal te ha derribado.	No hay extensión más grande que mi herida,	5.0	false		
+0017_Elegia.txt	No hay extensión más grande que mi herida,	lloro mi desventura y sus conjuntos	4.0	false		
+0017_Elegia.txt	lloro mi desventura y sus conjuntos	y siento más tu muerte que mi vida.	4.0	false		
+0017_Elegia.txt	y siento más tu muerte que mi vida.	Ando sobre rastrojos de difuntos,	5.0	false		
+0017_Elegia.txt	a las desalentadas amapolas	daré tu corazón por alimento.	3.0	false		
+0017_Elegia.txt	daré tu corazón por alimento.	Tanto dolor se agrupa en mi costado,	5.0	false		
+0017_Elegia.txt	Tanto dolor se agrupa en mi costado,	que por doler me duele hasta el aliento.	4.0	false		
+0017_Elegia.txt	que por doler me duele hasta el aliento.	Un manotazo duro, un golpe helado,	5.0	false		
+0017_Elegia.txt	Un manotazo duro, un golpe helado,	un hachazo invisible y homicida,	3.0	false		
+0017_Elegia.txt	compañero del alma, tan temprano.	Alimentando lluvias, caracolas	5.0	false		
+0017_Elegia.txt	Alimentando lluvias, caracolas	y órganos mi dolor sin instrumento,	2.0	false		2_NP
+0017_Elegia.txt	y órganos mi dolor sin instrumento,	a las desalentadas amapolas	4.0	false		
+0017_Elegia.txt	un hachazo invisible y homicida,	un empujón brutal te ha derribado.	3.0	false		
+0075_VientoNegroLunaBlanca.txt	puede hablar de sus rosales	un corazón sepulcrado?	3.0	false		
+0075_VientoNegroLunaBlanca.txt	aquellos que dieron lágrimas	por mi culpa!	3.0	false		
+0075_VientoNegroLunaBlanca.txt	tener corazón, y brazos	infinitos, y sonrisas	2.0	true		2_NP
+0075_VientoNegroLunaBlanca.txt	infinitos, y sonrisas	inmensas, para los llantos	2.0	true		2_NP
+0075_VientoNegroLunaBlanca.txt	... Pero, ¿acaso	puede hablar de sus rosales	3.0	false		
+0075_VientoNegroLunaBlanca.txt	de la tierra están doblando.	El cielo, duro. Y su fondo	5.0	false		
+0075_VientoNegroLunaBlanca.txt	Frío. Las campanas todas	de la tierra están doblando.	2.0	true		2_NP
+0075_VientoNegroLunaBlanca.txt	Noche de Todos los Santos.	Frío. Las campanas todas	5.0	false		
+0075_VientoNegroLunaBlanca.txt	Noche de Todos los Santos.	EOT	5.0	false		
+0075_VientoNegroLunaBlanca.txt	Luna blanca, viento negro.	Noche de Todos los Santos.	3.0	false		
+0075_VientoNegroLunaBlanca.txt	La ciudad está doblando.	Luna blanca, viento negro.	5.0	false		
+0075_VientoNegroLunaBlanca.txt	Sentimentalismo, frío.	La ciudad está doblando.	5.0	false		
+0075_VientoNegroLunaBlanca.txt	inmensas, para los llantos	aquellos que dieron lágrimas	2.0	true		2_NP
+0075_VientoNegroLunaBlanca.txt	Viento negro, luna blanca.	Noche de Todos los Santos.	5.0	false		
+0075_VientoNegroLunaBlanca.txt	un corazón sepulcrado?	— ¡Corazón, estás bien muerto!	5.0	false		
+0075_VientoNegroLunaBlanca.txt	por mi culpa!	... Pero, ¿acaso	5.0	false		
+0075_VientoNegroLunaBlanca.txt	¡Y quiero ser otro, y quiero	tener corazón, y brazos	3.0	false		
+0075_VientoNegroLunaBlanca.txt	— ¡campanas que están doblando! —	... Viento largo, luna grande,	5.0	false		
+0075_VientoNegroLunaBlanca.txt	de abajo, al romanticismo	de los secos campanarios.	2.0	true		2_NP
+0075_VientoNegroLunaBlanca.txt	El cielo, duro. Y su fondo	da un azul iluminado	3.0	false		
+0075_VientoNegroLunaBlanca.txt	da un azul iluminado	de abajo, al romanticismo	2.0	true		2_ADJP
+0075_VientoNegroLunaBlanca.txt	Faroles, flores, coronas	— ¡campanas que están doblando! —	3.0	false		
+0075_VientoNegroLunaBlanca.txt	de los secos campanarios.	Faroles, flores, coronas	5.0	false		
+0075_VientoNegroLunaBlanca.txt	noche de Todos los Santos.	... Yo voy muerto, por la luz	4.0	false		
+0075_VientoNegroLunaBlanca.txt	... Yo voy muerto, por la luz	agria de las calles; llamo	2.0	true		2_NP
+0075_VientoNegroLunaBlanca.txt	... Viento largo, luna grande,	noche de Todos los Santos.	3.0	false		
+0075_VientoNegroLunaBlanca.txt	quiero que me quieran; hablo	a todos los que me han hecho	3.0	true		
+0075_VientoNegroLunaBlanca.txt	con todo el cuerpo a la vida;	quiero que me quieran; hablo	4.0	false		
+0075_VientoNegroLunaBlanca.txt	¡Mañana es tu aniversario! —	Sentimentalismo, frío.	5.0	false		
+0075_VientoNegroLunaBlanca.txt	— ¡Corazón, estás bien muerto!	¡Mañana es tu aniversario! —	5.0	false		
+0075_VientoNegroLunaBlanca.txt	desdeñosa de mis labios.	¡Y quiero ser otro, y quiero	5.0	false		
+0075_VientoNegroLunaBlanca.txt	roja de amor esta sangre	desdeñosa de mis labios.	2.0	true		2_NP
+0075_VientoNegroLunaBlanca.txt	mudo, y hablo sollozando,	roja de amor esta sangre	3.0	false		
+0075_VientoNegroLunaBlanca.txt	a todos los que me han hecho	mudo, y hablo sollozando,	3.0	false		
+0075_VientoNegroLunaBlanca.txt	agria de las calles; llamo	con todo el cuerpo a la vida;	3.0	true		
+0008_AparenteQuietudAnteTusOjos.txt	baja, más cerca. ¿Acaso ves tu origen	entrando por tus ojos a esta parte	3.0	false		
+0008_AparenteQuietudAnteTusOjos.txt	es tuyo, aun yerto y lívido. Ven, toca,	baja, más cerca. ¿Acaso ves tu origen	4.0	false		
+0008_AparenteQuietudAnteTusOjos.txt	contraria de la vida? ¿Qué has hallado?	¿Algo que no sea tuyo en permanencia?	5.0	false		
+0008_AparenteQuietudAnteTusOjos.txt	entrando por tus ojos a esta parte	contraria de la vida? ¿Qué has hallado?	2.0	true		2_ADJP
+0008_AparenteQuietudAnteTusOjos.txt	Tira tu daga. Tira tus sentidos.	Dentro de ti te engendra lo que has dado,	5.0	false		
+0008_AparenteQuietudAnteTusOjos.txt	¿Algo que no sea tuyo en permanencia?	Tira tu daga. Tira tus sentidos.	5.0	false		
+0008_AparenteQuietudAnteTusOjos.txt	Esta herida es testigo: nadie ha muerto.	EOT	5.0	false		
+0008_AparenteQuietudAnteTusOjos.txt	aquí, esta herida — no hay ajenos límites —,	hoy es el fiel de tu equilibrio estable.	4.0	false		
+0008_AparenteQuietudAnteTusOjos.txt	hoy es el fiel de tu equilibrio estable.	La herida es tuya, el cuerpo en que está abierta	5.0	false		
+0008_AparenteQuietudAnteTusOjos.txt	Aparente quietud ante tus ojos,	aquí, esta herida — no hay ajenos límites —,	3.0	false		
+0008_AparenteQuietudAnteTusOjos.txt	fue tuyo y siempre es acción continua.	Esta herida es testigo: nadie ha muerto.	5.0	false		
+0008_AparenteQuietudAnteTusOjos.txt	Dentro de ti te engendra lo que has dado,	fue tuyo y siempre es acción continua.	4.0	false		
+0008_AparenteQuietudAnteTusOjos.txt	La herida es tuya, el cuerpo en que está abierta	es tuyo, aun yerto y lívido. Ven, toca,	4.0	false		
+0020_DimePadreComunPuesEresJusto.txt	¿por qué ha de permitir tu providencia,	que, arrastrando prisiones la inocencia,	3.0	false		
+0020_DimePadreComunPuesEresJusto.txt	que, arrastrando prisiones la inocencia,	suba la fraude a tribunal augusto?	4.0	false		
+0020_DimePadreComunPuesEresJusto.txt	suba la fraude a tribunal augusto?	» ¿Quién da fuerzas al brazo, que robusto	5.0	false		
+0020_DimePadreComunPuesEresJusto.txt	» ¿Quién da fuerzas al brazo, que robusto	hace a tus leyes firme resistencia,	3.0	false		
+0020_DimePadreComunPuesEresJusto.txt	Dime, Padre común, pues eres justo,	¿por qué ha de permitir tu providencia,	4.0	false		
+0020_DimePadreComunPuesEresJusto.txt	del triunfo en el injusto regocijo».	Esto decía yo, cuando, riendo,	5.0	false		
+0020_DimePadreComunPuesEresJusto.txt	Esto decía yo, cuando, riendo,	celestial ninfa apareció, y me dijo:	3.0	false		
+0020_DimePadreComunPuesEresJusto.txt	celestial ninfa apareció, y me dijo:	«¡Ciego!, ¿es la tierra el centro de las almas?»	4.0	false		
+0020_DimePadreComunPuesEresJusto.txt	«¡Ciego!, ¿es la tierra el centro de las almas?»	EOT	5.0	false		
+0020_DimePadreComunPuesEresJusto.txt	y que el celo, que más la reverencia,	gima a los pies del vencedor injusto?	4.0	false		
+0020_DimePadreComunPuesEresJusto.txt	gima a los pies del vencedor injusto?	» Vemos que vibran vitoriosas palmas	5.0	false		
+0020_DimePadreComunPuesEresJusto.txt	» Vemos que vibran vitoriosas palmas	manos inicuas, la virtud gimiendo	3.0	false		
+0020_DimePadreComunPuesEresJusto.txt	manos inicuas, la virtud gimiendo	del triunfo en el injusto regocijo».	3.0	false		
+0020_DimePadreComunPuesEresJusto.txt	hace a tus leyes firme resistencia,	y que el celo, que más la reverencia,	4.0	false		

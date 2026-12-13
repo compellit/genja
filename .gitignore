@@ -1,8 +1,3 @@
-# Corpora and per-item predictions (verse text): not public until their
-# provenance and licensing are checked
-data/
-results/**/test_predictions.tsv
-
 # Generated model artifacts and training state
 results/**/best_model/
 results/**/checkpoints/

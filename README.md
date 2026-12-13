@@ -148,7 +148,11 @@ are described in [experiments/README.md](experiments/README.md).
 
 ## Data
 
-The annotated corpora (training and test) are not included yet.
+The annotated data used in the experiments (Galician, and the Spanish and
+German data of Haider et al. 2026), with their train/dev/test splits, are in
+[data/](data/). The text of some Galician poems (for copyright reasons) and of
+the German poems is withheld; see [data/README.md](data/README.md) for
+provenance and licenses.
 
 ## Citation
 
@@ -189,3 +193,5 @@ https://doi.org/10.18653/v1/2021.acl-long.281
 
 The Genja code is licensed under GPLv3; see [LICENSE](LICENSE). The model is
 licensed under AGPLv3, the license of the BERT-GL model it is fine-tuned from.
+The data are licensed under CC BY-NC-SA 4.0 (Galician) and CC BY 4.0 (Spanish
+and German); see [data/README.md](data/README.md).
