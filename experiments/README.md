@@ -95,7 +95,24 @@ python experiments/build_gl_es_de_splits.py --force
 python experiments/build_es_train_gl_eval_splits.py --force
 ```
 
+## Reproduce the result tables
+
+The figures in the result tables below and in the main README (means,
+standard deviations, the 25-run figure for BERT-GL initialized from Spanish,
+the best run) can be recomputed from the per-run results in `results/`, and the
+inter-annotator agreement figures from `data/train_iaa.tsv`, without training
+and without a GPU (Python standard library only):
+
+```bash
+python experiments/summarize_results.py
+```
+
+It prints the tables in Markdown. Standard deviations are sample standard
+deviations (n - 1), as computed by the trainer.
+
 ## Reproduce the complete experiment matrix
+
+To retrain all the models instead:
 
 ```bash
 PYTHON=python experiments/run_all_experiments.sh results
@@ -270,8 +287,11 @@ often 3 and 4 (phrase boundary versus clause boundary):
 | **4** | 2 | 18 | 115 | 7 |
 | **5** | 0 | 0 | 8 | 60 |
 
+These figures are recomputed from `data/train_iaa.tsv` by
+`experiments/summarize_results.py` (see
+[Reproduce the result tables](#reproduce-the-result-tables)).
 `compare_enj_annots.py` writes a line-by-line comparison of the two annotations
-(`data/train_gl.tsv` and `data/train_iaa.tsv`) to `logs/train_iaa_cf.tsv`:
+to `logs/train_iaa_cf.tsv`:
 
 ```bash
 python experiments/compare_enj_annots.py --run-number 1
