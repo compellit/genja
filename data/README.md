@@ -115,9 +115,8 @@ Lingua Galega (ILG), which has given permission to publish them.
 `spanish.manual.linepairs.tsv` is based on `data/spanish.manual.linepairs.tsv`
 in:
 
-Thomas Haider, Pablo Ruiz Fabo, Timo Baumann and Clara Isabel Martínez Cantón
-(2026). *Data and code for Enjambement as Syntactic Disruption in Historical
-and Contemporary German and Spanish Poetry*. Zenodo.
+Thomas Haider et al. (2026). *Data and code for Enjambement as Syntactic
+Disruption in Historical and Contemporary German and Spanish Poetry*. Zenodo.
 https://doi.org/10.5281/zenodo.21931031. Licensed under
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
@@ -144,7 +143,6 @@ do not use; the mixed split folders have only the four model input columns.
 
 ## References
 
-Thomas Haider, Pablo Ruiz Fabo, Timo Baumann and Clara Isabel Martínez Cantón
-(2026). Enjambement as syntactic disruption in historical and contemporary
-German and Spanish poetry. *Computational Humanities Research*, in press.
+Thomas Haider et al. (2026). Enjambement as syntactic disruption in historical
+and contemporary German and Spanish poetry. *Computational Humanities Research*, in press.
 https://doi.org/10.1017/chr.2026.10050

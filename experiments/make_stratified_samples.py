@@ -19,7 +19,7 @@ Notes:
   as much as possible.
 
 Adapted from annot-auto/scripts/make_stratified_samples.py in
-Haider, Ruiz Fabo, Baumann and Martínez Cantón (2026), "Data and code for
+Haider et al. (2026), "Data and code for
 Enjambement as Syntactic Disruption in Historical and Contemporary German and
 Spanish Poetry", Zenodo, https://doi.org/10.5281/zenodo.21931031, licensed
 under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).

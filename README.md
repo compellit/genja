@@ -156,9 +156,8 @@ provenance and licenses.
 
 For the **approach** to automatic enjambment analysis:
 
-Thomas Haider, Pablo Ruiz Fabo, Timo Baumann and Clara Isabel Martínez Cantón
-(2026). Enjambement as syntactic disruption in historical and contemporary
-German and Spanish poetry. *Computational Humanities Research*, in press.
+Thomas Haider et al. (2026). Enjambement as syntactic disruption in historical
+and contemporary German and Spanish poetry. *Computational Humanities Research*, in press.
 https://doi.org/10.1017/chr.2026.10050
 
 Two of the experiment scripts are adapted from the code released with that

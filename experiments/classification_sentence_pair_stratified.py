@@ -3,7 +3,7 @@
 Generic multi-split runner for sentence-pair classification.
 
 Adapted from annot-auto/scripts/classification_sentence_pair_german_stratified4.py
-in Haider, Ruiz Fabo, Baumann and Martínez Cantón (2026), "Data and code for
+in Haider et al. (2026), "Data and code for
 Enjambement as Syntactic Disruption in Historical and Contemporary German and
 Spanish Poetry", Zenodo, https://doi.org/10.5281/zenodo.21931031, licensed
 under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).

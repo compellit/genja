@@ -305,9 +305,9 @@ withheld in the published data (see
 ## Credits
 
 `make_stratified_samples.py` and `classification_sentence_pair_stratified.py`
-are adapted from scripts in Thomas Haider, Pablo Ruiz Fabo, Timo Baumann and
-Clara Isabel Martínez Cantón (2026), *Data and code for Enjambement as Syntactic
-Disruption in Historical and Contemporary German and Spanish Poetry*, Zenodo,
+are adapted from scripts in Thomas Haider et al. (2026), *Data and code for
+Enjambement as Syntactic Disruption in Historical and Contemporary German and
+Spanish Poetry*, Zenodo,
 https://doi.org/10.5281/zenodo.21931031, licensed under
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The changes are
 described at the top of each script.
