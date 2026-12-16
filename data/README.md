@@ -92,8 +92,12 @@ Because of the withheld text, the files that contain it differ from the files
 the experiments read, and their SHA-256 hashes do not match those in the
 experiments' `provenance.json`. The results can be recomputed from the per-run
 results without the data (see
-[experiments/README.md](../experiments/README.md#reproduce-the-result-tables)),
-but retraining on Galician or German data needs the withheld text.
+[experiments/README.md](../experiments/README.md#reproduce-the-result-tables)).
+
+Models can still be retrained on the Galician data, but without the withheld
+lines (about 10% of the Galician line pairs), so their scores will differ from
+ours. Training on the German data, alone or in the GL+ES+DE setup, needs the
+German text and cannot be done with the published files.
 
 ## Provenance
 
