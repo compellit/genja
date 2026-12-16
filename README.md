@@ -149,7 +149,8 @@ are described in [experiments/README.md](experiments/README.md).
 The annotated data used in the experiments (Galician, and the Spanish and
 German data of Haider et al. 2026), with their train/dev/test splits, are in
 [data/](data/). The text of some Galician poems (for copyright reasons) and of
-the German poems is withheld; see [data/README.md](data/README.md) for
+the German poems (unpublished, used with the permission of the authors of
+Haider et al. 2026) is withheld; see [data/README.md](data/README.md) for
 provenance and licenses.
 
 ## References

@@ -17,7 +17,7 @@ the text of some Galician poems and of the German poems is withheld (see
 | `train_gl_linepairs.tsv` | `train_gl.tsv` as pairs of consecutive lines (model input) | CC BY-NC-SA 4.0 |
 | `gl_splits/` | Five train/dev/test splits of the Galician line pairs | CC BY-NC-SA 4.0 |
 | `spanish.manual.linepairs.tsv` | Spanish line pairs, from Haider et al. (2026), with some labels changed (see [Spanish](#spanish)) | CC BY 4.0 |
-| `german.manual.linepairs.tsv` | German line pairs, from the authors of Haider et al. (2026), text withheld | CC BY 4.0 |
+| `german.manual.linepairs.tsv` | German line pairs, from the authors of Haider et al. (2026), used with their permission, text withheld | CC BY 4.0 |
 | `es_splits/`, `de_splits/` | Five train/dev/test splits of the Spanish and German line pairs | CC BY 4.0 |
 | `es_train_gl_eval_splits/` | Spanish training data (`es_splits`) with Galician dev/test data (`gl_splits`) | per row, see below |
 | `gl_es_splits/`, `gl_es_de_splits/` | Galician splits with the Spanish (and German) training data of the same split added to `train.tsv` | per row, see below |
@@ -81,7 +81,8 @@ ones the experiments used.
   which is in the public domain and included. Their `workId` gives author,
   book and poem title. Their text is withheld wherever it occurs.
 - **The German poems** (154 poems, 3,427 line pairs), which are not part of
-  the published data of Haider et al. (2026): `german.manual.linepairs.tsv`,
+  the published data of Haider et al. (2026) and are used here with the
+  permission of its authors: `german.manual.linepairs.tsv`,
   `de_splits/`, and the German rows of `train.tsv` in `gl_es_de_splits/` (the
   rows after the Galician and Spanish ones, which are those of the same split in
   `gl_es_splits/`). No experiment is evaluated on German, so the test
@@ -129,7 +130,8 @@ The 594 rows without a label are not in the splits.
 ### German
 
 `german.manual.linepairs.tsv` was provided by the authors of Haider et al.
-(2026); it is not in the Zenodo record above. It contains 154 historical
+(2026), who gave us permission to use it in these experiments; it is not in
+the Zenodo record above. It contains 154 historical
 German poems. Their text is withheld (see [Withheld text](#withheld-text));
 the poem identifiers and annotations are under CC BY 4.0.
 
